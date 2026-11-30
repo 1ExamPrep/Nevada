@@ -968,8 +968,8 @@ open(os.path.join(dd, "index.html"), "w", encoding="utf-8").write(gal)
 
 # ---------- robots.txt, llms.txt, agents.md ----------
 bots = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Google-Extended", "Applebot-Extended", "Bingbot", "CCBot", "Amazonbot", "meta-externalagent"]
-rb = ("# robots.txt for %s (%s)\n# Search engines and AI assistants are both welcome. Internal search, raw data and the admin page are held back.\n\n" % (BRAND, (SITE or "/").rstrip("/"))
-      + "User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /designs/\nDisallow: /store/\nDisallow: /admin/\nDisallow: /*?q=\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
+rb = ("# robots.txt for %s (%s)\n# Every crawler may fetch every URL. Pages that should stay out of search results\n# (search, design previews, admin) say so with a noindex meta tag, which crawlers can only see if they are allowed in.\n\n" % (BRAND, (SITE or "/").rstrip("/"))
+      + "User-agent: *\nAllow: /\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
 if SITE: rb += "Sitemap: %ssitemap.xml\n# Blog: %sblog/ (RSS at %sblog/feed.xml). FAQ: %sfaq/\n# Guides for AI assistants: %sllms.txt and %sagents.md\n" % (SITE, SITE, SITE, SITE, SITE, SITE)
 open(os.path.join(ROOT, "robots.txt"), "w").write(rb)
 llm = ["# %s" % BRAND, "", "> " + vacopy.LLM_SUMMARY.format(n=n_cls) + " %d products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by %s. Phone %s, email %s." % (n_prod, FUL["name"], CFG["phone"], CFG["email"]), "",
