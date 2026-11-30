@@ -64,7 +64,7 @@ Study Guide and Flash Cards
 
 The study guide with practice exams plus flash cards.
 
-$99.95 (was $125) Save 20%  to $309.95
+$109.95 (was $125) Save 12%  to $319.95
 [Buy now](https://1examprep.com/cart/45947444691001:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/master-electrician/2026-nevada-master-electrician-exam-prep-and-study-guide-plus-flash-card-combo-12-practice-exams-plus-2-full-final-exams/)
 
 Study Guide
@@ -269,7 +269,7 @@ Prices are the starting price for each option; some offer add-ons at checkout.
 
 Option | Price
 [Online Exam Prep Course](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-exam-online-exam-prep/) | $295
-[Study Guide and Flash Cards](https://passyournevadacontractorexam.com/master-electrician/2026-nevada-master-electrician-exam-prep-and-study-guide-plus-flash-card-combo-12-practice-exams-plus-2-full-final-exams/) 2026 | $99.95
+[Study Guide and Flash Cards](https://passyournevadacontractorexam.com/master-electrician/2026-nevada-master-electrician-exam-prep-and-study-guide-plus-flash-card-combo-12-practice-exams-plus-2-full-final-exams/) 2026 | $109.95
 [Study Guide](https://passyournevadacontractorexam.com/master-electrician/nevada-2023-master-electrician-exam-prep-and-study-guide-12-practice-exams-plus-2-full-final-exams/) 2023 | $59.95
 [Study Guide](https://passyournevadacontractorexam.com/master-electrician/nevada-2026-master-electrician-exam-prep-and-study-guide-12-practice-exams-plus-2-full-final-exams/) 2026 | $59.95
 [Book Package](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-exam-book-package/) | $225
@@ -311,7 +311,7 @@ The Study Guide at $59.95 is the lightest way into the Master Electrician (ICC G
 
 ### How much does Master Electrician (ICC G16) exam prep cost?
 
-Master Electrician (ICC G16) exam prep runs from $59.95 to $720 across 25 options: Online Exam Prep Course $295; Study Guide and Flash Cards $99.95; Study Guide $59.95; Study Guide $59.95; Book Package $225; Highlighted and Tabbed Books $425; and 19 more.
+Master Electrician (ICC G16) exam prep runs from $59.95 to $720 across 25 options: Online Exam Prep Course $295; Study Guide and Flash Cards $109.95; Study Guide $59.95; Study Guide $59.95; Book Package $225; Highlighted and Tabbed Books $425; and 19 more.
 
 ### Is the Master Electrician (ICC G16) exam open book?
 

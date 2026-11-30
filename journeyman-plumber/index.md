@@ -3,14 +3,14 @@ title: Nevada Journeyman Plumber Exam Prep
 url: https://passyournevadacontractorexam.com/journeyman-plumber/
 updated: 2026-11-30
 site: Pass Your Nevada Contractor Exam
-description: Journeyman Plumber exam prep for Nevada: 5 options from $59.95 to $344.99, including complete package, online exam prep course, study guide. One-click.
+description: Journeyman Plumber exam prep for Nevada: 5 options from $59.95 to $354.99, including complete package, online exam prep course, study guide. One-click.
 ---
 
 [All licenses](https://passyournevadacontractorexam.com/) /[Journeyman plumber cards](https://passyournevadacontractorexam.com/#plumbing) /Journeyman Plumber
 
 # Journeyman Plumber exam prep
 
-Nevada journeyman plumber cards are issued locally, not by the Contractors Board. In Reno the journeyman exam is open book and written to the 2024 Uniform Plumbing Code. Here are 5 packages, from $59.95 to $344.99, each with one-click checkout.
+Nevada journeyman plumber cards are issued locally, not by the Contractors Board. In Reno the journeyman exam is open book and written to the 2024 Uniform Plumbing Code. Here are 5 packages, from $59.95 to $354.99, each with one-click checkout.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,7 +18,7 @@ Quick facts
 
 Price range
 
-$59.95 to $344.99
+$59.95 to $354.99
 
 Options
 
@@ -36,7 +36,7 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 5 options for the Journeyman Plumber exam, from $59.95 to $344.99.
+- 5 options for the Journeyman Plumber exam, from $59.95 to $354.99.
 - Nevada journeyman plumber cards are issued by local boards, not by the Contractors Board.
 - In Reno the journeyman plumbing exam is open book and written to the 2024 Uniform Plumbing Code.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
@@ -52,23 +52,23 @@ Study Guide and Online Course
 
 The study guide plus the online course.
 
-$119.99 (was $150) Save 20%
-[Buy now](https://1examprep.com/cart/45745074307129:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-prep-study-guide-and-online-course/)
+$119.99 (was $150) Save 20%  to $179.99
+[Buy now](https://1examprep.com/cart/51291339161657:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-prep-study-guide-and-online-course/)
 
 Study Guide
 [2026 Nevada Journeyman Plumber Exam Prep Study Guide](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-prep-study-guide/)
 
 The printed study guide with practice exams.
 
-$59.99 (was $79) Save 24%
-[Buy now](https://1examprep.com/cart/45745099145273:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-prep-study-guide/)
+$59.99 (was $79) Save 24%  to $119.99
+[Buy now](https://1examprep.com/cart/51291061715001:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-prep-study-guide/)
 
 Complete Package
 [2026 Nevada Journeyman Plumber Exam Complete Books, Tabs & Course Package](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-complete-books-tabs-and-course-package/)
 
 The books, tabs and course together.
 
-$344.99 (was $400) Save 14%
+$354.99 (was $450) Save 21%
 [Buy now](https://1examprep.com/cart/45745071816761:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-complete-books-tabs-and-course-package/)
 
 Online Exam Prep Course (any state)
@@ -94,7 +94,7 @@ Prices are the starting price for each option; some offer add-ons at checkout.
 Option | What you get | Price
 [Study Guide and Online Course](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-prep-study-guide-and-online-course/) | the study guide plus the online course | $119.99
 [Study Guide](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-prep-study-guide/) | the printed study guide with practice exams | $59.99
-[Complete Package](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-complete-books-tabs-and-course-package/) | the books, tabs and course together | $344.99
+[Complete Package](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-complete-books-tabs-and-course-package/) | the books, tabs and course together | $354.99
 [Online Exam Prep Course](https://passyournevadacontractorexam.com/journeyman-plumber/journeyman-plumber-exam-prep-test-success-online-course/) (any state) | an online course with practice exams | $159.95
 [Study Guide](https://passyournevadacontractorexam.com/journeyman-plumber/journeyman-plumber-exam-study-guide/) (any state) | the printed study guide with practice exams | $59.95
 
@@ -109,13 +109,13 @@ The Journeyman Plumber card is issued by a local plumbing board. The board appro
 
 ### Which Journeyman Plumber option should I choose?
 
-The Study Guide at $59.95 is the lightest way into the Journeyman Plumber exam: the printed study guide with practice exams. The Online Exam Prep Course at $159.95 adds timed practice you can run on a phone between jobs. The Complete Package at $344.99 is the most complete option: the books, tabs and course together.
+The Study Guide at $59.95 is the lightest way into the Journeyman Plumber exam: the printed study guide with practice exams. The Online Exam Prep Course at $159.95 adds timed practice you can run on a phone between jobs. The Complete Package at $354.99 is the most complete option: the books, tabs and course together.
 
 ## Journeyman Plumber exam questions
 
 ### How much does Journeyman Plumber exam prep cost?
 
-Journeyman Plumber exam prep runs from $59.95 to $344.99 across 5 options: Study Guide and Online Course $119.99; Study Guide $59.99; Complete Package $344.99; Online Exam Prep Course (any state) $159.95; Study Guide (any state) $59.95.
+Journeyman Plumber exam prep runs from $59.95 to $354.99 across 5 options: Study Guide and Online Course $119.99; Study Guide $59.99; Complete Package $354.99; Online Exam Prep Course (any state) $159.95; Study Guide (any state) $59.95.
 
 ### Is the Journeyman Plumber exam open book?
 
