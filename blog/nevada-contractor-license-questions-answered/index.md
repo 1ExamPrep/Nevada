@@ -1,7 +1,7 @@
 ---
 title: Nevada Contractor License: 15 Common Questions Answered
 url: https://passyournevadacontractorexam.com/blog/nevada-contractor-license-questions-answered/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your Nevada Contractor Exam
 description: Do you need a contractor license in Nevada? Costs, CMS and trade exams, open-book rules, experience, timing and reciprocity for an NSCB license, answered.
 ---
@@ -22,7 +22,7 @@ Every Nevada contractor license takes the Business and Law (CMS) exam plus a tra
 - The CMS has 60 scored questions in 120 minutes, and 45 right (75 percent) passes.
 - The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license.
 
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 Nevada requires a contractor license from the Nevada State Contractors Board (NSCB) for almost all construction work for others. Every applicant passes the open-book Business and Law exam, called the CMS, plus a trade exam for the classification, both at PSI. Most licenses need four years of experience in the last 15 and a bond. Here are answers to the 15 questions Nevadans search most.
 
@@ -149,6 +149,14 @@ Exam prep for 86 Nevada contractor, electrician and plumbing licenses.
 ## Keep reading
 
 [
+Recommended Study Materials for Nevada Business
+
+December 2, 2026 12 min read
+
+## Recommended Study Materials for Nevada Business and Law (CMS) Exam: What to Buy and What It Costs
+
+Getting ready to ace the Nevada Business and Law (CMS) exam? The first and most important study material you’ll want to grab is the official Construction Business and Law Manual for Nevada. This book is your best friend come test day because it’s the only authorized reference you can bring with you.
+](https://passyournevadacontractorexam.com/blog/nevada-business-law-cms-exam-study-materials/) · [
 
 November 26, 2026 11 min read
 

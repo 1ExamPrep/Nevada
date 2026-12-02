@@ -1,7 +1,7 @@
 ---
 title: Nevada Contractor Exam Blog: Study Tips and Rules
 url: https://passyournevadacontractorexam.com/blog/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your Nevada Contractor Exam
 description: Study plans, NSCB licensing rules and exam strategy for Nevada contractor, Business and Law and electrician exams, from Pass Your Nevada Contractor Exam.
 ---
@@ -15,24 +15,31 @@ Study plans, NSCB licensing rules and exam strategy for Nevada contractor, Busin
 
 ## Key takeaways
 
-- 2 posts so far, written for Nevada contractor and electrician candidates.
+- 3 posts so far, written for Nevada contractor and electrician candidates.
 - Topics: business and law, cms, nevada contractor license, nscb.
 - Exam prep for 86 Nevada licenses, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
 
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 Most people who fail a licensing exam do not fail on knowledge. They run out of time in the references, misread an exception, or bring the wrong edition. New posts land here first and in the [RSS feed](https://passyournevadacontractorexam.com/blog/feed.xml). When a post is about one license, it links straight to that license page so you can act on it.
 [
 Latest
 
+## Recommended Study Materials for Nevada Business and Law (CMS) Exam: What to Buy and What It Costs
+
+Getting ready to ace the Nevada Business and Law (CMS) exam? The first and most important study material you’ll want to grab is the official Construction Business and Law Manual for Nevada. This book is your best friend come test day because it’s the only authorized reference you can bring with you.
+
+December 2, 2026 12 min read
+](https://passyournevadacontractorexam.com/blog/nevada-business-law-cms-exam-study-materials/)
+[
+
+November 26, 2026 11 min read
+
 ## What’s Included in The 1 Package for Nevada Contractor Exam Prep? Comparing Your Best Options
 
 If you’re preparing for your Nevada contractor license exams, The 1 Package from Pass Your Nevada Contractor Exam is a top choice that combines study, licensing, and business services into one package. It includes highlighted physical books that cover construction codes, business law, and trade-spec
-
-November 26, 2026 11 min read
-](https://passyournevadacontractorexam.com/blog/the-1-package-nevada-contractor-exam-prep/)
-[
+](https://passyournevadacontractorexam.com/blog/the-1-package-nevada-contractor-exam-prep/) · [
 Nevada Contractor License: 15 Questions People A
 
 November 23, 2026 7 min read
@@ -115,7 +122,7 @@ Exam prep for every Nevada contractor classification, the Business and Law exam 
 - [PSI: Nevada contractor exams](https://test-takers.psiexams.com/nvcon)
 - [ICC: Nevada electrician exam and ID card program](https://support.iccsafe.org/?p=1415)
 
-Licensing facts checked against these pages; last updated November 30, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 2, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Customer Reviews | Pass Your Nevada Contractor Exam
 url: https://passyournevadacontractorexam.com/reviews/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your Nevada Contractor Exam
 description: Read real Google and Shopper Approved reviews from people who used 1 Exam Prep books and courses to pass the Nevada contractor exam.
 ---
@@ -19,7 +19,7 @@ These are real reviews of 1 Exam Prep from Google and Shopper Approved, shown li
 - Reviews cover 1 Exam Prep as a whole: books, tabs, online courses and customer service.
 - Questions about a review or an order? Email sales@1examprep.com or call (877) 775-9400.
 
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 ## What do customers say on Google?
 
@@ -94,7 +94,7 @@ Call (877) 775-9400 or email sales@1examprep.com with your order number. The sam
 - [Shopper Approved, independent customer ratings](https://www.shopperapproved.com/)
 - [Google Maps user contributed content policy](https://support.google.com/contributionpolicy/answer/7400114)
 
-Reviews load live from Google and Shopper Approved; page updated November 30, 2026.
+Reviews load live from Google and Shopper Approved; page updated December 2, 2026.
 
 ---
 
