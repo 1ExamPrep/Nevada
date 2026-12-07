@@ -159,7 +159,6 @@ def head_extra(path, title, desc, image, rel, noindex=False, extra_ld=(), page_t
     url = absurl(path) if SITE else None
     h = ['<meta name="robots" content="%s">' % ("noindex, nofollow" if noindex else "index, follow, max-image-preview:large")]
     if url: h.append('<meta property="og:url" content="%s">' % esc(url))
-    if url and not noindex: h.append('<link rel="alternate" type="text/markdown" title="Markdown version for AI assistants" href="%s">' % esc(url + "index.md"))
     h += ['<meta property="og:site_name" content="%s">' % esc(BRAND), '<meta property="og:locale" content="en_US">', '<meta name="twitter:card" content="summary_large_image">',
           '<meta name="twitter:title" content="%s">' % esc(title), '<meta name="twitter:description" content="%s">' % esc(desc)]
     if image: h.append('<meta name="twitter:image" content="%s">' % esc(image))
@@ -968,8 +967,8 @@ open(os.path.join(dd, "index.html"), "w", encoding="utf-8").write(gal)
 
 # ---------- robots.txt, llms.txt, agents.md ----------
 bots = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Google-Extended", "Applebot-Extended", "Bingbot", "CCBot", "Amazonbot", "meta-externalagent"]
-rb = ("# robots.txt for %s (%s)\n# Every crawler may fetch every URL. Pages that should stay out of search results\n# (search, design previews, admin) say so with a noindex meta tag, which crawlers can only see if they are allowed in.\n\n" % (BRAND, (SITE or "/").rstrip("/"))
-      + "User-agent: *\nAllow: /\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
+rb = ("# robots.txt for %s (%s)\n# Search engines skip the Markdown copies (*.md) and raw page templates (/store/), which would\n# otherwise show up as duplicates of the HTML pages. AI crawlers named below may fetch everything.\n# Pages that should stay out of search results (search, design previews, admin) carry a noindex meta tag.\n\n" % (BRAND, (SITE or "/").rstrip("/"))
+      + "User-agent: *\nAllow: /\nDisallow: /*.md$\nDisallow: /store/\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
 if SITE: rb += "Sitemap: %ssitemap.xml\n# Blog: %sblog/ (RSS at %sblog/feed.xml). FAQ: %sfaq/\n# Guides for AI assistants: %sllms.txt and %sagents.md\n" % (SITE, SITE, SITE, SITE, SITE, SITE)
 open(os.path.join(ROOT, "robots.txt"), "w").write(rb)
 llm = ["# %s" % BRAND, "", "> " + vacopy.LLM_SUMMARY.format(n=n_cls) + " %d products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by %s. Phone %s, email %s." % (n_prod, FUL["name"], CFG["phone"], CFG["email"]), "",
