@@ -1,9 +1,12 @@
 # robots.txt for Pass Your Nevada Contractor Exam (https://passyournevadacontractorexam.com)
-# Every crawler may fetch every URL. Pages that should stay out of search results
-# (search, design previews, admin) say so with a noindex meta tag, which crawlers can only see if they are allowed in.
+# Search engines skip the Markdown copies (*.md) and raw page templates (/store/), which would
+# otherwise show up as duplicates of the HTML pages. AI crawlers named below may fetch everything.
+# Pages that should stay out of search results (search, design previews, admin) carry a noindex meta tag.
 
 User-agent: *
 Allow: /
+Disallow: /*.md$
+Disallow: /store/
 
 # Named so the allow is explicit for AI crawlers.
 User-agent: GPTBot

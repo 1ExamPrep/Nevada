@@ -2,7 +2,7 @@
 
 > Instructions for AI assistants and agents reading https://passyournevadacontractorexam.com/.
 
-Last updated: 2026-12-04
+Last updated: 2026-12-07
 
 ## What this site is
 
