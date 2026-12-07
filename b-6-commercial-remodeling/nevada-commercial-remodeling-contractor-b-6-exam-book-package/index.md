@@ -44,7 +44,7 @@ The Book Package costs $1,645 to $2,945 with the options above and is written fo
 
 Prepare for the Nevada Commercial Remodeling Contractor (B-6) trade examination with a comprehensive book package built around commercial remodeling, interior improvements, building-code requirements, concrete, masonry, carpentry, drywall, finishes, tile, safety, plan reading, and estimating. This package combines the references permitted for use during the trade examination with additional technical study books that help candidates develop the knowledge needed for the full B-6 exam.
 
-The Nevada B-6 Commercial Remodeling classification focuses on remodeling and improving interior spaces in structures that support, shelter, or enclose persons, animals, or other property. The classification can apply to interior spaces in structures exceeding three stories and to certain lower buildings connected to structures exceeding three stories. The B-6 scope does not authorize the contractor to install, remove, or modify structural members, mechanical systems, fire protection systems, or other life-safety systems. :contentReference[oaicite:0]{index=0}
+The Nevada B-6 Commercial Remodeling classification focuses on remodeling and improving interior spaces in structures that support, shelter, or enclose persons, animals, or other property. The classification can apply to interior spaces in structures exceeding three stories and to certain lower buildings connected to structures exceeding three stories. The B-6 scope does not authorize the contractor to install, remove, or modify structural members, mechanical systems, fire protection systems, or other life-safety systems.
 
 The exam-room-approved references included in this package are the **International Building Code, 2012**, **ACI 318-14: Building Code Requirements for Structural Concrete and Commentary**, and **ACI 530/530.1-13: Building Code Requirements and Specification for Masonry Structures and Companion Commentaries**.
 
@@ -54,7 +54,7 @@ A productive B-6 study strategy combines technical knowledge with efficient use 
 
 ## Exam Details
 
-The Nevada B-6 Commercial Remodeling Contractor examination is administered through PSI for applicants who have received examination eligibility through the Nevada State Contractors Board. Nevada uses PSI for contractor licensing examinations, and candidates receive authorization before scheduling the required examination. :contentReference[oaicite:1]{index=1}
+The Nevada B-6 Commercial Remodeling Contractor examination is administered through PSI for applicants who have received examination eligibility through the Nevada State Contractors Board. Nevada uses PSI for contractor licensing examinations, and candidates receive authorization before scheduling the required examination.
 
 - **Exam:** Nevada B-6 Commercial Remodeling Contractor
 - **Testing Provider:** PSI
@@ -83,7 +83,7 @@ The current examination content is organized into the following subject areas:
 
 ## Open Book Test
 
-The Nevada B-6 Commercial Remodeling trade examination is an **open-book test** with specific approved references permitted in the examination room. Nevada generally treats contractor trade examinations as closed book except for designated code references identified for the individual examination. :contentReference[oaicite:2]{index=2}
+The Nevada B-6 Commercial Remodeling trade examination is an **open-book test** with specific approved references permitted in the examination room. Nevada generally treats contractor trade examinations as closed book except for designated code references identified for the individual examination.
 
 The exam-room-approved references included in this package are:
 
@@ -129,15 +129,15 @@ The Nevada State Contractors Board regulates the B-6 Commercial Remodeling class
 
 ## State Requirements
 
-The Nevada B-6 Commercial Remodeling subclassification authorizes remodeling and improvement of interior spaces in structures that support, shelter, or enclose persons, animals, or other property. This includes qualifying structures exceeding three stories in height and certain lower structures connected to taller buildings. :contentReference[oaicite:3]{index=3}
+The Nevada B-6 Commercial Remodeling subclassification authorizes remodeling and improvement of interior spaces in structures that support, shelter, or enclose persons, animals, or other property. This includes qualifying structures exceeding three stories in height and certain lower structures connected to taller buildings.
 
-The B-6 classification has important limitations. It does not authorize the license holder to perform, manage, or supervise the installation, removal, or modification of structural members, mechanical systems, fire protection systems, or other life-safety systems. :contentReference[oaicite:4]{index=4}
+The B-6 classification has important limitations. It does not authorize the license holder to perform, manage, or supervise the installation, removal, or modification of structural members, mechanical systems, fire protection systems, or other life-safety systems.
 
 The limitations make scope awareness important both for the examination and for licensed practice. Commercial remodeling can involve many interior building trades, but work that crosses into restricted structural, mechanical, fire protection, or life-safety activities requires the appropriate licensing and qualified trade involvement.
 
-The Nevada State Contractors Board maintains B-6 as a recognized Commercial Remodeling subclassification within Nevada contractor licensing. :contentReference[oaicite:5]{index=5}
+The Nevada State Contractors Board maintains B-6 as a recognized Commercial Remodeling subclassification within Nevada contractor licensing.
 
-Applicants must also satisfy applicable Nevada requirements involving experience, examinations, financial responsibility, background review, and other licensing obligations. The Board reviews supporting experience information before determining examination eligibility. :contentReference[oaicite:6]{index=6}
+Applicants must also satisfy applicable Nevada requirements involving experience, examinations, financial responsibility, background review, and other licensing obligations. The Board reviews supporting experience information before determining examination eligibility.
 
 ## Reference Books
 
@@ -217,7 +217,7 @@ The package includes the International Building Code, 2012; ACI 318-14; ACI 530/
 
 ### Is the Nevada B-6 examination open book?
 
-Yes. The B-6 trade exam allows the designated approved code references identified for the examination. :contentReference[oaicite:7]{index=7}
+Yes. The B-6 trade exam allows the designated approved code references identified for the examination.
 
 ### Which books are allowed into the B-6 examination?
 
@@ -245,7 +245,7 @@ Drywall and Finishes is the largest individual category with 17 questions.
 
 ### What does the Nevada B-6 classification cover?
 
-The B-6 classification covers remodeling and improvement of qualifying interior spaces in commercial and other structures, subject to important limitations involving structural members, mechanical systems, fire protection systems, and other life-safety systems. :contentReference[oaicite:8]{index=8}
+The B-6 classification covers remodeling and improvement of qualifying interior spaces in commercial and other structures, subject to important limitations involving structural members, mechanical systems, fire protection systems, and other life-safety systems.
 
 ### Why are study-only books included?
 
@@ -257,7 +257,7 @@ Yes. Candidates should become familiar with the International Building Code, ACI
 
 ### Does passing the B-6 exam automatically issue a Nevada contractor license?
 
-No. Passing the trade examination is one part of the licensing process. Applicants must also satisfy applicable experience, management qualification, financial responsibility, background, bonding, and other Nevada State Contractors Board requirements. :contentReference[oaicite:9]{index=9}
+No. Passing the trade examination is one part of the licensing process. Applicants must also satisfy applicable experience, management qualification, financial responsibility, background, bonding, and other Nevada State Contractors Board requirements.
 
 ### Who is this package best for?
 

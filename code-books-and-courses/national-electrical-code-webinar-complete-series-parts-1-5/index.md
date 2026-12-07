@@ -156,11 +156,11 @@ The complete five-part webinar series covers the key topics from the National El
 
 ***Click each link below to purchase each part of the webinar separately. ***
 
-- [**Part 1 - **Basic electrical formulas; branch circuits](https://1examprep.com/products/national-electrical-code-webinar-part-1)
-- [**Part 2 - **Cooking equipment and appliance demand loads; conductor ampacity and sizing](https://1examprep.com/products/national-electrical-code-webinar-part-2)
-- [**Part 3** - Box and raceway sizing; voltage drop calculations](https://1examprep.com/products/national-electrical-code-webinar-part-3)
-- [**Part 4 - **AC motor calculations; one family dwelling service calculations](https://1examprep.com/products/national-electrical-code-webinar-part-4)
-- [**Part 5 - **Multi-family dwelling service calculations; commercial load calculations](https://1examprep.com/products/national-electrical-code-webinar-part-5)
+- **Part 1 - **Basic electrical formulas; branch circuits
+- **Part 2 - **Cooking equipment and appliance demand loads; conductor ampacity and sizing
+- **Part 3** - Box and raceway sizing; voltage drop calculations
+- **Part 4 - **AC motor calculations; one family dwelling service calculations
+- **Part 5 - **Multi-family dwelling service calculations; commercial load calculations
 
 ### **About the Instructor:**
 

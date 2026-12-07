@@ -221,8 +221,6 @@ Nevada requires contractor applicants to pass the required trade examination and
 
 No. This product is designed to support preparation through structured study, practice exams, final exams, flash card review, reference navigation, and NEC-based preparation. Exam results and licensing approval depend on the candidate’s preparation, testing performance, and Nevada licensing requirements.
 
-**Are you ready for the SEO metadata?**
-
 ## How does the Master Electrician (ICC G16) exam work?
 
 The Master Electrician (ICC G16) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.

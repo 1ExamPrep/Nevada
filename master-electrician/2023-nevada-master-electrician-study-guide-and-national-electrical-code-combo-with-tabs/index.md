@@ -34,11 +34,11 @@ Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 - Study Guide + NEC with Tabs: the study guide, the National Electrical Code and tabs
 - Written for the Master Electrician (ICC G16) exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $249.95 to $339.95, chosen above before checkout
+- Options from $249.95 to $349.95, chosen above before checkout
 
-The Study Guide + NEC with Tabs costs $249.95 to $339.95 with the options above and is written for the Master Electrician (ICC G16) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Study Guide + NEC with Tabs costs $249.95 to $349.95 with the options above and is written for the Master Electrician (ICC G16) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Electrician Combo; Electrician Combo + Flash Cards [+$40]; Electrician Combo + Flash Cards + Online Course [+$90]. Pick one above and the price updates.
+**Options at checkout:** Electrician Combo; Electrician Combo + Flash Cards / Cram Sheet Combo [+$50]; Electrician Combo + Flash Cards / Cram Sheet + Online Course [+$100]. Pick one above and the price updates.
 
 ## About this Master Electrician (ICC G16) package
 
@@ -258,7 +258,7 @@ The Master Electrician (ICC G16) card is part of the Electrical Qualifications I
 
 ### How much is the 2023 Nevada Master Electrician Study Guide & National Electrical Code Combo with?
 
-$249.95 to $339.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$249.95 to $349.95 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 

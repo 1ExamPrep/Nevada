@@ -96,7 +96,7 @@ Study Guide + NEC with Tabs
 
 The study guide, the National Electrical Code and tabs.
 
-$249.95 (was $280) Save 11%  to $339.95
+$249.95 (was $280) Save 11%  to $349.95
 [Buy now](https://1examprep.com/cart/46206877139001:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/master-electrician/2023-nevada-master-electrician-study-guide-and-national-electrical-code-combo-with-tabs/)
 
 Study Guide + NEC with Tabs
@@ -104,7 +104,7 @@ Study Guide + NEC with Tabs
 
 The study guide, the National Electrical Code and tabs.
 
-$249.95 (was $350) Save 29%  to $339.95
+$249.95 (was $350) Save 29%  to $349.95
 [Buy now](https://1examprep.com/cart/45974083665977:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/master-electrician/2026-nevada-master-electrician-study-guide-and-national-electrical-code-combo-with-tabs/)
 
 Study Guide + Calculations + NEC

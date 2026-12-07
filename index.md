@@ -14,7 +14,7 @@ Exam prep for 86 Nevada licenses: NSCB general building, engineering and special
 
 ## Key takeaways
 
-- 463 products across 86 licenses, from $15 to $4,360.
+- 458 products across 86 licenses, from $15 to $4,360.
 - Every Nevada contractor takes the open-book Business and Law (CMS) exam plus a trade exam, both at PSI.
 - PSI charges $95 for one exam or $140 for a trade exam with the CMS; you get three attempts.
 - Electricians in Las Vegas, Clark County and Reno need an ID card from ESP after an ICC exam.
@@ -36,7 +36,7 @@ NSCB Class B licenses for building work: B General Building, B-2 Residential and
 
 Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site. The cards come from Electrical Safety Professionals after an ICC national exam: journeyman, master, residential and low voltage.
 
-- [**Journeyman Electrician (ICC G17)** 43 options from $59.95](https://passyournevadacontractorexam.com/journeyman-electrician/)
+- [**Journeyman Electrician (ICC G17)** 38 options from $59.95](https://passyournevadacontractorexam.com/journeyman-electrician/)
 - [**Master Electrician (ICC G16)** 25 options from $59.95](https://passyournevadacontractorexam.com/master-electrician/)
 - [**Residential Electrician (ICC G18)** 15 options from $225](https://passyournevadacontractorexam.com/residential-electrician/)
 - [**Low Voltage Electrician (ICC G21)** 5 options from $225](https://passyournevadacontractorexam.com/low-voltage-electrician/)
@@ -184,15 +184,15 @@ Most licenses offer the same building blocks. Prices vary by license because the
 
 Package | What you get | Price range | Products
 Online Practice Questions | timed practice questions online | $59.95 to $125 | 28
-Online Exam Prep Course | an online course with practice exams | $129.95 to $395 | 45
+Online Exam Prep Course | an online course with practice exams | $129.95 to $395 | 44
 Flash Cards | flash cards for the key numbers and rules | $65 | 1
 Study Guide and Online Course | the study guide plus the online course | $119.99 | 1
 Study Guide and Flash Cards | the study guide with practice exams plus flash cards | $109.95 | 2
 Study Guide | the printed study guide with practice exams | $59.95 to $59.99 | 6
 Code Book | the printed reference book | $65 | 1
-Book Package | the reference books, new and unmarked | $95 to $3,045 | 85
+Book Package | the reference books, new and unmarked | $95 to $3,045 | 84
 Books Allowed in the Exam | the references PSI allows in the exam room | $15 to $1,195 | 56
-Highlighted and Tabbed Books | the reference books already highlighted and tabbed | $225 to $2,849 | 35
+Highlighted and Tabbed Books | the reference books already highlighted and tabbed | $225 to $2,849 | 34
 Highlighted and Tabbed Exam-Room Books | exam-room references, highlighted and tabbed | $399 to $1,095 | 20
 Study Guide + NEC with Tabs | the study guide, the National Electrical Code and tabs | $240 to $249.95 | 5
 Study Guide + Calculations + NEC | the study guide, the calculations guide and the National Electrical Code | $279.95 | 4
@@ -201,8 +201,8 @@ Jump Start Package | a starter set of books and online practice | $350 to $360 |
 Complete Package | the books, tabs and course together | $350 to $354.99 | 6
 Ultimate Combo | the full study set plus the online test kit | $399.95 | 4
 Study Package with NEC Course | study package plus an NEC course | $499.95 | 4
-Live Virtual Training | live virtual classes plus self-study | $395 to $595 | 29
-Books and Courses Rental | rental books plus the online course | $720 to $3,299 | 32
+Live Virtual Training | live virtual classes plus self-study | $395 to $595 | 28
+Books and Courses Rental | rental books plus the online course | $720 to $3,299 | 31
 Exam-Room Books and Course Rental | rental exam-room books plus the online course | $989 to $1,685 | 17
 Ultimate Rental Package | tabbed rental books, course and live training | $1,460 to $3,695 | 23
 Ultimate Exam-Room Books, Course and Application | exam-room books, course and application help | $1,414 to $2,110 | 17
