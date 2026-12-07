@@ -15,7 +15,7 @@ Study plans, NSCB licensing rules and exam strategy for Nevada contractor, Busin
 
 ## Key takeaways
 
-- 4 posts so far, written for Nevada contractor and electrician candidates.
+- 5 posts so far, written for Nevada contractor and electrician candidates.
 - Topics: business and law, cms, nevada contractor license, nscb.
 - Exam prep for 86 Nevada licenses, with every rule linked to the board that sets it.
 - New posts appear in the RSS feed at /blog/feed.xml the moment they are published.
@@ -26,13 +26,21 @@ Most people who fail a licensing exam do not fail on knowledge. They run out of 
 [
 Latest
 
+## Electrician ID Card Exam Cost Nevada: Fees, Prep, and What to Expect
+
+Securing an Electrician ID Card in Nevada requires understanding the costs, the exam process, and the preparation needed. The exam fees range from $150 to $350, varying by the electrician type, Journeyman, Master, or Residential, and by whether candidates need to retake the test. The basic exam fee
+
+December 7, 2026 10 min read
+](https://passyournevadacontractorexam.com/blog/electrician-id-card-exam-cost-nevada/)
+[
+Contractor Exam Books by License Type: What They
+
+December 4, 2026 13 min read
+
 ## Contractor Exam Books by License Type: What They Cost in Nevada
 
 Preparing for Nevada contractor licensing exams means getting the right exam books for your license type. Prices vary from about $50 for specialty trade exam manuals to $300 or more for full packages that combine trade books, the Business & Law (CMS) manual, practice questions, and online courses. L
-
-December 4, 2026 13 min read
-](https://passyournevadacontractorexam.com/blog/contractor-exam-books-license-type-cost-nevada/)
-[
+](https://passyournevadacontractorexam.com/blog/contractor-exam-books-license-type-cost-nevada/) · [
 Recommended Study Materials for Nevada Business
 
 December 2, 2026 12 min read
