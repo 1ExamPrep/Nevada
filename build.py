@@ -1015,3 +1015,14 @@ if CFG.get("dashboardUrl") and CFG.get("siteKey"):
             if "/t.js\" data-site=" in _t or "</body>" not in _t: continue
             _i = _t.rindex("</body>"); open(_p, "w", encoding="utf-8").write(_t[:_i] + _tag + "\n" + _t[_i:]); _added += 1
     print("Dashboard tracker added to %d pages" % _added)
+
+
+# --- Trust badges under the main Buy now button on every product page (tools/trust_badges.py, same file on every 1 Exam Prep site) ---
+if __name__ == "__main__":
+    try:
+        import sys as _tb_sys
+        _tb_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+        import trust_badges as _tb
+        _tb.inject_all(ROOT)
+    except Exception as _tb_err:  # never let the badges stop a build
+        print("Trust badges skipped:", _tb_err)
