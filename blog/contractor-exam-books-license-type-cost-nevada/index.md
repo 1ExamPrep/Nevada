@@ -1,7 +1,7 @@
 ---
 title: Nevada Contractor Exam Books by License Type & Cost Guide
 url: https://passyournevadacontractorexam.com/blog/contractor-exam-books-license-type-cost-nevada/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your Nevada Contractor Exam
 description: Discover the cost and details of Nevada contractor exam books by license type. Find out how to get the right prep materials without overspending.
 ---
@@ -21,7 +21,7 @@ Preparing for Nevada contractor licensing exams means getting the right exam boo
 - The Construction Business and Law (CMS) manual is essential for all Nevada contractor licenses and has strict open book exam rules.
 - Beware of hidden costs like shipping, outdated editions, and partial study sets that may lead to needing additional purchases.
 
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 ## Contractor Exam Books by License Type: What They Cost in Nevada
 
@@ -223,6 +223,14 @@ Exam prep for 86 Nevada contractor, electrician and plumbing licenses.
 ## Keep reading
 
 [
+Cost to Pass Nevada Electrician Licensing and ID
+
+December 10, 2026 11 min read
+
+## Cost to Pass Nevada Electrician Licensing and ID Card Exams in 2027
+
+In Nevada, getting licensed as an electrician or securing an electrician ID card involves more than just passing an exam. The total costs vary depending on the license type, the exams required, and how much you invest in study materials. For example, the C-2 Electrical Contractor license involves bo
+](https://passyournevadacontractorexam.com/blog/cost-pass-nevada-electrician-licensing-id-card-exams-2027/) · [
 Electrician ID Card Exam Cost Nevada: Fees, Prep
 
 December 7, 2026 10 min read
@@ -238,14 +246,7 @@ December 2, 2026 12 min read
 ## Recommended Study Materials for Nevada Business and Law (CMS) Exam: What to Buy and What It Costs
 
 Getting ready to ace the Nevada Business and Law (CMS) exam? The first and most important study material you’ll want to grab is the official Construction Business and Law Manual for Nevada. This book is your best friend come test day because it’s the only authorized reference you can bring with you.
-](https://passyournevadacontractorexam.com/blog/nevada-business-law-cms-exam-study-materials/) · [
-
-November 26, 2026 11 min read
-
-## What’s Included in The 1 Package for Nevada Contractor Exam Prep? Comparing Your Best Options
-
-If you’re preparing for your Nevada contractor license exams, The 1 Package from Pass Your Nevada Contractor Exam is a top choice that combines study, licensing, and business services into one package. It includes highlighted physical books that cover construction codes, business law, and trade-spec
-](https://passyournevadacontractorexam.com/blog/the-1-package-nevada-contractor-exam-prep/)
+](https://passyournevadacontractorexam.com/blog/nevada-business-law-cms-exam-study-materials/)
 
 ---
 
