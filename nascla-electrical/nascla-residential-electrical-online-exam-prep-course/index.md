@@ -49,15 +49,6 @@ Course includes:
 - Tab and highlight locations
 - Practice questions for each book
 
-## How does the NASCLA Electrical Exams exam work?
-
-The NASCLA Electrical Exams items are national exams, references and short courses that sit beside the exam prep for the Nevada licenses on this site.
-
-- ICC and NASCLA exams are national exams; each candidate bulletin lists the references allowed and the code edition.
-- Nevada electrician ID cards use ICC national exams, and the Clark County special inspector modules are ICC exams too.
-- Nevada contractor trade exams are closed book except for the code references named in the PSI outline.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
-
 ## Other NASCLA Electrical Exams options
 
 [**Online Exam Prep Course (any state)** NASCLA Journeyman Electrician Exam - Online Exam Prep Course $395](https://passyournevadacontractorexam.com/nascla-electrical/nascla-journeyman-electrician-exam-online-exam-prep-course/) · [**Online Exam Prep Course (any state)** NASCLA Master Unlimited Electrical Contractor Exam - Online … $395](https://passyournevadacontractorexam.com/nascla-electrical/nascla-master-unlimited-electrical-contractor-exam-online-exam-prep-course/) [Compare every NASCLA Electrical Exams package →](https://passyournevadacontractorexam.com/nascla-electrical/) [Choose a different license →](https://passyournevadacontractorexam.com/)

@@ -57,52 +57,6 @@ Nevada candidates should be prepared to review services, feeders, branch circuit
 - **Included Book(s):** 2026 Nevada Master Electrician Study Guide, 2026 Electrician Calculations Study Guide, National Electrical Code 2026 Paperback with Tabs, 2026 Master Electrician Flash Cards, 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit.
 - **Course Access:** 1 year of course access.
 
-## Exam Details
-
-Nevada electrical exam requirements depend on the credential being pursued. Candidates seeking state electrical contractor licensing work through the Nevada State Contractors Board. Contractor applicants are generally required to pass a business and law or construction management survey exam and a trade examination specific to the license classification requested. The Board reviews the application and verifies experience before issuing exam eligibility instructions.
-
-For individual master electrician credentials, requirements are commonly set by local jurisdictions. A city, county, or local licensing authority may set its own application process, experience requirements, exam provider, code edition, reference rules, renewal requirements, and permit privileges. Candidates should confirm the exact exam name and credential type before beginning final test preparation.
-
-For technical preparation, candidates should expect NEC-based content and practical electrical knowledge. Important study areas include electrical theory, general code requirements, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, grounding and bonding, conductor ampacity, overcurrent protection, services, feeders, branch circuits, motors, transformers, boxes, raceways, and electrical calculations.
-
-The 2026 Nevada Master Electrician Study Guide helps candidates organize the major content areas they need to review. The 2026 Electrician Calculations Study Guide supports math-heavy topics, including load calculations, conductor sizing, voltage drop, box fill, raceway fill, service calculations, feeder calculations, branch-circuit requirements, motor calculations, transformer calculations, and demand factors.
-
-The National Electrical Code 2026 Paperback with Tabs supports NEC navigation practice. The 2026 Master Electrician Flash Cards help reinforce important terms, formulas, and code concepts through repetition. The 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit gives candidates a practice-oriented way to work through exam-style questions, improve pacing, and identify topics that need more review.
-
-## Open Book Test
-
-Nevada electrical contractor examinations and many NEC-based local electrical exams require candidates to prepare for open-book code navigation. Open-book testing still requires serious preparation because candidates must know where to look, how to read the rule, and how to apply it correctly within the time allowed.
-
-An open-book electrical exam does not mean the answers are easy to find. Questions may require candidates to connect multiple sections, understand definitions, apply table notes, recognize exceptions, complete calculations, and compare answer choices against the wording of the code. Strong preparation includes practicing with the code book as a working reference, not simply reading it from front to back.
-
-The included **National Electrical Code 2026 Paperback with Tabs** supports this part of preparation. Tabs help candidates become more familiar with the layout of the NEC, including chapters, articles, tables, definitions, and major subject areas. During study, candidates should practice locating answers directly in the code book rather than relying only on memory.
-
-Exam-room rules are controlled by the official candidate bulletin, local exam authority, or testing provider connected to the specific Nevada exam. Candidates should follow the current instructions for allowed references, tabs, highlighting, handwritten notes, calculators, and other materials. If a Nevada contractor exam or local master electrician exam uses a different code edition or a specific approved reference list, that exam authority’s instructions should control the candidate’s final test-day preparation.
-
-## Licensing Steps
-
-The Nevada licensing path begins with identifying whether the candidate needs a local individual electrician credential, a state electrical contractor license, or both. Individual master electrician and journeyman credentials are commonly handled by local jurisdictions. State contractor licensing is handled by the Nevada State Contractors Board.
-
-After identifying the correct authority, candidates should confirm the license classification they need. Depending on the scope of work and location, the credential may be called master electrician, journeyman electrician, electrical contractor, electrical classification, certificate of competency, municipal registration, or another local title. Each classification may have different application steps, experience requirements, examination rules, renewal rules, insurance requirements, business requirements, and permit privileges.
-
-For the state contractor licensing path, applicants submit a contractor license application to the Nevada State Contractors Board. The Board reviews the application and verifies experience before issuing exam eligibility instructions. Applicants may need to complete the required business and law or construction management survey examination and the trade examination assigned to the requested classification.
-
-Once the correct path is clear, candidates should prepare using the applicable code edition and reference list. This Ultimate Combo is based on the 2026 National Electrical Code and is designed to support NEC-based master electrician and electrical contractor preparation. After passing the required exam, candidates may need to complete remaining paperwork, pay required fees, register a business, provide insurance documents, meet bond requirements, or satisfy other requirements before the license or credential is issued.
-
-The Application Service included with this Ultimate Combo helps support the administrative side of the licensing journey. It helps candidates stay organized while moving through application-related tasks. The applicable Nevada licensing authority remains responsible for reviewing applications, setting requirements, accepting examinations, and issuing licenses, registrations, or contractor credentials.
-
-## State Requirements
-
-Nevada uses a mixed licensing structure for electrical work. The Nevada State Contractors Board regulates contractor licensing at the state level, while individual journeyman and master electrician credentials are commonly issued locally. This means candidates should review both state and local requirements before applying, testing, bidding, contracting, or performing electrical work.
-
-Contractor licensing requirements may apply when electrical work falls within a regulated contractor classification. Individual master electrician requirements may apply separately depending on the city, county, or local jurisdiction where the work is performed. A contractor may need to meet state licensing requirements, while individual workers or supervisors may need local credentials depending on the jurisdiction.
-
-Because requirements vary, candidates should confirm the exact rules for the Nevada city or county where they plan to work. A credential accepted in one local jurisdiction may not automatically authorize work in another. Local rules may also define who can pull permits, supervise work, qualify a business, or perform electrical installations.
-
-Candidates should also confirm the code edition used for their exam. This product is based on the **2026 National Electrical Code**. Some Nevada jurisdictions or testing agencies may use a different code edition until a newer edition is adopted or required. The exam authority’s current instructions should control the candidate’s final study and testing requirements.
-
-For candidates pursuing contractor-level work, business compliance may include licensing, registration, insurance, bond requirements, classification approval, permits, inspections, OSHA-related requirements, and responsibility for code-compliant installations. A master electrician credential may support the technical qualification process, but contractor licensing and business authorization should be reviewed separately with the appropriate authority.
-
 ## Reference Books
 
 - **Included Book: 2026 Nevada Master Electrician Study Guide**
@@ -115,32 +69,6 @@ The 2026 NEC paperback provides the code foundation for this package, while tabs
 Flash cards support quick review, repetition, and recall of important electrical terms, formulas, code concepts, and exam-focused facts.
 - **Included Book: 2026 Master Electrician Exam Questions and Study Guide - Online Test Success Kit**
 An online preparation resource that supports practice-based study through exam-style questions and guided review based on the 2026 National Electrical Code.
-
-## Test Information and Study Materials
-
-Effective Nevada master electrician exam preparation should include code review, calculation practice, reference navigation, licensing requirement review, and repeated exposure to exam-style questions. The NEC is detailed, and candidates need to understand how to use it as a working reference. Study time should focus on learning where information is located, how code sections connect, and how to apply the rule to the facts in the question.
-
-The 2026 Nevada Master Electrician Study Guide supports topic-by-topic review. Candidates can use it to organize study around major knowledge areas instead of jumping randomly through the code. A strong study routine may include reading one topic, locating related NEC sections, answering practice questions, reviewing missed answers, and returning to the code book to understand the correct reasoning.
-
-The 2026 Electrician Calculations Study Guide is important because calculation questions can be challenging under exam pressure. Candidates should practice conductor ampacity, temperature correction, adjustment factors, box fill, raceway fill, service load calculations, feeder calculations, branch-circuit requirements, motor full-load current, overcurrent protection, transformer sizing, voltage drop, and demand factors. Good calculation preparation includes showing each step, checking units, and confirming the correct table or formula.
-
-The 2026 NEC paperback with tabs helps candidates build code-navigation habits. During study, candidates should practice locating definitions, general installation rules, conductor sizing requirements, grounding and bonding provisions, service and feeder rules, motor provisions, wiring method articles, equipment requirements, special occupancies, and special equipment rules. The goal is to become comfortable moving through the code quickly and accurately.
-
-The 2026 Master Electrician Flash Cards provide a practical way to reinforce key facts through repetition. Flash cards are useful for short study sessions and can help candidates review vocabulary, formulas, code concepts, and exam-focused information. The online test success kit adds practice-based preparation by helping candidates work through exam-style questions, improve pacing, and identify weak areas before test day.
-
-Nevada candidates should also spend time reviewing the difference between local individual licensing and state contractor licensing. Master electrician preparation should reflect both technical code knowledge and the professional responsibilities connected to supervising, qualifying, or contracting electrical work under the applicable authority.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps Nevada electrical candidates prepare with organized study guidance, trade-focused review, and practice-oriented exam preparation. Instead of studying without direction, candidates can use this Ultimate Combo to build a structured routine around the 2026 National Electrical Code and the major topics commonly associated with master electrician preparation.
-
-The study guide helps organize the technical material. The calculations guide supports the math-heavy portion of exam preparation. The flash cards help reinforce important terms and concepts through repetition. The online test success kit gives candidates practice with exam-style questions and helps identify weak areas before test day.
-
-For open-book, code-based testing, reference navigation is essential. The included tabbed 2026 NEC helps candidates practice locating the correct section, reading the full rule, checking exceptions, and applying the code to realistic scenarios. This type of practice helps build speed, accuracy, and confidence with the code book.
-
-Pass Your Nevada Contractor Exam also supports confidence-building through structure. Candidates can study by topic, practice calculations, review flash cards, answer online questions, and revisit weak areas. The goal is to create a repeatable preparation system that helps candidates study with focus and purpose instead of relying on last-minute cramming.
-
-The included Application Service adds support for the administrative side of the licensing process. It helps candidates stay organized while moving through application-related steps connected to their licensing goal. Nevada’s applicable licensing authority remains responsible for setting requirements, reviewing applications, determining eligibility, accepting examinations, and issuing licenses or contractor credentials.
 
 ## FAQ Section
 
@@ -193,15 +121,6 @@ No. This package is designed to support preparation through organized study mate
 ### Should I confirm Nevada licensing requirements before testing?
 
 Yes. Candidates should confirm the required license classification, local jurisdiction rules, state contractor requirements, application process, code edition, reference rules, and post-exam licensing steps before scheduling or taking an exam.
-
-## How does the Master Electrician (ICC G16) exam work?
-
-The Master Electrician (ICC G16) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Master Electrician (ICC G16) options
 

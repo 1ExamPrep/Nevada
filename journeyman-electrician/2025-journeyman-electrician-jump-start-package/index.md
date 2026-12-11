@@ -60,52 +60,6 @@ Includes simulated exams and a downloadable copy of all the material in the 2025
 
 The four resources give you a balanced “jump start” for exam prep: code-based practice, fundamentals and no-book readiness, calculations drilling, and online simulations to build pacing and confidence.
 
-## Exam Details
-
-Journeyman electrician exams are designed to evaluate whether you can apply NEC-based requirements and electrical judgment to real job scenarios. Even in an open-book environment, you must still interpret the question correctly, identify the code topic, and apply the right rule without wasting time searching.
-
-The Jump Start package is built around the most common skill areas tested on journeyman exams:
-
-- **NEC code application:** wiring methods, conductor sizing, overcurrent protection, grounding and bonding, box and raceway fill, services, motors, and related article-based requirements.
-- **Tables and exceptions:** table-driven answers and the exceptions/notes that change the “best” answer.
-- **Calculations:** math-based questions where accuracy and careful steps matter under time limits.
-- **No-book fundamentals:** practical electrical knowledge that can’t always be solved by flipping to a section.
-
-The 2025 study guide is designed to mirror how questions are framed and to push you into timed code lookups—because that is one of the most effective ways to build real exam performance in an open-book format.
-
-## Open Book Test
-
-You’re preparing for an **open book** testing environment, where code navigation speed is a real advantage. Open book doesn’t mean easy—it means you’re expected to use the NEC efficiently while the clock keeps moving.
-
-The strongest open-book strategy is a repeatable process:
-
-- **Turn the question into a keyword:** “ampacity,” “box fill,” “conduit fill,” “bonding jumper,” “grounding electrode,” “GFCI,” “AFCI,” “motor circuit,” “service sizing,” etc.
-- **Choose the fastest route:** use the index when the question wording is unfamiliar; use tabs when you recognize the article neighborhood.
-- **Confirm the complete requirement:** read the full section and scan for exceptions, notes, and table footnotes.
-- **Match the conditions to the scenario:** location, voltage, occupancy, equipment type, and wiring method can change the correct answer.
-- **Keep your pace steady:** confirm, answer, move on—avoid long searches that disrupt your timing.
-
-The included **National Electrical Code 2023 Paperback with Tabs** supports that workflow directly. This set includes the NEC 2023 Code and the affixable tabs that go along with it, helping you jump to major sections faster during both practice and exam-day lookups.
-
-## Licensing Steps
-
-Journeyman electrician licensing in Georgia can be jurisdiction-dependent (city/county/authority), but most candidates follow a similar path: eligibility, exam registration, testing, and post-exam licensing steps. A practical sequence looks like this:
-
-1. **Confirm your local licensing requirements:** verify eligibility, exam format, and the NEC edition used for your exam.
-2. **Register and schedule:** complete the steps required by the licensing authority administering your exam.
-3. **Study using the correct code base:** this package is based on the **2023 NEC**.
-4. **Train for performance:** timed code lookups, consistent calculations practice, and simulated exam pacing.
-5. **Take the exam:** follow exam-day rules for reference use and testing procedures.
-6. **Complete post-exam steps:** follow local instructions for license issuance after passing.
-
-The package supports the study and exam-readiness phase by giving you an organized set of resources that train the skills most likely to raise your score.
-
-## State Requirements
-
-Because electrician licensing and exam requirements in Georgia can vary by jurisdiction, the key requirement for your study plan is aligning to the correct code base and exam style used by your testing authority. This Jump Start package is built around the **2023 National Electrical Code** and includes materials that prepare you for both open-book NEC questions and the “no book” question style used on many modern journeyman exams.
-
-The study guide also includes **a special intro dedicated to your specific state exam**, helping you prepare with Georgia context while still building NEC-based competence and exam execution habits.
-
 ## Reference Books
 
 - **National Electrical Code 2023 Paperback with Tabs**
@@ -114,47 +68,6 @@ The study guide also includes **a special intro dedicated to your specific state
  An exam-focused workbook based on the 2023 NEC that prepares you for both open-book and “no book” questions. Includes **12 open book tests** and **2 final closed (“no book”) exams**, plus coverage of popular electrical exam formats (time allowed, question structure) and a special introduction dedicated to your specific state exam.
 - **Electrician's Practice Calculations Exams 2025**
  Based on the 2023 NEC® with **10 practice calculations exams** (25 questions each) and a **final exam of 100 questions**, designed to build accuracy and speed with electrician math under time pressure.
-
-## Test Information and Study Materials
-
-The Jump Start package is built around training—not just reviewing. The goal is to turn NEC knowledge and calculations ability into exam performance.
-
-**How to use each item effectively:**
-
-- **NEC 2023 with Tabs:** Use it daily. Practice finding information using both the index and the tabs. Tabs help you jump to major NEC areas; the index helps you locate specific terms quickly when the question uses trade language instead of article titles.
-- **2025 Study Guide:** Use it for timed open-book practice. The best benefit is that it forces you to locate NEC answers within a time limit—one of the most reliable ways to improve speed and reduce exam-day stress.
-- **Calculations Exams 2025:** Use it for repetition. Calculations improve with consistent practice. Review steps carefully so mistakes don’t repeat and speed improves naturally over time.
-- **Online Test Success Kit:** Use it to build pacing and comfort through simulation, especially as you get closer to your exam date.
-
-**Online Journeyman Electrician Test Success Kit includes:**
-
-- **Simulated Exams** to give you the experience you need to pass
-- **A downloadable copy** of all the material in the **2025 Journeyman Electrician Study GuideA simple study plan that fits most schedules:**
-
-- **2–3 days per week:** timed open-book practice using the Study Guide (focus on faster lookups and better pacing).
-- **2 days per week:** calculations practice (focus on accuracy first, speed second).
-- **1 day per week:** simulated exam practice online (focus on endurance and staying calm under a timer).
-
-**What to watch for (common score killers):**
-
-- **Skipping exceptions and notes:** many questions are built so the exception is the difference-maker.
-- **Rushing calculations:** math errors usually come from steps skipped under pressure.
-- **Searching without a keyword:** learn to translate the question into a specific term and use the index efficiently.
-- **Overthinking after verification:** once you confirm the NEC rule, answer and move forward.
-
-With consistent practice, your code lookups become faster, your calculations become cleaner, and exam-day pressure becomes familiar instead of stressful.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Georgia journeyman electrician candidates with practice-driven preparation that matches NEC-based exam reality. Instead of relying on random resources, you prepare with a complete system that builds the skills that matter most: NEC navigation, timed performance, calculations accuracy, and confident decision-making.
-
-- **Organized study guidance:** A clear setup that keeps your study consistent instead of scattered.
-- **Trade-focused review:** Practice designed around real electrical decisions and NEC-based reasoning.
-- **Practice-oriented preparation:** Timed tests and calculation drills that convert knowledge into performance.
-- **Reference navigation support:** NEC tabs plus consistent code-based practice help you find answers faster.
-- **Confidence-building structure:** Simulated exams help you build pacing and reduce test-day anxiety.
-
-The Jump Start package is designed to help you build momentum quickly and keep improving until exam day.
 
 ## FAQ
 
@@ -185,17 +98,6 @@ No. Tabs help you jump to major NEC areas quickly, while the index is often the 
 ### How should I study with this Jump Start package?
 
 Use the NEC daily for navigation practice, complete timed open-book tests from the Study Guide, drill calculations regularly, and use online simulated exams to build pacing and confidence. Review missed items by NEC topic so weak areas improve each week.
-
-## How does the Journeyman Electrician (ICC G17) exam work?
-
-The Journeyman Electrician (ICC G17) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- The ICC G17 Journeyman Electrician exam has 80 questions in 4 hours and is open book with the NEC.
-- The ID card is valid for 3 years and renews with continuing education from an approved provider.
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Journeyman Electrician (ICC G17) options
 

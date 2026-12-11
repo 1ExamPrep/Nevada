@@ -49,99 +49,6 @@ The package also includes technical study references covering excavation, shotcr
 
 A strong A-10 preparation plan combines code navigation with technical knowledge. Candidates should understand filtration and circulation, pool and spa operation, equipment, concrete and shotcrete construction, design, soils, excavation, maintenance, safety, and applicable regulations while also knowing when a specific exam question requires a lookup in the approved code.
 
-## Exam Details
-
-The Nevada A-10 Commercial and Residential Pools trade examination is administered through PSI for candidates authorized to test through the Nevada State Contractors Board.
-
-- **Exam:** Nevada A-10 Commercial and Residential Pools
-- **Testing Provider:** PSI
-- **Number of Questions:** 75
-- **Time Allowed:** 2.5 hours
-- **Minimum Passing Score:** 53 correct answers
-
-The examination content is divided into the following subject areas:
-
-- **Filtration/Circulation Systems:** 12 questions
-- **Maintenance and Operation:** 12 questions
-- **Accessories and Associated Trades:** 8 questions
-- **Pool and Spa Business Laws and Rules:** 3 questions
-- **Concrete, Shotcrete and Gunite:** 15 questions
-- **Design:** 16 questions
-- **Soils and Earthwork:** 9 questions
-
-**Design** is the largest examination category with 16 questions. Candidates should understand pool and spa layout, dimensions, circulation relationships, equipment considerations, structural concepts, accessibility of components, hydraulic relationships, and practical design factors associated with commercial and residential installations.
-
-**Concrete, Shotcrete and Gunite** accounts for 15 questions. Candidates should review concrete placement, shotcrete application, reinforcement relationships, preparation, curing, finishing, construction quality, and practices used in pool shells and related structures.
-
-**Filtration/Circulation Systems** and **Maintenance and Operation** each account for 12 questions. These categories require familiarity with pumps, filters, circulation, water movement, equipment, operational considerations, maintenance practices, and the systems used to keep pools and spas operating properly.
-
-**Soils and Earthwork** represents nine questions. Candidates should understand excavation, site conditions, soil considerations, grading relationships, preparation, and other earthwork concepts that affect pool construction.
-
-**Accessories and Associated Trades** accounts for eight questions. Candidates should review equipment and related construction activities that interact with the pool or spa installation.
-
-**Pool and Spa Business Laws and Rules** accounts for three questions. Candidates should understand applicable regulatory concepts associated with Nevada pool and spa contracting.
-
-## Open Book Test
-
-The Nevada A-10 Commercial and Residential Pools trade examination is an **open-book test**. The exam-room-approved reference included in this package is:
-
-- **Uniform Swimming Pool, Spa and Hot Tub Code, 2018**
-
-Candidates should work with this reference throughout preparation. The approved code can be highlighted, underlined, and indexed before the examination. Permanent tabs may be used, while temporary tabs such as Post-it notes are not allowed.
-
-The Uniform Swimming Pool, Spa and Hot Tub Code supports code-based preparation involving pool and spa systems, construction requirements, circulation, equipment, safety provisions, and related requirements. Candidates should become familiar with the organization of the book and practice locating topics under realistic time limits.
-
-The following books included in this package are **not allowed into the A-10 trade examination:**
-
-- **Pipe and Excavation Contracting**
-- **Guide to Shotcrete, 2016 or 2022**
-- **The Contractor's Guide to Quality Concrete Construction - 4th Edition**
-- **MS-10: The Design of Asphalt Pavement Structures, Asphalt Institute**
-- **The Ultimate Pool Maintenance Manual: Spas, Pools, Hot Tubs, Rockscapes and Other Water Features**
-- **ANSI/NSPI-1 Standard for Public Swimming Pools, 2014**
-- **ANSI/NSPI-5 American National Standard for Residential Inground Swimming Pools, 2025**
-- **ANSI/NSPI-2 Standard for Public Spas, 1999**
-- **ANSI/NSPI-3 - Standard for Permanently Installed Residential Spas, 2014**
-- **Nevada Admin Code Chapter 444**
-- **Pool and Spa Operator Handbook**
-- **Construction Business and Law Manual for Nevada**
-- **Clark County NV Swimming Pool Code**
-- **NSF International Standard 50, 2008**
-
-The study references are important for preparation even though they cannot be taken into the A-10 trade examination. Candidates should use them to build knowledge that can be recalled without reference assistance on test day.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the A-10 Commercial and Residential Pools classification. Passing the A-10 examination is one component of the complete Nevada contractor licensing process.
-
-1. **Confirm the A-10 classification.** Determine that Commercial and Residential Pools matches the contracting work the business intends to perform.
-2. **Identify the qualifying individual.** Designate the person who will satisfy applicable experience and examination requirements.
-3. **Document qualifying experience.** Prepare records showing relevant pool and spa construction, alteration, repair, equipment, excavation, concrete, circulation-system, and related experience.
-4. **Prepare the Nevada contractor license application.** Gather business information, qualifier information, experience documentation, financial information, and required supporting materials.
-5. **Submit the application.** The Nevada State Contractors Board reviews the applicant's qualifications before examination eligibility is established.
-6. **Complete applicable background requirements.** Follow required disclosure, fingerprint, and background procedures.
-7. **Meet financial responsibility requirements.** Provide the financial documentation required for the requested Nevada contractor license.
-8. **Receive examination eligibility.** Candidates who must test can proceed after authorization is issued.
-9. **Schedule the A-10 examination through PSI.** Arrange the Commercial and Residential Pools trade examination after eligibility has been established.
-10. **Prepare for the A-10 trade examination.** Review design, concrete and shotcrete, filtration, circulation, maintenance, operation, earthwork, accessories, business rules, and code navigation.
-11. **Prepare for Nevada contractor management requirements.** Nevada applicants generally must also satisfy applicable business and law or contractor management examination requirements unless an authorized waiver applies.
-12. **Complete required examinations.** Satisfy applicable trade and management testing requirements.
-13. **Complete remaining licensing requirements.** Address applicable bonding, financial responsibility, consumer-protection requirements for residential pool and spa work, background procedures, and other Nevada State Contractors Board requirements.
-
-## State Requirements
-
-The Nevada A-10 Commercial and Residential Pools classification authorizes the construction, alteration, and repair of commercial and residential pools and spas used for swimming, therapy, or decoration, including appurtenant equipment.
-
-The classification includes several related sub-subclassifications covering residential pools, residential spas, pool and spa repair, fiberglass pools and spas, maintenance and repair of pools and spas, and qualifying water and gas service-line work associated with residential pools and spas.
-
-Pool and spa work can involve layout, excavation, structural preparation, concrete or shotcrete construction, piping, circulation equipment, filtration, heaters, decks, finishes, controls, and other components necessary for a complete installation.
-
-Residential pool and spa contractors in Nevada are also subject to additional consumer-protection requirements. These requirements operate alongside the general contractor licensing rules and are important for businesses performing residential pool and spa work.
-
-For the standard Nevada contractor licensing pathway, the qualifying individual generally must document at least four years of qualifying experience within the applicable experience period required by the Nevada State Contractors Board.
-
-Qualifying experience should relate directly to the requested classification. Applicants should maintain organized records describing the work performed, responsibilities held, systems constructed or repaired, and the period during which the experience was obtained.
-
 ## Reference Books
 
 - **Uniform Swimming Pool, Spa and Hot Tub Code, 2018**
@@ -184,40 +91,6 @@ Study reference addressing equipment used with pools, spas, hot tubs, and other 
 Uniform Swimming Pool, Spa and Hot Tub Code, 2018 is the approved reference included for use during the Nevada A-10 Commercial and Residential Pools trade examination.
 
 The remaining books in this package are study materials and are not allowed into the A-10 trade examination. Candidates should use them throughout preparation so important technical concepts can be understood and recalled without reference assistance.
-
-## Test Information and Study Materials
-
-A strong A-10 study strategy should reflect the examination weighting. Design and Concrete, Shotcrete and Gunite together account for 31 of the 75 questions, making those areas a major priority.
-
-**Prioritize design.** Review pool and spa layout, dimensions, circulation relationships, construction planning, equipment considerations, and technical design principles.
-
-**Study concrete and shotcrete.** Review pool-shell construction, concrete quality, shotcrete placement, reinforcement relationships, curing, finishing, and construction practices.
-
-**Strengthen filtration and circulation knowledge.** Understand pumps, filters, circulation, piping, equipment relationships, and the movement of water through pool and spa systems.
-
-**Review maintenance and operation.** Study equipment operation, routine maintenance, filtration, circulation, water-system management, and practical pool and spa service concepts.
-
-**Prepare for soils and earthwork.** Review excavation, soil conditions, grading, preparation, and site-work principles that affect pool construction.
-
-**Study accessories and associated trades.** Understand the relationship between the pool installation and associated components, systems, and construction activities.
-
-**Practice code navigation.** Use the Uniform Swimming Pool, Spa and Hot Tub Code regularly so you can locate relevant requirements efficiently during the open-book examination.
-
-**Use timed practice.** Candidates have 2.5 hours for 75 questions. Timed study helps develop a realistic exam pace and better decisions about when a code lookup is necessary.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada A-10 Commercial and Residential Pools Contractor candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure.
-
-The A-10 examination covers a wide range of subjects, including design, concrete, shotcrete, filtration, circulation, maintenance, operation, excavation, soils, business rules, and equipment. Organized preparation helps candidates divide this material into manageable study areas.
-
-Reference-navigation preparation focuses on the Uniform Swimming Pool, Spa and Hot Tub Code because it is the approved reference candidates can use during the trade examination. Regular practice can help candidates locate code requirements more efficiently.
-
-The additional study references provide technical depth beyond the approved code. They support preparation involving excavation, concrete, shotcrete, pool maintenance, commercial and residential pool standards, spa requirements, Nevada regulations, equipment, and business-law concepts.
-
-Practice-oriented preparation helps candidates identify weaker areas. A candidate with extensive pool-construction experience may need additional code-navigation or business-rule study, while another may need more review of design, soils, concrete, circulation systems, or maintenance.
-
-By combining the approved exam-room code with a broad technical reference package, structured study, and practice-focused preparation, Pass Your Nevada Contractor Exam helps candidates build an organized approach to the Nevada A-10 Commercial and Residential Pools Contractor examination.
 
 ## Frequently Asked Questions
 
@@ -274,15 +147,6 @@ No. Passing the trade exam is one part of the licensing process. Applicants must
 ## More on frequently Asked Questions
 
 The package is best for candidates preparing for the full Nevada A-10 Commercial and Residential Pools examination who want the approved exam-room code along with the broader technical references used for comprehensive pool and spa contractor preparation.
-
-## How does the Commercial and Residential Pools Contractor (A-10) exam work?
-
-The Commercial and Residential Pools Contractor (A-10) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Commercial and Residential Pools Contractor (A-10) options
 

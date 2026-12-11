@@ -68,62 +68,6 @@ Please allow up to 15 business days for Ultimate Books Exam Room Approved packag
 - **Total Initial Payment:** $1,414.
 - **Order Timing:** Please allow up to 15 business days for Ultimate Books Exam Room Approved package orders.
 
-## Exam Details
-
-The Nevada C4-F Sheet Metal Studs Contractor examination is part of the Nevada State Contractors Board licensing process. Nevada uses PSI to administer required contractor examinations after an applicant has submitted the license application and received examination eligibility.
-
-The C4-F trade examination contains **20 questions**. Candidates are allowed **1 hour** to complete the examination and must answer **14 questions correctly** to pass.
-
-The examination is divided into two principal subject areas:
-
-- **Code Requirements:** 4 questions.
-- **Metal Framing Installation:** 16 questions.
-
-Metal Framing Installation represents the majority of the examination. Candidates should devote substantial preparation time to practical sheet metal framing concepts, including layout, track placement, stud spacing, alignment, wall openings, ceiling framing, fasteners, attachment, connections, and coordination with wall and ceiling assemblies.
-
-Code Requirements account for four questions. Candidates should be comfortable using the International Building Code to locate provisions involving wall systems, ceiling assemblies, fire-resistance requirements, construction materials, definitions, tables, and other building-code subjects relevant to nonstructural sheet metal framing.
-
-Because the examination contains only 20 questions, every question represents a meaningful portion of the final score. Careful reading, solid installation knowledge, and efficient reference use are important components of preparation.
-
-## Open Book Test
-
-The Nevada C4-F Sheet Metal Studs Contractor trade examination is an **open-book test**. The **International Building Code, 2018** is the exam-room-approved trade reference included with this package.
-
-Open-book testing allows candidates to consult the approved reference during the examination, but it does not replace the need for practical knowledge. With 20 questions in one hour, candidates have limited time to search broadly through the code. Familiarity with terminology, chapter organization, the index, tables, definitions, exceptions, and cross-references can make code lookups more efficient.
-
-Reference books used in Nevada PSI examinations are subject to testing-center rules. Candidates should work with the same prepared reference throughout their study period so the tab locations and code organization become familiar before exam day.
-
-The books supplied through this Ultimate package are highlighted and tabbed for exam preparation. Candidates should still practice navigating the code independently. A useful method is to identify the subject first, locate the most likely index entry, move to the relevant section, and then read surrounding provisions to determine whether exceptions or referenced sections affect the answer.
-
-Because Metal Framing Installation accounts for 16 of the 20 questions, candidates should not spend all of their preparation time on code navigation. The strongest approach combines practical framing knowledge with enough International Building Code familiarity to handle code-based questions efficiently.
-
-## Licensing Steps
-
-1. **Confirm the C4-F Sheet Metal Studs classification.** Make sure the requested classification matches the work the business intends to perform in Nevada.
-2. **Identify the qualifying individual.** Nevada requires a qualifying individual who has the experience, knowledge, and skills necessary to supervise or perform work in the requested classification.
-3. **Document qualifying experience.** The trade qualifying individual generally must demonstrate four full years of applicable experience within the 15 years immediately before the contractor application is filed.
-4. **Prepare and submit the contractor license application.** The applicant submits the required business, qualifying individual, experience, financial, and supporting information to the Nevada State Contractors Board.
-5. **Receive examination eligibility.** Nevada contractor examinations cannot be scheduled until the application has been submitted and the qualifying individual has received examination authorization.
-6. **Complete the C4-F trade examination.** The qualifying individual must satisfy the Sheet Metal Studs examination requirement unless an applicable waiver is approved.
-7. **Complete the Business and Law requirement.** Nevada generally requires qualifying individuals to satisfy the Construction Management Survey business and law examination requirement unless an applicable waiver applies.
-8. **Complete remaining licensing requirements.** The applicant must satisfy the Nevada State Contractors Board's financial responsibility, bonding, and other applicable requirements before the license is issued.
-
-The **Application Service** included with this Ultimate package provides application-related support while candidates organize the Nevada contractor licensing process.
-
-## State Requirements
-
-The Nevada State Contractors Board identifies C-4F Sheet Metal Studs as a specialty subclassification focused on the erection and installation of sheet metal studs used for ceilings and nonstructural partitions.
-
-The scope is intentionally limited. It does not authorize wood framing and does not authorize structural steel framing. Candidates should therefore prepare specifically for nonstructural light-gauge metal framing rather than treating the C4-F examination as a general framing or structural steel test.
-
-Nevada contractor applicants must designate a qualifying individual. The qualifying individual may be an owner, officer, member, manager, partner, or employee who is actively engaged in the contracting business and meets the applicable qualification requirements.
-
-The trade qualifying individual generally must have at least four full years of experience as a journeyman, supervising employee, or contractor in the requested classification within the 15 years immediately before the application is filed. Nevada may accept qualifying education or training toward a portion of the experience requirement when it meets Board standards.
-
-The Nevada State Contractors Board also requires the contractor application to be submitted before examinations can be scheduled. Once the experience requirement is reviewed and eligibility is issued, the qualifying individual can schedule the required examination through PSI.
-
-Nevada contractor licensing also includes business and law requirements, financial responsibility requirements, and a contractor bond before license issuance. Examination completion is one part of the overall licensing process.
-
 ## Reference Books
 
 - **Included Book: International Building Code, 2018**
@@ -143,46 +87,6 @@ The manual is included for the separate Nevada contractor business and law exami
 The C4-F trade exam is focused primarily on practical metal framing installation. The International Building Code supports the code portion of the examination, but candidates should build strong working knowledge of studs, tracks, partitions, ceiling framing, connections, openings, alignment, and fastening before testing.
 
 All supplied books are highlighted and tabbed for exam preparation. Candidates should use the prepared books regularly throughout the course access period so they become comfortable navigating the references under timed conditions.
-
-## Test Information and Study Materials
-
-A productive Nevada C4-F study plan should emphasize **Metal Framing Installation** because it represents 16 of the 20 examination questions. Candidates should understand how nonstructural sheet metal framing systems are laid out, assembled, connected, aligned, and coordinated with walls and ceilings.
-
-Begin with the main components of the system. Understand the purpose of studs and tracks, how tracks establish wall boundaries, how studs are positioned within tracks, and how framing is arranged around doors and other openings.
-
-Stud spacing, alignment, orientation, fastening, and attachment deserve dedicated review. Candidates should understand why consistent alignment matters and how improper framing can affect the completed wall or ceiling assembly.
-
-Ceiling framing should also be included in preparation because the C-4F scope specifically covers sheet metal studs used for framing ceilings as well as nonstructural partitions. Review support, alignment, attachment, and coordination with adjacent construction.
-
-Openings can require additional framing considerations. Candidates should study how nonstructural metal framing is arranged around door openings, access openings, penetrations, and other interruptions in a wall or ceiling system.
-
-Fasteners and connections are another important part of preparation. Understanding how framing components are connected helps candidates evaluate installation questions involving stability, alignment, track attachment, and framing continuity.
-
-Code Requirements represent four questions, so candidates should incorporate regular International Building Code navigation into their study schedule. Focus on wall and ceiling requirements, fire-resistance provisions, construction materials, definitions, tables, and other subjects related to interior nonstructural framing.
-
-The code index is one of the most useful navigation tools. Practice identifying the main technical term in a question and finding the corresponding index entry. From there, move to the listed section and read enough surrounding material to understand the complete requirement.
-
-Tables and exceptions should receive particular attention. A code provision may state a general rule but then provide an exception or table that changes how the requirement applies. Candidates should avoid stopping at the first sentence that appears to answer the question.
-
-Timed practice can help candidates become more comfortable with the one-hour testing period. Answer practical installation questions efficiently and use targeted code lookups when necessary. If a code search begins taking too long, move on and return to the question later if time remains.
-
-## More on test Information and Study Materials
-
-The business and law portion of the licensing process should also receive dedicated preparation. Use the Construction Business and Law Manual for Nevada to become familiar with Nevada contractor management subjects and the organization of the permitted business reference.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada Sheet Metal Studs Contractor candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and application support.
-
-The Ultimate package combines the **International Building Code, 2018** with the **Construction Business and Law Manual for Nevada**, giving candidates references for both trade and business preparation. All supplied books are highlighted and tabbed to provide an organized starting point for study.
-
-The package also includes **1 year of course access**. Candidates can use that access period to work through metal framing topics, revisit weaker areas, practice exam-style questions, and develop familiarity with the approved references.
-
-Trade-focused study should emphasize the subjects that dominate the examination: studs, tracks, ceiling framing, nonstructural partitions, openings, attachment, fastening, alignment, and practical installation. Code-navigation work can then reinforce those topics by helping candidates locate applicable International Building Code provisions.
-
-The included **Application Service** provides support as candidates organize the licensing process. This allows exam preparation and application tasks to be approached as connected parts of the overall Nevada contractor licensing path.
-
-Pass Your Nevada Contractor Exam's goal is to provide structure and practical preparation rather than shortcuts. Examination performance and license approval depend on the candidate and the Nevada State Contractors Board, but organized trade review, repeated practice, efficient reference use, and application support can help candidates approach the process with greater familiarity.
 
 ## FAQ Section
 
@@ -259,15 +163,6 @@ The trade qualifying individual generally must demonstrate four full years of ap
 ### Does purchasing this package guarantee a Nevada contractor license?
 
 No. The package provides exam preparation, prepared references, course access, and application support. Examination performance and contractor license approval remain subject to the candidate and the Nevada State Contractors Board.
-
-## How does the Sheet Metal Studs Contractor (C-4F) exam work?
-
-The Sheet Metal Studs Contractor (C-4F) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Sheet Metal Studs Contractor (C-4F) options
 

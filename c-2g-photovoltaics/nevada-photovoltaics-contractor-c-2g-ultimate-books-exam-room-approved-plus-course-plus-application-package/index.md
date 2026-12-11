@@ -58,48 +58,6 @@ The Nevada C-2G exam requires preparation across solar photovoltaic system knowl
 - **Package Price:** $1214 plus a refundable deposit of $200, for a total of $1414.
 - **Order Timing:** Please allow up to 15 business days for Ultimate Books Exam Room Approved package orders.
 
-## Exam Details
-
-The Nevada Photovoltaics Contractor (C-2G) exam is connected to photovoltaic contractor knowledge for candidates pursuing the Nevada C-2G contractor classification. Preparation should include photovoltaic system components, electrical code requirements, wiring methods, conductors, raceways, grounding and bonding, overcurrent protection, disconnects, solar modules, inverters, system labeling, electrical calculations, OSHA construction safety, and contractor business and law topics.
-
-Photovoltaic contractor exam questions may describe a solar array condition, conductor sizing issue, equipment grounding requirement, overcurrent protection condition, disconnecting means, inverter installation, module wiring, raceway installation, roof or jobsite safety condition, electrical calculation, business law issue, contract requirement, or project management scenario. Candidates need to read carefully, identify the topic, and apply the correct answer using the supplied reference materials.
-
-**NFPA 70 - National Electrical Code, 2017 edition** supports study of electrical installation requirements. Candidates should review NEC organization, definitions, wiring and protection, wiring methods and materials, equipment for general use, photovoltaic system requirements, grounding and bonding, overcurrent protection, conductor ampacity, raceways, disconnects, and electrical safety-related code language.
-
-**Photovoltaic Systems, 3rd Edition, 2011** supports study of solar photovoltaic technology and installation practices. Candidates should review solar modules, arrays, inverters, charge controllers where applicable, batteries where applicable, system design concepts, wiring, mounting, electrical calculations, grounding, commissioning awareness, troubleshooting concepts, and the practical terminology used in photovoltaic work.
-
-**Code of Federal Regulations - 29 CFR Part 1926 (OSHA)** supports construction safety preparation. Photovoltaic work may involve ladders, roofs, fall hazards, tools, electrical exposure, material handling, personal protective equipment, scaffolds, equipment, temporary access, hazard communication, and general jobsite safety responsibilities. Candidates should review OSHA safety requirements carefully because safety knowledge supports both exam preparation and field work.
-
-**Ugly's Electrical References** supports quick electrical reference review, including formulas, electrical units, conductor information, conversions, tables, calculations, symbols, and practical electrical information. This type of reference can support review of electrical fundamentals that appear in solar and electrical contractor exam preparation.
-
-**Construction Business and Law Manual for Nevada** supports study of Nevada contractor business and law topics. Candidates should review business responsibilities, contracts, project documentation, estimating, scheduling, risk management, safety responsibilities, financial practices, licensing responsibilities, and Nevada-specific contractor business topics connected to the licensing process.
-
-## Open Book Test
-
-The Nevada Photovoltaics Contractor (C-2G) exam is an open book test. Candidates are expected to prepare with the approved references and become familiar with how to locate information efficiently. Open book testing still requires serious preparation because the books can be technical and difficult to use quickly without practice.
-
-The Ultimate package supports open book preparation by providing the supplied exam-room-approved books highlighted and tabbed. Highlighting and tabs can help students organize important areas and move through the references more efficiently during study. Students should still spend time learning each book’s structure, chapter layout, index, tables, formulas, definitions, illustrations, and photovoltaic or electrical topic sections.
-
-Open book does not mean unlimited materials. Candidates should follow current testing rules for approved books, tabs, highlighting, handwritten notes, calculators, and exam-room materials. The exam-room-approved books in this package are the supplied references listed for the Nevada C-2G exam. Students should use those books during course study and practice so they become familiar with the materials before exam day.
-
-## Licensing Steps
-
-The Nevada Photovoltaics Contractor (C-2G) exam may be one step in the contractor licensing process for the applicable Nevada C-2G classification. Passing the exam does not automatically issue a license, approve a business, satisfy every application requirement, or authorize work outside the scope of state rules. Candidates must complete the licensing process required by the appropriate Nevada contractor licensing authority.
-
-A typical preparation path begins with confirming that the Nevada C-2G classification is the correct classification for the work the candidate intends to perform. Candidates should review current application requirements, business information, financial or insurance-related requirements, experience requirements, fees, identification requirements, examination approval, testing procedures, and any supporting documentation required for licensing.
-
-The Ultimate package includes **Application Service**, which helps support candidates through the application side of the licensing process. Application Service is included with this package and is intended to help students move through required application steps in a more organized way. Candidates remain responsible for meeting all current state requirements, providing accurate information, submitting required documents, and following the licensing authority’s rules.
-
-After confirming the correct license classification, students can use the included course access and supplied books to prepare for the exam. A strong study plan includes reviewing each reference, learning how the books are organized, working through course materials, practicing reference navigation, reviewing missed topics, and repeating difficult subjects until they become more familiar.
-
-## State Requirements
-
-Nevada contractor licensing requirements may include application approval, examination requirements, business documentation, financial information, insurance or bonding requirements, fees, experience information, identification, and other supporting documents. Requirements can vary by classification, so candidates preparing for the Nevada Photovoltaics Contractor (C-2G) exam should review the current requirements for the exact license classification they are pursuing.
-
-Photovoltaic contractor work may involve electrical code compliance, solar equipment installation, wiring methods, grounding and bonding, conductor sizing, overcurrent protection, disconnecting means, rooftop safety, material handling, electrical safety, project documentation, customer contracts, permit coordination, and inspection coordination. Candidates should understand that exam preparation and licensing approval are separate responsibilities. This package supports exam preparation and includes Application Service, but the licensing authority determines eligibility, license approval, license issuance, renewal requirements, and scope of work.
-
-Students should use the included 1 year of course access to build a study schedule that covers the supplied references, photovoltaic system knowledge, NEC navigation, OSHA safety, electrical reference review, business and law topics, and missed-topic review. Trade experience is valuable, but exam preparation should also include consistent reference practice and structured review.
-
 ## Reference Books
 
 - **Included Book: NFPA 70 - National Electrical Code, 2017 edition**
@@ -127,38 +85,6 @@ Exam-room-approved construction safety reference for OSHA jobsite safety require
 Exam-room-approved electrical reference for formulas, calculations, tables, symbols, and practical electrical information.
 - **Construction Business and Law Manual for Nevada**
 Included business and law reference for Nevada contractor business practices, project administration, and licensing-related study.
-
-## Test Information and Study Materials
-
-The Ultimate package helps candidates prepare by combining books, course access, and application support. The supplied books are highlighted and tabbed, giving students a more organized reference set for study and exam preparation. The included course access gives students a structured way to review topics and build stronger familiarity with photovoltaic contractor exam content over time.
-
-Students should begin by becoming familiar with each included book. The National Electrical Code should be used for code-based electrical installation requirements and photovoltaic electrical topics. Photovoltaic Systems should be used for solar system design concepts, components, installation methods, and solar trade terminology. OSHA should be used for construction safety. Ugly's Electrical References should be used for quick electrical review and calculations. Construction Business and Law Manual for Nevada should be used for contractor business and law preparation.
-
-Photovoltaic topics should include solar modules, arrays, conductors, wiring methods, inverters, disconnects, overcurrent protection, grounding and bonding, equipment installation, mounting awareness, labeling concepts, testing awareness, commissioning concepts, and troubleshooting basics. Candidates should practice connecting solar system questions back to the appropriate reference.
-
-NEC navigation should receive consistent attention. Students should learn how to use the table of contents, index, article headings, tables, definitions, exceptions, informational notes, and photovoltaic-specific code sections. Open book exams can be challenging when students do not know where to look. Repeated reference practice helps improve speed and confidence.
-
-Electrical calculation review may include conductor ampacity, voltage drop awareness, circuit calculations, overcurrent protection, grounding and bonding sizing concepts, and electrical unit relationships. Ugly's Electrical References can support review of formulas and common electrical information, while the NEC should be used for code-based requirements.
-
-Safety topics are also important. Photovoltaic work can involve rooftops, ladders, fall hazards, electrical exposure, tools, material handling, weather conditions, and site coordination. Candidates should review OSHA topics such as personal protective equipment, fall protection, ladders, scaffolds, electrical safety awareness, hazard communication, and general construction safety practices.
-
-Business and law topics should not be overlooked. Contractors must understand contracts, estimating, scheduling, documentation, financial practices, risk management, customer communication, safety responsibilities, and project administration. The included Construction Business and Law Manual for Nevada supports this part of preparation.
-
-## More on test Information and Study Materials
-
-Reference navigation should be practiced throughout the 1 year of course access. Students should learn how each book is organized, where major topics are located, and how to use indexes, tables, headings, formulas, illustrations, and tabs. The highlighted and tabbed books can help support study organization, but students still need to practice using the references before exam day.
-
-The total package price is **$1414**, consisting of **$1214 plus a refundable deposit of $200**. Please allow up to **15 business days** for Ultimate Books Exam Room Approved package orders.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps candidates prepare for the Nevada Photovoltaics Contractor (C-2G) exam with organized study guidance, photovoltaic trade-focused review, NEC navigation support, safety review, business and law preparation, course access, and application support. Contractor exams can be challenging because they require practical trade knowledge, code familiarity, electrical safety awareness, and the ability to use multiple references efficiently.
-
-The Ultimate package gives students a structured way to prepare with the supplied exam-room-approved books, 1 year of course access, and Application Service included. The highlighted and tabbed books help support reference organization. The course access helps students review important topics over time. Application Service adds support for the licensing application side of the process.
-
-Pass Your Nevada Contractor Exam supports preparation by helping students move from passive reading to organized review. Students can work through course materials, study the supplied books, practice finding information, and build confidence with the references before exam day. This package is promotional, practical, and designed to support a more focused approach to preparation.
-
-Pass Your Nevada Contractor Exam does not guarantee a passing score, licensing approval, employment, earnings, state approval, or any specific exam outcome. Success depends on the candidate’s study effort, trade knowledge, reference skills, test performance, and compliance with Nevada licensing requirements.
 
 ## FAQ Section
 
@@ -201,15 +127,6 @@ No. This package supports exam preparation, but it does not guarantee a passing 
 ### Will passing the exam automatically give me a Nevada contractor license?
 
 No. Passing the exam may satisfy one requirement, but licensing approval is controlled by the appropriate Nevada licensing authority. Candidates must meet all current application, documentation, business, and licensing requirements.
-
-## How does the Photovoltaics Contractor (C-2G) exam work?
-
-The Photovoltaics Contractor (C-2G) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Photovoltaics Contractor (C-2G) options
 

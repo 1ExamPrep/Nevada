@@ -63,54 +63,6 @@ The training is useful for Nevada residential wiring contractor candidates, resi
 
 [Live Class Schedule](https://1examprep.com/pages/live-classes) The live training schedule is organized around the books and technical references used on the exam. [Click Here to View the Current Live Class Schedule](https://1examprep.com/pages/live-classes)
 
-## Exam Details
-
-The Nevada Residential Wiring Contractor (C-2F) exam preparation path is connected to residential electrical code knowledge, dwelling unit wiring, electrical calculations, conductor sizing, wiring methods, services, feeders, branch circuits, grounding and bonding, overcurrent protection, boxes, raceways, cables, residential equipment, electrical terminology, jobsite safety awareness, and the ability to apply NEC language to exam-style questions. Students preparing with this live virtual plus self-study training should be ready to work directly with the NEC 2017 and practice open book lookup under timed conditions.
-
-- **Exam Name:** Nevada Residential Wiring Contractor (C-2F) Exam
-- **Product Type:** Live Virtual + Self Study Training
-- **Question Format:** Multiple-choice exam preparation
-- **Test Format:** Open book electrical code-based examination preparation
-- **Study Reference:** NFPA 70 - National Electrical Code, 2017 edition.
-- **Books Not Allowed in Exam Room:** Ugly's Electrical References; Code of Federal Regulations - 29 CFR Part 1926 (OSHA).
-- **Study Focus:** NEC 2017 navigation, residential wiring contractor knowledge, dwelling unit wiring, electrical calculations, services, feeders, branch circuits, conductor sizing, grounding and bonding, overcurrent protection, wiring methods, raceways, boxes, cables, residential equipment, definitions, tables, and reference navigation.
-
-The *NFPA 70 - National Electrical Code, 2017 edition* supports review of electrical installation requirements, definitions, general requirements, wiring and protection, wiring methods and materials, equipment for general use, dwelling unit wiring, services, feeders, branch circuits, grounding and bonding, overcurrent protection, conductors, raceways, boxes, cables, residential equipment, tables, notes, exceptions, and calculation-based electrical code application. Students should become comfortable using NEC articles, article parts, section numbers, definitions, notes, tables, exceptions, informational notes, and index entries.
-
-## Open Book Test
-
-The Nevada Residential Wiring Contractor (C-2F) exam should be prepared for as an open book electrical code-based test. Candidates should prepare to use the approved reference material during the exam, but open book testing still requires serious study. Residential wiring contractor questions reward students who can identify the topic, locate the correct NEC article or table, apply related definitions, read exceptions carefully, complete calculations accurately, and answer efficiently.
-
-Open book preparation should focus on both residential wiring knowledge and NEC navigation. Students should practice using the table of contents, index, Article 100 definitions, article titles, section numbers, part headings, tables, notes, exceptions, informational notes, and calculation references in the *NFPA 70 - National Electrical Code, 2017 edition*. Strong preparation includes learning where common residential electrical topics are located and practicing how to move through the NEC without wasting time.
-
-Students should also understand that not every study reference is automatically allowed into the exam room. *Ugly's Electrical References* and *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* are listed with this product as books not allowed in the exam. Students may use them outside the exam room for general review, calculations, electrical terminology, formulas, safety awareness, and construction safety concepts, but open book exam practice should be centered on the approved NEC 2017 reference.
-
-## Licensing Steps
-
-The Nevada Residential Wiring Contractor (C-2F) exam may be part of a broader contractor licensing, residential wiring classification, qualifying party, business, application, registration, employment, or jurisdiction approval process. Requirements, applications, classifications, experience documentation, fees, approval steps, bond or insurance responsibilities, business requirements, renewal responsibilities, and exam-day instructions are controlled by the applicable authority or organization requiring the exam. Students should follow the current instructions for their specific Nevada residential wiring contractor path.
-
-A practical preparation path for this live virtual plus self-study training may include the following steps:
-
-- Confirm that the Nevada Residential Wiring Contractor (C-2F) exam matches your contractor licensing, classification, qualifying party, employment, or business goal.
-- Gather the study reference listed for this product.
-- Review the *NFPA 70 - National Electrical Code, 2017 edition* for definitions, general requirements, wiring and protection, wiring methods, equipment, dwelling unit wiring, services, feeders, branch circuits, grounding and bonding, and electrical calculations.
-- Use *Ugly's Electrical References* only as outside-the-exam study support, since it is listed as not allowed in the exam room.
-- Use *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* only as outside-the-exam study support, since it is listed as not allowed in the exam room.
-- Attend live virtual training sessions according to the posted class schedule.
-- Use self-study time to reinforce topics covered during training.
-- Practice identifying the correct NEC article for each residential wiring contractor exam-style question.
-- Practice using the NEC index, table of contents, definitions, and tables quickly.
-- Complete timed open book lookup drills to build exam pacing.
-- Review current exam-day rules for identification, scheduling, reference materials, calculators, prohibited materials, and testing procedures.
-
-## State Requirements
-
-Nevada Residential Wiring Contractor (C-2F) requirements may vary by application process, experience requirement, approval process, classification requirement, contractor qualification, business requirement, registration requirement, renewal obligation, and current instructions. Students preparing for the Nevada Residential Wiring Contractor (C-2F) exam should make sure they are following the correct path and using the correct reference for their exam preparation.
-
-The live virtual plus self-study training product supports exam preparation by helping students review the NEC 2017 for the Nevada Residential Wiring Contractor (C-2F) exam path. It does not replace official applications, eligibility requirements, experience documentation, testing rules, license approvals, registration approvals, contractor approvals, business approvals, employment requirements, renewal responsibilities, bonding requirements, insurance requirements, or jurisdiction requirements. Students should complete all required steps connected to the authority or organization requiring the exam.
-
-Students should also understand the relationship between exam preparation and residential wiring contractor responsibility. Passing an exam may be one part of the process, but additional steps may apply depending on the contractor classification, approval process, business structure, qualifying party rules, supervision requirements, local rules, and current instructions. Candidates should pay close attention to responsibilities that may apply to dwelling unit wiring, residential services, feeders, branch circuits, conductor sizing, grounding and bonding, overcurrent protection, wiring methods, equipment installation, safety practices, documentation, and code compliance.
-
 ## Reference Books
 
 - **NFPA 70 - National Electrical Code, 2017 edition**
@@ -124,50 +76,6 @@ The reference is listed as not allowed in the exam room. It may support outside-
 
 - **NFPA 70 - National Electrical Code, 2017 edition**
 The approved exam-room reference listed for this product. Students should focus open book exam practice on navigating this code reference efficiently.
-
-## Test Information and Study Materials
-
-Students preparing for the Nevada Residential Wiring Contractor (C-2F) exam should use live virtual training, self-study structure, and the NEC 2017 together. The preparation process should include NEC navigation, definition review, index practice, article practice, table practice, calculation setup, residential service review, feeder review, branch circuit review, dwelling unit wiring review, conductor sizing review, grounding and bonding review, overcurrent protection review, wiring method review, raceway review, cable review, box review, residential equipment review, safety awareness, and timed lookup drills.
-
-The *NFPA 70 - National Electrical Code, 2017 edition* should be studied for code-based residential wiring contractor questions. Students should review Article 100 definitions, general requirements, branch circuits, feeders, services, overcurrent protection, grounding and bonding, wiring methods, conductors, raceways, boxes, cabinets, panelboards, dwelling unit requirements, residential loads, receptacle requirements, lighting outlet concepts, appliances, and conditions that affect residential electrical installation requirements.
-
-Residential branch circuit topics should be studied carefully. Students should review receptacle outlets, lighting outlets, small appliance branch circuits, laundry circuits, bathroom circuits, garage-related requirements, outdoor outlets, kitchens, dwelling unit areas, GFCI protection awareness, AFCI protection awareness, conductor sizing, overcurrent protection, and circuit arrangement concepts. Residential wiring contractor questions often test the ability to apply NEC requirements to common dwelling unit conditions.
-
-NEC table navigation should be a major part of preparation. Students should practice reading table headings, footnotes, conditions of use, temperature correction, ampacity adjustment awareness, conductor insulation types, raceway fill information, box fill rules, grounding conductor information, service and feeder calculation references, and other tables that support residential wiring contractor exam topics.
-
-Grounding and bonding should receive focused attention. Students should review grounding electrode systems, grounding electrode conductors, bonding jumpers, equipment grounding conductors, grounded conductors, service grounding, feeder grounding, branch circuit grounding, bonding of raceways, bonding of enclosures, bonding of equipment, and terminology that separates grounding from bonding. Residential electrical questions often require careful reading because similar terms can lead to different NEC requirements.
-
-## More on test Information and Study Materials
-
-Services, feeders, and branch circuits should be reviewed as separate but connected topics. Students should understand how residential service equipment, service conductors, feeder conductors, branch circuits, overcurrent protection, conductor ampacity, equipment ratings, continuous loads, noncontinuous loads, and dwelling load calculation concepts work together. Questions may describe a residence, service arrangement, load condition, conductor condition, or equipment condition and require the student to locate the correct NEC requirement.
-
-Electrical calculations should be practiced regularly. Students should review single-phase relationships, conductor ampacity, adjustment factors, correction factors, voltage drop awareness, box fill, raceway fill, residential service calculation concepts, feeder calculation concepts, dwelling calculations, branch circuit calculations, demand factors, and basic conversion work. Calculation questions require organized setup, careful use of units, and accurate table selection.
-
-Wiring methods and materials should be part of the regular study routine. Students should review raceways, cables, conductors, fittings, boxes, junction boxes, cabinets, installation requirements, securing and supporting awareness, conductor protection, fill requirements, equipment connections, and conditions that affect allowed residential installations. Residential wiring contractor candidates should be comfortable distinguishing between wiring method topics, conductor topics, raceway topics, box topics, cable topics, and equipment topics.
-
-Residential equipment topics should be studied in relation to dwelling unit electrical systems. Students should review panelboards, disconnecting means, receptacles, switches, lighting equipment, appliances, equipment ratings, grounding and bonding requirements, and installation conditions. These topics often require students to connect general NEC rules with residential conditions.
-
-Students should use *Ugly's Electrical References* only as an outside-the-exam study support book when reviewing electrical formulas, common reference tables, calculations, symbols, terminology, and quick-reference field concepts. Because this book is listed as not allowed in the exam, the student’s exam-room preparation should not depend on flipping through that text during the test. A better approach is to use it for background support, then return to the NEC 2017 to practice locating the code sections that support exam answers.
-
-## More on test Information and Study Materials
-
-Students should use *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* only as outside-the-exam study support when reviewing construction safety awareness and OSHA-related jobsite concepts. Because this reference is listed as not allowed in the exam, students should not depend on it as an exam-room book. Safety awareness is still important for residential wiring contractors, but open book exam practice should remain focused on the approved NEC reference.
-
-Definitions should be reviewed throughout preparation. NEC terminology is precise, and a defined term may control the correct answer. Students should practice looking up terms related to service, feeder, branch circuit, conductor, grounded conductor, equipment grounding conductor, bonding jumper, overcurrent device, raceway, box, cabinet, panelboard, dwelling unit, continuous load, accessible, readily accessible, wet location, damp location, GFCI, AFCI, and qualified person.
-
-Open book preparation should include timed lookup drills. A useful drill is to choose a residential wiring topic, read a question, identify keywords, use the NEC index or table of contents, locate the applicable section, check related definitions, review any table or exception, and answer. Another drill is to choose a calculation topic, identify the required code method, write the known values, confirm the units, use the correct table, complete the calculation, and check whether the answer makes electrical sense.
-
-A strong study routine should include repeated review of the NEC 2017. Students can begin with NEC organization, then move into definitions, dwelling unit wiring, services, feeders, branch circuits, grounding and bonding, conductor sizing, overcurrent protection, wiring methods, raceway fill, box fill, residential equipment requirements, safety awareness, and electrical calculations. This kind of structured review helps students prepare more confidently for the Nevada Residential Wiring Contractor (C-2F) exam.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps students prepare for the Nevada Residential Wiring Contractor (C-2F) exam through live virtual training, self-study structure, organized study guidance, trade-focused review, reference-based preparation, and confidence-building study support. This product is designed to help students actively review the NEC 2017, follow a structured preparation path, and become more comfortable with the open book nature of the exam.
-
-The live virtual training format helps students stay organized while working through residential wiring contractor exam topics. The self-study portion gives students time to review the listed reference, strengthen weaker areas, revisit class topics, practice NEC lookup, review calculations, study table use, and build confidence with residential wiring contractor exam questions.
-
-For students with residential wiring field experience, service experience, rough-in experience, trim-out experience, maintenance experience, cable installation experience, panel experience, supervision experience, safety awareness, or estimating awareness, this product helps connect practical knowledge to exam-style preparation. For students newer to Nevada Residential Wiring Contractor (C-2F) exam preparation, the training helps break the study process into smaller, more manageable NEC, calculation, wiring method, grounding and bonding, service, feeder, branch circuit, dwelling unit, residential equipment, safety, and reference navigation topics.
-
-Pass Your Nevada Contractor Exam supports students through organized study guidance, trade-focused review, practice-oriented preparation, NEC 2017 review, residential wiring contractor knowledge review, dwelling unit wiring review, services review, feeder review, branch circuit review, conductor sizing review, grounding and bonding review, overcurrent protection review, wiring method review, raceway review, box fill review, cable review, equipment review, calculation practice, terminology review, table use, reference navigation practice, and confidence-building study structure. This product does not guarantee a passing score, license approval, employment, jurisdiction approval, contractor approval, business approval, or any specific exam outcome, but it gives students a more organized way to prepare for the Nevada Residential Wiring Contractor (C-2F) exam.
 
 ## FAQ Section
 
@@ -224,15 +132,6 @@ The listing is for live virtual plus self-study training. Students should review
 ### Does this product guarantee that I will pass the exam?
 
 No. This product supports preparation through live virtual training, self-study structure, reference-based review, and organized study guidance, but it does not guarantee a passing score, license approval, employment, jurisdiction approval, contractor approval, business approval, or any specific exam outcome.
-
-## How does the Residential Wiring Contractor (C-2F) exam work?
-
-The Residential Wiring Contractor (C-2F) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Residential Wiring Contractor (C-2F) options
 

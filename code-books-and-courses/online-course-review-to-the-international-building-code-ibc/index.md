@@ -43,15 +43,6 @@ The *Online Course Review to the International Building Code (IBC)®* by Pass Yo
 
 This course includes the following modules
 
-## How does the Code Books, Courses and Practice Tests exam work?
-
-The Code Books, Courses and Practice Tests items are national exams, references and short courses that sit beside the exam prep for the Nevada licenses on this site.
-
-- ICC and NASCLA exams are national exams; each candidate bulletin lists the references allowed and the code edition.
-- Nevada electrician ID cards use ICC national exams, and the Clark County special inspector modules are ICC exams too.
-- Nevada contractor trade exams are closed book except for the code references named in the PSI outline.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
-
 ## Other Code Books, Courses and Practice Tests options
 
 [**Online Practice Questions (any state)** Online Practice Exam for Code of Federal Regulations, (OSHA)… $59.95](https://passyournevadacontractorexam.com/code-books-and-courses/online-practice-exam-for-code-of-federal-regulations-osha-29-part-1926/) · [**Online Practice Questions (any state)** Online Course Review to the International Plumbing Code (IPC… $79.99](https://passyournevadacontractorexam.com/code-books-and-courses/online-course-review-to-the-international-plumbing-code-ipc/) · [**Online Exam Prep Course (any state)** Ray Holder's 2014 Journeyman's Electrician Licensing Tests; … $129.95](https://passyournevadacontractorexam.com/code-books-and-courses/ray-holder-s-2014-journeyman-s-electrician-licensing-tests-online-course/) · [**Online Exam Prep Course (any state)** Ray Holder's 2014 Master Electrician Exam Questions Tests; O… $129.95](https://passyournevadacontractorexam.com/code-books-and-courses/ray-holder-s-2014-master-electrician-exam-questions-tests-online-course/) · [**Online Exam Prep Course (any state)** National Electrical Code Webinar - Complete Series [Parts 1 … $395](https://passyournevadacontractorexam.com/code-books-and-courses/national-electrical-code-webinar-complete-series-parts-1-5/) [Compare every Code Books, Courses and Practice Tests package →](https://passyournevadacontractorexam.com/code-books-and-courses/) [Choose a different license →](https://passyournevadacontractorexam.com/)

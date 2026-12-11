@@ -51,37 +51,6 @@ Online exam prep gives candidates the flexibility to organize study around the m
 
 Because the examination is closed book, practice-oriented study is especially important. Candidates should work on understanding why particular procedures are used, how materials are selected and installed, and how jobsite conditions affect the completed work. Building that practical understanding makes technical information easier to recall during the examination.
 
-## Exam Details
-
-The Nevada C-17 Lathing and Plastering trade examination is administered through PSI for candidates who receive examination eligibility through the Nevada State Contractors Board.
-
-- **Exam:** Nevada C-17 Lathing and Plastering
-- **Number of Questions:** 45
-- **Time Allowed:** 1.5 hours
-- **Minimum Passing Score:** 32 correct answers
-- **Testing Provider:** PSI
-
-The C-17 examination content outline is divided into six major technical areas:
-
-- **Safety:** 5 questions
-- **Surface Preparation:** 11 questions
-- **Drywall:** 5 questions
-- **Application:** 10 questions
-- **Base and Finish Coat:** 9 questions
-- **Sheet Metal:** 5 questions
-
-Surface Preparation is the largest category with 11 questions. Candidates should understand how substrates are inspected and prepared before lath, plaster, stucco, gypsum, or related materials are installed. Study should include cleaning, condition of the base, bonding considerations, moisture-related conditions, attachment surfaces, and the preparation steps required before finish materials are applied.
-
-Application contains 10 questions and is another major part of the examination. Preparation should include hand and mechanical application methods, work sequence, plaster and stucco procedures, material handling, tools, and techniques used to create a consistent finished system.
-
-Base and Finish Coat contains nine questions. Candidates should understand the relationship between base materials, plaster coats, finish coats, curing, preparation between coats, thickness considerations, and finishing techniques.
-
-Safety contains five questions. Candidates should review construction safety involving scaffolds, ladders, personal protective equipment, tools, fall hazards, material handling, respiratory concerns, and other jobsite conditions associated with lathing, plastering, drywall, and stucco work.
-
-Drywall contains five questions. Study should include gypsum wallboard and sheathing, installation concepts, suspended gypsum ceilings, finishing, accessories, and practical gypsum construction subjects relevant to the broader C-17 classification.
-
-Sheet Metal contains five questions. Candidates should review sheet-metal studs used to frame ceilings and nonstructural partition walls and understand how these framing components relate to drywall and interior finish construction.
-
 ## Closed Book Test
 
 The Nevada C-17 Lathing and Plastering trade examination is a **closed-book test**. The technical references used during preparation are not allowed into the examination room.
@@ -102,46 +71,6 @@ The Gypsum Construction Handbook supports preparation for gypsum products, drywa
 
 A useful closed-book strategy is to study by concept rather than page number. Candidates should understand the sequence of work, the purpose of specific materials, the relationship between lath and plaster systems, and the safety reasoning behind common procedures. This approach can make information easier to remember and apply during the test.
 
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the C-17 Lathing and Plastering classification. Applicants must complete the applicable contractor licensing requirements before a license can be issued.
-
-1. **Confirm the C-17 classification.** Determine that Lathing and Plastering matches the type of work the contracting business intends to perform.
-2. **Identify the qualifying individual.** Designate the person who will satisfy the trade qualification requirements for the business.
-3. **Document qualifying experience.** Prepare appropriate records demonstrating relevant experience in lathing, plastering, drywall, stucco, sheet-metal framing, or other work directly related to the C-17 classification.
-4. **Prepare the contractor license application.** Gather the required business information, qualifying-party documentation, financial information, and supporting records.
-5. **Submit the application to the Nevada State Contractors Board.** The Board reviews the application and evaluates the applicant's qualifications.
-6. **Complete applicable background requirements.** Follow the fingerprint and background procedures associated with Nevada contractor licensing.
-7. **Provide applicable financial information.** Nevada evaluates financial responsibility as part of the licensing process.
-8. **Receive examination eligibility.** Eligible qualifying individuals can proceed with the required examinations after Board authorization.
-9. **Schedule the C-17 examination through PSI.** Arrange the trade examination after receiving examination eligibility.
-10. **Prepare for the closed-book trade examination.** Review Safety, Surface Preparation, Drywall, Application, Base and Finish Coat, and Sheet Metal.
-11. **Prepare for contractor Business and Law.** Nevada contractor applicants generally must also satisfy the Contractor Management Survey requirement unless an applicable waiver is approved.
-12. **Complete required examinations.** Meet the applicable trade and management qualification requirements.
-13. **Complete final licensing requirements.** Address applicable financial responsibility, bonding, and remaining Board requirements before license issuance.
-
-Candidates should treat the examination and license application as related but separate parts of the process. Technical preparation helps with the C-17 trade test, while organized documentation supports the licensing application and qualification review.
-
-## State Requirements
-
-The Nevada C-17 Lathing and Plastering classification includes several related types of specialty construction work. Understanding the classification scope can help candidates connect exam preparation with the work they may perform under the license.
-
-The lathing portion includes selecting and applying wood and metal lath and other materials designed to provide a suitable base for plaster coatings. Candidates should understand how the lath system supports the plaster application and why proper installation is important to the completed surface.
-
-The plastering portion includes coating surfaces with plaster materials and installing lath or another suitable base for plaster. Preparation should include materials, mixing, application, base coats, finish coats, curing, and finishing procedures.
-
-The classification also includes drywall work involving the installation and coating of gypsum wallboard and sheathing, including suspended ceiling systems made of gypsum wallboard.
-
-Acoustical tile work within the classification includes installation of appropriate acoustical materials and preparation of the surface receiving the tile. Candidates should understand how this type of finish work fits within the broader C-17 scope.
-
-The C-17 classification also includes coatings of stucco and cement applied by manual or mechanical methods. Surface preparation, appropriate bases, application methods, and finishing procedures are therefore important trade subjects.
-
-Sheet-metal stud work includes the installation of sheet-metal studs used to frame ceilings and nonstructural partition walls. This area is represented directly on the trade examination.
-
-For the standard Nevada contractor licensing pathway, the Trade Qualified Individual generally must demonstrate at least four years of qualifying experience as a journeyman, foreman, supervising employee, or contractor in the requested classification.
-
-Nevada contractor applicants must also satisfy applicable financial responsibility, background, bonding, trade qualification, and management qualification requirements before the contractor license can be issued.
-
 ## Reference Books
 
 - **Plastering Skills, 1984**
@@ -158,48 +87,6 @@ Plastering Skills can be used to connect surface preparation, lath, plaster mate
 OSHA study should emphasize recognition of safe work practices. Candidates should be able to identify unsafe conditions and proper procedures without relying on the regulation text during the examination.
 
 The Gypsum Construction Handbook can support preparation for the drywall portion of the exam and help candidates understand gypsum products, wall and ceiling systems, finishing procedures, assemblies, and related construction methods.
-
-## Test Information and Study Materials
-
-A productive Nevada C-17 study plan should follow the examination content weighting while also accounting for the closed-book format. Candidates should spend the most time on the largest categories but still review every subject area.
-
-**Prioritize Surface Preparation.** Surface Preparation contains 11 questions and is the largest section. Review substrates, cleaning, lath bases, bonding conditions, attachment surfaces, moisture considerations, and preparation required before coatings or finishes are applied.
-
-**Study Application procedures carefully.** Application contains 10 questions. Review material handling, mixing, placement, hand and mechanical application, plastering and stucco methods, work sequence, and appropriate tools.
-
-**Understand Base and Finish Coat work.** The category contains nine questions. Study the purpose and sequence of base coats, finish coats, curing, surface condition between coats, and finishing methods.
-
-**Prepare Safety for recall.** Safety contains five questions. Since OSHA cannot be used during the examination, study scaffolds, ladders, PPE, fall hazards, tools, and material handling until the correct procedures are familiar.
-
-**Review Drywall.** Study gypsum wallboard, sheathing, ceilings, partitions, installation, finishing, assemblies, and related materials using the Gypsum Construction Handbook.
-
-**Review Sheet Metal.** Study the installation of sheet-metal studs used in ceilings and nonstructural partition walls and understand their relationship to drywall and interior finish systems.
-
-**Use active recall.** After studying a topic, close the book and summarize the procedure or concept from memory. Closed-book preparation improves when candidates practice recalling information instead of only rereading it.
-
-**Work through practice-oriented questions.** Use practice questions to identify weak areas. When a question is missed, return to the corresponding topic and review the underlying concept rather than memorizing the answer alone.
-
-**Practice with the examination time limit in mind.** Candidates have 1.5 hours to complete 45 questions. Timed practice can help establish a steady pace and reduce the tendency to spend too long on difficult questions.
-
-**Separate trade preparation from Business and Law study.** Nevada contractor licensing generally includes a separate management requirement, so candidates should organize Business and Law preparation independently from C-17 technical review.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada Lathing and Plastering Contractor candidates through organized study guidance, trade-focused review, practice-oriented preparation, closed-book exam study, and confidence-building study structure.
-
-The online course helps candidates break the C-17 examination into manageable technical subjects. Surface Preparation, Application, Base and Finish Coat, Safety, Drywall, and Sheet Metal can each receive focused review instead of being studied as one broad topic.
-
-Trade-focused preparation helps candidates connect lathing, plastering, gypsum construction, stucco, safety, and sheet-metal framing with the practical work represented by the C-17 classification. This makes it easier to study by system and procedure rather than by isolated terminology.
-
-Practice-oriented preparation is particularly useful for a closed-book examination. Candidates can use exam-style questions to test recall, identify weak subjects, and return to the appropriate study material for additional review.
-
-Structured review also helps candidates focus study time where it matters most. Surface Preparation, Application, and Base and Finish Coat make up a substantial portion of the exam, while Safety, Drywall, and Sheet Metal remain important for reaching the required passing score.
-
-The online format allows candidates to revisit difficult subjects and repeat review as needed. Someone with strong plastering experience but weaker drywall knowledge can spend additional time on gypsum construction, while another candidate may need more focus on safety or surface preparation.
-
-Closed-book exam preparation requires confidence in learned trade knowledge. Pass Your Nevada Contractor Exam supports that goal through organized review, repeated practice, and study structure designed to reinforce understanding rather than simple memorization.
-
-By combining online flexibility, lathing and plastering trade review, gypsum construction study, OSHA safety preparation, practice-oriented learning, and closed-book exam preparation, Pass Your Nevada Contractor Exam provides a structured preparation path for professionals pursuing the Nevada C-17 Lathing and Plastering Contractor license.
 
 ## Frequently Asked Questions
 
@@ -260,15 +147,6 @@ Study by trade concept, use active recall, work through practice questions, revi
 ### How does online preparation help with the C-17 exam?
 
 Online preparation lets candidates review each technical category separately, revisit weak subjects, repeat practice-oriented study, and build a consistent preparation routine around their schedule.
-
-## How does the Lathing and Plastering Contractor (C-17) exam work?
-
-The Lathing and Plastering Contractor (C-17) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Lathing and Plastering Contractor (C-17) options
 

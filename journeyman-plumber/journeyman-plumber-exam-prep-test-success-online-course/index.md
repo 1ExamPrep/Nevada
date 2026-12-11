@@ -65,15 +65,6 @@ Includes:
 
  Based on the 2021 Uniform Plumbing Code
 
-## How does the Journeyman Plumber exam work?
-
-The Journeyman Plumber card is issued by a local plumbing board. The board approves you to test, then tells you how to book the open-book code exam; the card arrives after you pass.
-
-- Nevada journeyman plumber cards are issued by local boards, not by the Contractors Board.
-- In Reno the journeyman plumbing exam is open book and written to the 2024 Uniform Plumbing Code.
-- Plumbing contractors also need an NSCB license, such as C-1 Plumbing and Heating or C-1D Plumbing, with the CMS exam.
-- Packages here cover the 2024 IPC and the 2021 UPC, so check which code your local board tests before you order.
-
 ## Other Journeyman Plumber options
 
 [**Study Guide and Online Course** 2026 Nevada Journeyman Plumber Exam Prep Study Guide & Onlin… $119.99](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-prep-study-guide-and-online-course/) · [**Study Guide** 2026 Nevada Journeyman Plumber Exam Prep Study Guide $59.99](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-prep-study-guide/) · [**Complete Package** 2026 Nevada Journeyman Plumber Exam Complete Books, Tabs & C… $354.99](https://passyournevadacontractorexam.com/journeyman-plumber/2026-nevada-journeyman-plumber-exam-complete-books-tabs-and-course-package/) · [**Study Guide (any state)** Journeyman Plumber Exam Study Guide $59.95](https://passyournevadacontractorexam.com/journeyman-plumber/journeyman-plumber-exam-study-guide/) [Compare every Journeyman Plumber package →](https://passyournevadacontractorexam.com/journeyman-plumber/) [Choose a different license →](https://passyournevadacontractorexam.com/)

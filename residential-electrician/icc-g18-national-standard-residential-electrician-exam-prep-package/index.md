@@ -69,16 +69,6 @@ Use the online course structure to tailor your prep to your individual learning 
 
 **Examination Outline **- This examination is OPEN BOOK
 
-## How does the Residential Electrician (ICC G18) exam work?
-
-The Residential Electrician (ICC G18) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- In Reno, the G17 and G18 exams need no pre-approval: you book them through ICC and send the score report to ESP.
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
-
 ## Other Residential Electrician (ICC G18) options
 
 [**Online Exam Prep Course** Nevada Residential Electrician (ICC - R18) Exam - Online Exa… $295](https://passyournevadacontractorexam.com/residential-electrician/nevada-residential-electrician-icc-r18-exam-online-exam-prep/) · [**Online Exam Prep Course** Reno Nevada Residential Electrician (ICC - G18-N) Exam - Onl… $295](https://passyournevadacontractorexam.com/residential-electrician/reno-nevada-residential-electrician-icc-g18-n-exam-online-exam-prep/) · [**Book Package** Reno Nevada Residential Electrician (ICC - G18-N) Exam Book … $225](https://passyournevadacontractorexam.com/residential-electrician/reno-nevada-residential-electrician-icc-g18-n-exam-book-package/) · [**Book Package** Reno Nevada Residential Electrician (ICC - T18-N) Exam Book … $225](https://passyournevadacontractorexam.com/residential-electrician/reno-nevada-residential-electrician-icc-t18-n-exam-book-package/) · [**Book Package** Nevada Residential Electrician (ICC - R18) Exam Book Package $545](https://passyournevadacontractorexam.com/residential-electrician/nevada-residential-electrician-icc-r18-exam-book-package/) · [**Highlighted and Tabbed Books** Reno Nevada Residential Electrician (ICC - G18-N) Highlighte… $425](https://passyournevadacontractorexam.com/residential-electrician/reno-nevada-residential-electrician-icc-g18-n-highlighted-and-tabbed-book-package/) · [**Highlighted and Tabbed Books** Reno Nevada Residential Electrician (ICC - T18-N) Highlighte… $425](https://passyournevadacontractorexam.com/residential-electrician/reno-nevada-residential-electrician-icc-t18-n-highlighted-and-tabbed-book-package/) · [**Highlighted and Tabbed Books** Nevada Residential Electrician (ICC - R18) Highlighted & Tab… $795](https://passyournevadacontractorexam.com/residential-electrician/nevada-residential-electrician-icc-r18-highlighted-and-tabbed-book-package/) [Compare every Residential Electrician (ICC G18) package →](https://passyournevadacontractorexam.com/residential-electrician/) [Choose a different license →](https://passyournevadacontractorexam.com/)

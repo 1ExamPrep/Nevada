@@ -66,95 +66,6 @@ The 1 Package extends beyond exam preparation. Business Formation provides assis
 - **Contractor Compliance Guidance:** Assistance understanding compliance requirements necessary for Nevada contractors so the business is positioned for long-term operation.
 - **Package Price:** $3,010 plus a refundable $700 book deposit, for a total initial payment of $3,710.
 
-## Exam Details
-
-The Nevada C-5 Concrete Contractor trade examination is administered through PSI for applicants who receive examination eligibility through the Nevada State Contractors Board.
-
-- **Exam:** Nevada C-5 Concrete Contractor
-- **Number of Questions:** 60
-- **Time Allowed:** 2 hours
-- **Minimum Passing Score:** 42 correct answers
-- **Testing Provider:** PSI
-
-The C-5 examination content outline is divided into six major technical areas:
-
-- **Safety:** 6 questions
-- **Concrete-Earthwork:** 7 questions
-- **Concrete:** 15 questions
-- **Concrete-Reinforcement:** 10 questions
-- **Concrete-Formwork:** 12 questions
-- **Concrete Cutting:** 10 questions
-
-Concrete is the largest category with 15 questions. Candidates should review concrete materials, placement, consolidation, finishing, curing, joints, field procedures, quality considerations, and the practical principles involved in successful concrete construction.
-
-Concrete-Formwork contains 12 questions and is another major study area. Preparation should include form materials, shores, supports, bracing, form pressure, assembly, stripping, molds, slipforms, pans, and safe formwork practices.
-
-Concrete-Reinforcement contains 10 questions. Candidates should understand reinforcing steel, placement, spacing, support, cover, embedded materials, and structural concrete requirements. ACI 318-14 should be used regularly during preparation so reinforcement-related code provisions become easier to locate.
-
-Concrete Cutting also contains 10 questions. Study should include sawcutting, joint cutting, flatwork cutting, drilling, coring, cutting equipment, timing of cuts, and field practices associated with cutting concrete and asphaltic paving materials.
-
-Concrete-Earthwork contributes seven questions. Candidates should review excavation, trenching, grading, subgrade preparation, compaction, soil conditions, and site preparation that affects concrete construction.
-
-Safety contributes six questions. Preparation should include personal protective equipment, excavation hazards, tools, equipment, material handling, fall hazards, and other OSHA construction-safety concepts relevant to concrete work.
-
-Nevada contractor applicants generally must also satisfy the Contractor Management Survey examination requirement. The CMS examination contains 60 scored questions, allows 120 minutes, and requires 45 correct answers, or 75%, to pass. The included Construction Business and Law Manual for Nevada supports preparation for this separate contractor management examination.
-
-## Open Book Test
-
-The Nevada C-5 Concrete Contractor trade examination is open book, but only specifically approved references may be brought into the examination center.
-
-The approved exam-room references included with this package are:
-
-- **International Building Code, 2018**
-- **ACI 318-14: Building Code Requirements for Structural Concrete and Commentary**
-
-The current examination permits ACI 318-11 or ACI 318-14. This package includes ACI 318-14 for preparation and exam-room use.
-
-The International Building Code supports questions involving building requirements, foundations, materials, structural provisions, and other code subjects related to concrete construction. Candidates should practice using the index, chapters, sections, tables, and cross-references before examination day.
-
-ACI 318-14 is an important structural concrete reference for reinforcement, concrete materials, cover, structural requirements, and other concrete-code provisions. Regular reference-navigation practice can help candidates locate applicable information more efficiently during the timed examination.
-
-Approved exam-room references may be highlighted, underlined, and indexed before testing. Permanent tabs are permitted. Temporary tabs such as Post-it notes are not allowed. References may not contain candidate-added writing, and loose or attached papers are not permitted.
-
-The OSHA reference, SP-4 Formwork for Concrete, The Contractor's Guide to Quality Concrete Construction, Pipe and Excavation Contracting, and the concrete-cutting publications are study materials and are not allowed into the C-5 trade examination.
-
-The study-only books should be used to develop knowledge that can be recalled without the references during testing. Candidates should understand formwork, excavation, concrete quality, safety, sawcutting, drilling, coring, and practical field procedures before examination day.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the C-5 Concrete Contractor classification. Applicants must complete the applicable experience, application, examination, financial, background, and final licensing requirements.
-
-1. **Confirm the C-5 classification.** Determine that the Concrete Contractor classification matches the contracting work the business intends to perform.
-2. **Identify the qualifying individual.** Designate the individual who will satisfy the applicable C-5 trade qualification requirements.
-3. **Document qualifying experience.** Prepare acceptable records showing relevant concrete-construction experience.
-4. **Submit the Nevada contractor application.** Provide the required business, qualifier, financial, and supporting information.
-5. **Complete applicable background requirements.** Follow the fingerprint and background procedures associated with Nevada contractor licensing.
-6. **Provide applicable financial information.** Nevada evaluates financial responsibility when establishing the contractor license and monetary limit.
-7. **Receive examination eligibility.** After the Board reviews and accepts the qualifications, eligible candidates may proceed with testing.
-8. **Schedule the C-5 trade examination through PSI.** Arrange testing after receiving examination authorization.
-9. **Prepare for the C-5 examination.** Study Concrete, Formwork, Reinforcement, Concrete Cutting, Earthwork, Safety, and approved code-reference navigation.
-10. **Prepare for the Contractor Management Survey.** Use the included Construction Business and Law Manual for Nevada for Business and Law preparation.
-11. **Complete the required examinations.** Meet the applicable trade and contractor management examination requirements.
-12. **Complete final license requirements.** Address applicable financial, bond, and other licensing requirements.
-13. **Establish the business entity.** Business Formation for an LLC or corporation is included with The 1 Package.
-14. **Obtain the EIN.** EIN Filing with the IRS is included for the contracting business.
-
-Application Service is included with The 1 Package to support candidates with organizing the Nevada Concrete Contractor licensing application process while they focus on exam preparation.
-
-## State Requirements
-
-The Nevada C-5 Concrete Contractor classification permits the license holder to prepare surfaces and place reinforcing steel and other embedded materials essential to or forming an integral part of concrete construction.
-
-The classification also includes pouring, placing, finishing, and installing concrete, along with construction and assembly of forms, molds, slipforms, and pans. These activities correspond directly with major C-5 examination categories involving Concrete, Reinforcement, and Formwork.
-
-C-5 contractors may also apply concrete sealants and other waterproofing products. Proper surface preparation and application practices are therefore relevant to the permitted scope of concrete work.
-
-Sawing, cutting, drilling, and coring concrete and asphaltic paving material are also within the C-5 classification. Candidates should not overlook this area because Concrete Cutting accounts for 10 questions on the trade examination.
-
-For the standard Nevada contractor licensing pathway, the trade qualifying individual generally must demonstrate four years of qualifying experience as a journeyman, foreman, supervising employee, or contractor in the requested classification within the applicable period preceding the application.
-
-Nevada contractor licensing also includes financial responsibility, contractor bonding, background requirements, and a monetary limit associated with the license. The contractor license is issued to the business entity, while the qualifying individual satisfies the applicable trade or management qualification role.
-
 ## Reference Books
 
 - **International Building Code, 2018Included Book:** Highlighted and tabbed rental reference supporting foundations, structural provisions, materials, concrete construction, and related building-code requirements. This book is approved for C-5 exam-room use.
@@ -174,42 +85,6 @@ All included technical and Business and Law rental books are highlighted and tab
 ## More on reference Books
 
 **Please allow up to 15 business days for The 1 Package book orders.**
-
-## Test Information and Study Materials
-
-The 1 Package includes 1 year of course access, giving candidates time to work through the complete C-5 examination outline, revisit difficult concrete subjects, and prepare separately for the Nevada Contractor Management Survey.
-
-**Prioritize Concrete.** Concrete contains 15 questions. Review materials, placement, finishing, curing, joints, quality considerations, and field procedures.
-
-**Give Formwork substantial attention.** Concrete-Formwork contains 12 questions. Study forms, shores, supports, bracing, form pressure, assembly, stripping, and safe formwork practices.
-
-**Practice reinforcement questions with ACI 318.** Reinforcement accounts for 10 questions. Review reinforcing steel placement, cover, supports, spacing, and related structural concrete provisions.
-
-**Prepare specifically for Concrete Cutting.** Concrete Cutting contains 10 questions. Review sawcutting, joints, drilling, coring, cutting equipment, timing, and practical field techniques.
-
-**Review Earthwork and Safety.** Study excavation, grading, compaction, subgrade preparation, PPE, tools, equipment, material handling, and other jobsite requirements.
-
-**Practice approved reference navigation.** Use the International Building Code and ACI 318 repeatedly so important sections become easier to locate under timed conditions.
-
-**Prepare Business and Law separately.** Use the Construction Business and Law Manual for Nevada to prepare for licensing, estimating, financial management, contracts, labor, risk management, project management, and other contractor management subjects.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada Concrete Contractor candidates through organized study guidance, concrete trade-focused review, practice-oriented preparation, approved reference navigation, Business and Law study, licensing support, and business setup services.
-
-The highlighted and tabbed rental books provide an organized technical and business reference library. Candidates can work repeatedly with concrete code references, formwork material, OSHA safety information, earthwork resources, concrete-cutting references, and the Nevada Business and Law manual.
-
-With 1 year of course access, students have time to revisit challenging topics including reinforcement, formwork, concrete cutting, earthwork, safety, and structural concrete code requirements.
-
-Practice-oriented preparation encourages candidates to apply what they study through exam-style review. Reference-navigation practice helps develop familiarity with the International Building Code and ACI 318, while trade-focused preparation reinforces information from books that cannot be used during the examination.
-
-Application Service supports candidates with organizing the Nevada licensing process. Business Formation includes assistance establishing an LLC or corporation so the concrete contracting business is legally structured for operation.
-
-EIN Filing with the IRS is included to obtain the Employer Identification Number used to open business bank accounts, manage taxes properly, hire employees, and operate the contracting business professionally.
-
-Contractor Compliance Guidance helps customers understand important Nevada contractor responsibilities so they can approach licensing, business setup, and ongoing operations with a more organized structure.
-
-By combining highlighted and tabbed rental books, 1 year of course access, Application Service, Business Formation, EIN Filing, Contractor Compliance Guidance, technical C-5 preparation, and Nevada Business and Law review, The 1 Package provides a comprehensive solution for professionals pursuing the Nevada Concrete Contractor license and building their contracting business.
 
 ## Frequently Asked Questions
 
@@ -274,15 +149,6 @@ Yes. The package includes 1 year of course access for C-5 trade preparation, cod
 ### Is Application Service included?
 
 Yes. Application Service is included with The 1 Package.
-
-## How does the Concrete Contractor (C-5) exam work?
-
-The Concrete Contractor (C-5) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Concrete Contractor (C-5) options
 

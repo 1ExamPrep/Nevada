@@ -62,66 +62,6 @@ The Super Combo is based on the **2023 NEC** and is ideal for electricians who w
 
 Whether you’re studying after hours, on weekends, or in short daily blocks between job sites, this bundle helps you stay organized and consistent—two things that make a bigger difference than cramming ever will.
 
-## Exam Details
-
-In Nevada, the Electrical Qualifications Card Program uses **International Code Council (ICC)** National Electrician exams for electrician testing (including Master). Program materials identify the ICC Master Electrician exam IDs as **G16, T16, or R16** for master-level testing pathways.
-
-For the ICC National Standard Master Electrician exam outline (Exam Outline “16”), the published format is:
-
-- **Question count:** 100 multiple-choice questions
-- **Time allowed:** 5-hour time limit
-- **Core content focus:** broad NEC-based coverage across services, feeders, branch circuits, wiring methods, equipment/devices, motors/generators, special occupancies/conditions, and general knowledge/plan reading
-
-Master-level exams are designed to test more than definitions. You’re expected to understand code structure, interpret what a question is truly asking, apply NEC requirements to real installation decisions, and handle calculations without losing time to preventable setup mistakes.
-
-The Super Combo is built to support that kind of performance by combining four types of prep into one routine:
-
-- **Structured learning** (study guide)
-- **Calculations execution** (calculations study guide)
-- **Code navigation practice** (tabbed 2023 NEC during study time)
-- **Recall reinforcement** (flash cards)
-
-## Open Book Test
-
-The ICC National Standard Master Electrician exam outline identifies the exam as **open book**. Open book helps you confirm details, but it does not slow the clock down. The real advantage comes from knowing how to move through the code efficiently and how to apply what you find without second-guessing.
-
-The bundle helps you prepare for an open-book test the right way:
-
-- **Build “code instincts”** so you immediately recognize where an answer likely lives (chapter awareness matters).
-- **Practice purposeful lookups** instead of searching randomly—saving minutes across the exam.
-- **Strengthen recall** so you rely less on searching and more on confident knowledge.
-- **Reduce calculation errors** by training a repeatable process you can execute under time pressure.
-
-Your tabbed NEC is especially valuable during preparation. Tabs speed up study sessions, improve code familiarity, and help you retain where key topics live—so your open-book advantage becomes speed and accuracy, not just access to a reference.
-
-## Licensing Steps
-
-Nevada credentialing and licensing pathways can vary depending on the role you’re pursuing (for example, a qualifications card pathway for electricians versus contractor licensing classifications for businesses). The most effective approach is to confirm the exact credential you need and align your exam prep to the code-based testing format used for that pathway.
-
-A practical, prep-friendly path many master-level candidates follow looks like this:
-
-1. **Confirm the credential path** you’re pursuing in Nevada and the exam ID required (master-level testing is commonly associated with ICC master exams such as G16/T16/R16).
-2. **Complete the required application steps** and obtain approval/eligibility to test as required by the administering program.
-3. **Schedule your exam** through the approved testing platform/provider for the program.
-4. **Prepare with a structured routine** that blends code study, calculations practice, and recall reinforcement.
-5. **Take the exam** and use your results to target any weak areas if retesting is needed.
-
-The Super Combo supports the study phase with a system you can repeat weekly—so you’re not guessing what to do next, and you’re not wasting time on low-value prep.
-
-## State Requirements
-
-Because Nevada electrical credentialing can involve program-specific requirements and documentation, the most reliable way to prepare is to pair your administrative readiness with strong exam readiness.
-
-The bundle focuses on exam readiness by strengthening the skills that typically drive results on master-level NEC-based testing:
-
-- **Understanding and applying NEC rules** to real-world installations
-- **Interpreting services, feeders, and branch circuits** in scenario-based questions
-- **Grounding and bonding reasoning** and how code language translates to compliant work
-- **Overcurrent protection logic** and common “best answer” traps
-- **Accurate calculations** with repeatable steps and consistent units
-
-The fundamentals hold up across many master-level exam blueprints because they represent the core decisions electricians make in the field—just tested in a structured, timed environment.
-
 ## Reference Books
 
 The ICC National Standard Master Electrician exam outline references the **National Electrical Code** as the primary reference, and also lists **Ugly’s Electrical References** as a reference (not required). This Super Combo includes the 2023 NEC with tabs to support faster navigation and more efficient study sessions.
@@ -184,18 +124,6 @@ Simple flash-card habits that work:
 4. **Calculate:** Complete a short set of calculation problems using consistent steps and units.
 5. **Reinforce:** Finish with flash cards to strengthen recall and keep momentum.
 
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam is built for electricians who want prep that feels clear, organized, and trade-focused. This Super Combo supports your goal by combining structured study guidance with the kind of practice that improves real performance: code application, calculation execution, and confidence-building repetition.
-
-- **Organized study guidance** so you always know what to study next and how to build weekly progress
-- **Trade-focused review** that connects code knowledge to real-world electrical decision-making
-- **Practice-oriented preparation** that strengthens your ability to handle timed, scenario-based questions
-- **Reference navigation support** during study time so you develop faster code habits and stronger retention
-- **Confidence-building structure** through flash-card recall and calculation drills that reinforce what you learn
-
-The result is a smoother prep experience—less guesswork, more consistency, and a stronger foundation for master-level testing and electrical responsibility.
-
 ## FAQ
 
 ### What’s included in the 2023 Nevada Super Combo?
@@ -225,15 +153,6 @@ Use flash cards for daily recall, then use the study guides and NEC for deeper u
 ### Does this Super Combo guarantee I’ll pass?
 
 No. Exam outcomes depend on the candidate and the testing requirements. This Super Combo is designed to support stronger preparation through structured study, practice-oriented review, and consistent reinforcement.
-
-## How does the Master Electrician (ICC G16) exam work?
-
-The Master Electrician (ICC G16) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Master Electrician (ICC G16) options
 

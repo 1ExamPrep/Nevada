@@ -49,20 +49,6 @@ The Nevada A-7 classification covers the digging, movement, and placement of ear
 
 The package brings together references that address different parts of that knowledge base. Some focus on heavy equipment and earthmoving, while others address trenching, construction planning, roadway specifications, OSHA safety, building construction fundamentals, and underground utility marking requirements. Used together, they provide a structured foundation for Nevada A-7 exam preparation.
 
-## Exam Details
-
-The Nevada Excavating and Grading Contractor (A-7) examination is a trade examination associated with the Nevada A-7 contractor classification. Candidates should be prepared for questions involving excavation, grading, trenching, earthmoving equipment, jobsite safety, construction planning, roadway and site work, underground utilities, and related field practices.
-
-The A-7 classification is defined around the digging, movement, and placement of material forming the surface of the earth, other than water. The authorized work includes cutting, filling, excavating, grading, backfilling, trenching, and similar operations performed with hand tools, power tools, machinery, or explosives.
-
-Because excavation and grading work frequently involves heavy equipment, changing site conditions, underground utilities, slopes, trenches, soil movement, compaction, and worker exposure to hazards, candidates should prepare for a combination of practical trade knowledge and safety-related questions.
-
-Preparation should also include equipment applications. Excavating contractors use different machines depending on soil conditions, production requirements, haul distances, site limitations, and the type of work being performed. Understanding the purpose and limitations of excavators, loaders, dozers, graders, scrapers, compactors, trucks, and related equipment can be an important part of trade knowledge.
-
-Candidates should also review excavation calculations and planning concepts, including cut-and-fill operations, material movement, grading sequences, site preparation, trench work, backfilling, compaction, drainage considerations, and project coordination.
-
-Safety should be treated as a core study area. OSHA construction regulations address hazards that can arise around excavations, trenches, heavy equipment, material handling, access, protective systems, and general construction operations. Since the examination is closed book, candidates should study these concepts for understanding rather than expecting to search the OSHA reference during testing.
-
 ## Closed Book Test
 
 The Nevada A-7 Excavating and Grading Contractor trade examination is a **closed-book test**. Candidates are not permitted to rely on the reference books in this package while taking the trade examination.
@@ -76,34 +62,6 @@ A useful closed-book preparation method is to study one subject area at a time a
 The same approach can be used for equipment selection, excavation methods, grading, compaction, underground utility protection, roadway specifications, and construction planning. Repeated recall helps convert reference material into working knowledge.
 
 Candidates should also practice distinguishing similar concepts. Excavation exams may present several answers that appear reasonable, but only one may represent the correct method, equipment choice, safety procedure, or construction practice. Understanding why an answer is correct is more useful than memorizing isolated facts.
-
-## Licensing Steps
-
-The Nevada A-7 Excavating and Grading trade examination is one part of the contractor licensing process. Applicants must complete the applicable licensing requirements in addition to preparing for the trade exam.
-
-1. **Determine the correct contractor classification.** Confirm that the A-7 Excavating and Grading classification matches the scope of contracting work the business intends to perform.
-2. **Identify the qualifying individual.** The contractor application must identify the person who provides the trade experience and qualification for the requested classification.
-3. **Prepare qualifying experience documentation.** Organize applicable work experience involving excavation, grading, trenching, earthmoving, backfilling, equipment operation, or related activities.
-4. **Complete the Nevada contractor license application.** Provide the business, qualifying individual, financial, experience, and supporting information required for the application.
-5. **Submit the application for review.** The Nevada State Contractors Board reviews the application and qualifying experience before examination eligibility is established.
-6. **Receive examination eligibility.** After approval to test, the qualifying individual can proceed with scheduling the examinations required for the application.
-7. **Prepare for the A-7 trade examination.** Study excavation, grading, equipment, safety, construction methods, and related topics using the reference books in this package.
-8. **Complete the required examinations.** Nevada contractor applicants generally must satisfy the applicable trade and Business and Law examination requirements unless an approved waiver applies.
-9. **Complete remaining licensing requirements.** All applicable licensing requirements must be satisfied before a contractor license can be issued.
-
-Candidates can begin studying while preparing application documentation. Because the A-7 trade test is closed book, beginning early gives you more time to absorb technical material rather than attempting to memorize large amounts of information immediately before testing.
-
-## State Requirements
-
-The Nevada State Contractors Board regulates contractor licensing for the A-7 Excavating and Grading classification. The classification falls under Nevada's general engineering contractor classifications.
-
-The A-7 scope covers the digging, movement, and placement of material forming the surface of the earth, excluding water. Contractors operating under this classification may perform cutting, filling, excavation, grading, backfilling, trenching, and similar earthwork operations using hand tools, power tools, machines, and explosives within the authorized scope.
-
-Applicants must demonstrate qualification for the classification requested. The qualifying individual is responsible for establishing the required trade background associated with excavation and grading work.
-
-The Nevada licensing process also includes requirements beyond the trade examination. Applicants must complete the applicable application, experience, business, financial, examination, and other licensing requirements before a contractor license can be issued.
-
-Passing the A-7 trade examination is therefore an important part of the process, but it does not by itself result in contractor licensure. Candidates should manage exam preparation and licensing responsibilities together.
 
 ## Reference Books
 
@@ -125,107 +83,6 @@ Passing the A-7 trade examination is therefore an important part of the process,
  The material supports preparation involving underground utility notification, marking practices, excavation planning, damage prevention, and responsibilities associated with identifying underground facilities before excavation begins.
 
 The books are intended for preparation before the examination. Because the A-7 trade examination is closed book, candidates should use the references to build knowledge rather than focusing primarily on page or section navigation.
-
-## Test Information and Study Materials
-
-A strong Nevada A-7 study plan should divide preparation into major categories such as excavation methods, grading, equipment, safety, trenching, site work, utility awareness, and construction planning.
-
-**Excavation methods** should be reviewed in detail. Understand the differences between common excavation operations, how material is removed and transported, how site conditions affect production, and how equipment choices influence the work.
-
-**Grading** should include cut-and-fill operations, establishing elevations, slopes, drainage considerations, site preparation, finish grading, and the relationship between excavation and final site conditions.
-
-**Earthmoving equipment** is another major preparation area. Candidates should understand the applications of excavators, bulldozers, loaders, graders, scrapers, compactors, trucks, and other machines commonly used for excavation and grading.
-
-Equipment questions may require you to identify which machine is most appropriate for a particular operation. Review equipment capabilities, common production methods, operating limitations, and how haul distance or site conditions can affect equipment selection.
-
-**Soils and compaction** are important because excavation and grading work depends heavily on material characteristics. Study basic soil behavior, moisture, compaction methods, density considerations, backfill practices, and the relationship between soil conditions and construction performance.
-
-**Trenching** deserves focused preparation. Candidates should understand excavation hazards, trench stability, protective systems, safe access, spoil placement, equipment hazards, and worker protection principles.
-
-**OSHA construction safety** should be studied as practical knowledge. Since the test is closed book, review the safety principles repeatedly and use practice questions to strengthen recall of proper jobsite procedures.
-
-**Underground utilities** are particularly important for excavation contractors. Before digging, contractors must account for the possibility of buried utility lines and follow applicable notification and marking procedures. Study the Nevada One Call material and suggested marking guidelines carefully.
-
-**Road and bridge construction specifications** should also be part of preparation. Earthwork frequently forms the foundation for road construction, making knowledge of excavation, embankments, grading, materials, preparation, and construction specifications valuable.
-
-**Construction planning** should include sequencing work, selecting equipment, estimating production, organizing material movement, coordinating site activities, and maintaining efficient operations.
-
-Practice questions are especially useful for a closed-book examination. After studying a chapter or topic, answer questions without consulting the reference. Then review incorrect answers and return to the relevant material.
-
-Flashcards can also help with terminology, safety concepts, equipment applications, and construction principles. Focus on understanding relationships rather than memorizing disconnected phrases.
-
-## More on test Information and Study Materials
-
-Another effective approach is scenario-based study. Ask yourself what equipment you would use for a specific site condition, how you would protect workers in a trench, what sequence you would use for grading operations, or what steps should occur before excavation begins near underground utilities.
-
-Closed-book success depends heavily on recall and application. Regular review over time is generally more useful than attempting to absorb all of the material in a few long study sessions.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada A-7 Excavating and Grading candidates through organized study guidance, trade-focused review, practice-oriented preparation, and confidence-building study structure.
-
-The Nevada A-7 Exam Book Package brings together resources covering earthmoving, excavation equipment, grading, pipe and trench work, construction planning, safety, roadway specifications, and underground utility awareness. This provides candidates with a broad foundation for preparing for the closed-book trade examination.
-
-Because the exam is closed book, Pass Your Nevada Contractor Exam encourages candidates to study for understanding and recall rather than relying on reference navigation. Each book can be used to develop knowledge in a specific part of the trade, while practice questions help reinforce what has been learned.
-
-Trade-focused preparation helps candidates connect technical information to actual excavation and grading operations. Equipment selection becomes easier to remember when connected to real site conditions, and safety rules become more meaningful when considered in the context of trenching and heavy-equipment work.
-
-Practice-oriented review also helps identify weak areas. If equipment questions are difficult, additional study can be directed toward construction planning and equipment references. If trench safety questions create problems, more time can be spent reviewing OSHA excavation requirements.
-
-Pass Your Nevada Contractor Exam also encourages candidates to organize material into manageable study categories. Instead of attempting to memorize every book at once, candidates can focus on excavation first, then grading, equipment, safety, utility marking, roadway specifications, and other subjects.
-
-Consistent preparation helps build familiarity with terminology, procedures, equipment applications, construction methods, and safety responsibilities. The goal is to help candidates approach the Nevada A-7 examination with a structured study plan and stronger understanding of the trade.
-
-### What books are included in the Nevada A-7 Exam Book Package?
-
-The package includes Standard Specifications for Road and Bridge Construction, Nevada Department of Transportation, 2001; Moving the Earth: Excavation Equipment, Methods, Safety, and Cos; Pipe and Excavation Contracting; Excavation and Grading Handbook, Nick Capachi, 2006; Carpentry and Building Construction, 2016; Construction Planning, Equipment, and Methods, 10th Edition; Code of Federal Regulations - 29 CFR Part 1926 (OSHA); and Suggested Marking Guidelines and The Nevada One Call Law.
-
-### Is the Nevada A-7 Excavating and Grading examination open book?
-
-No. The Nevada A-7 Excavating and Grading trade examination is a **closed-book test**.
-
-### Can I bring these books into the A-7 examination?
-
-## More on how Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-No. The books in this package are study references for preparation before the closed-book A-7 trade examination.
-
-### What does the Nevada A-7 contractor classification cover?
-
-The A-7 classification covers the digging, movement, and placement of earth materials, including cutting, filling, excavating, grading, backfilling, trenching, and similar operations performed with hand tools, power tools, machines, and explosives.
-
-### Why is OSHA 29 CFR Part 1926 included?
-
-Excavating and grading work can expose workers to trenching, equipment, access, material-handling, and other construction hazards. OSHA 29 CFR Part 1926 provides important safety material for pre-exam study.
-
-### Why is the Nevada One Call material important?
-
-Excavators must account for underground facilities before digging. The Nevada One Call material and marking guidelines support study of notification, utility identification, marking, and damage-prevention responsibilities.
-
-### Should I study heavy equipment for the A-7 exam?
-
-Yes. Equipment selection, earthmoving operations, grading methods, productivity, excavation techniques, and safe equipment use are important areas of preparation for an excavation and grading contractor.
-
-### How should I prepare for a closed-book excavation exam?
-
-Study one topic at a time, answer practice questions without using the reference, review missed questions, and repeat difficult material until you can recall and apply the concepts independently.
-
-### Should I study trench safety?
-
-Yes. Trenching and excavation safety should be a major part of preparation, including hazards, protective systems, access, spoil placement, equipment exposure, and safe work practices.
-
-### Does this package guarantee a passing score?
-
-No. This package provides study references to support organized trade preparation. Examination results depend on each candidate's knowledge, preparation, and performance.
-
-## How does the Excavating and Grading Contractor (A-7) exam work?
-
-The Excavating and Grading Contractor (A-7) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Excavating and Grading Contractor (A-7) options
 

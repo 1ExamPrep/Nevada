@@ -84,32 +84,6 @@ The live virtual classes complement the complete online course and recorded inst
 - **Equipment and Control Review:** Preparation covering motors, controllers, transformers, generators, appliances, heating equipment, lighting systems, switches, relays, disconnecting means, and utilization equipment.
 - **Practice-Oriented Study Structure:** Guidance for identifying the subject of a question, locating the applicable NEC requirement, completing the required analysis, and managing examination time.
 
-## Exam Details
-
-The ICC T17-N National Standard Journeyman Electrician examination is based on the 2020 National Electrical Code. The examination contains 80 multiple-choice questions, and candidates are allowed four hours to complete it.
-
-The examination evaluates journeyman-level knowledge across a broad range of electrical systems and installation requirements. Candidates should prepare for direct code questions, electrical calculations, equipment applications, and questions requiring research across multiple NEC articles, sections, exceptions, or tables.
-
-Major preparation areas include:
-
-- **General Electrical Knowledge:** Electrical theory, terminology, calculations, safety principles, and general code requirements.
-- **Services and Service Equipment:** Service conductors, service disconnects, calculated loads, equipment ratings, grounding, bonding, and overcurrent protection.
-- **Feeders:** Feeder loads, conductor sizing, ampacity, overcurrent protection, grounding, and installation requirements.
-- **Branch Circuits and Conductors:** Required circuits, outlet requirements, connected loads, continuous loads, conductor insulation, ampacity, and protection.
-- **Wiring Methods and Materials:** Raceways, cables, boxes, fittings, conductor support, protection from physical damage, environmental conditions, and permitted uses.
-- **Equipment and Devices:** Appliances, luminaires, heating equipment, transformers, panelboards, switches, receptacles, disconnecting means, and utilization equipment.
-- **Control Devices:** Relays, contactors, starters, controllers, switches, disconnects, and control circuits.
-- **Motors and Generators:** Conductors, short-circuit and ground-fault protection, overload protection, controllers, disconnects, and feeder calculations.
-- **Special Occupancies, Equipment, and Conditions:** Hazardous locations, emergency systems, standby systems, healthcare spaces, renewable-energy equipment, and specialized installations.
-
-Wiring methods and materials are an important part of journeyman electrician preparation. Candidates should understand the permitted and prohibited uses of common raceways and cable systems, conductor support, protection from physical damage, wet-location requirements, box sizing, raceway fill, and installation restrictions.
-
-Branch-circuit questions may involve connected loads, continuous loads, required receptacles, lighting circuits, conductor sizing, overcurrent protection, insulation ratings, and equipment requirements. Candidates should practice identifying when an equipment-specific article modifies or supplements a general branch-circuit rule.
-
-Service and feeder questions may require candidates to calculate loads, apply demand factors, select conductors, determine overcurrent protection, evaluate disconnecting means, and apply grounding and bonding provisions. Preparation should include both dwelling and non-dwelling calculation methods.
-
-Conductor questions may involve ampacity tables, terminal-temperature limitations, ambient-temperature corrections, adjustment factors, conductor insulation ratings, parallel conductors, and equipment termination requirements. Choosing an ampacity value from a table may be only one step in determining the final conductor size.
-
 ## More on exam Details
 
 Motor questions may require several NEC steps. Candidates may need to determine full-load current, branch-circuit conductor size, short-circuit and ground-fault protection, overload protection, controller ratings, disconnecting means, and feeder requirements.
@@ -117,57 +91,6 @@ Motor questions may require several NEC steps. Candidates may need to determine 
 Transformer questions may involve primary and secondary conductor sizing, overcurrent protection, grounding, bonding, installation requirements, and separately derived systems. Ugly's Electrical References can reinforce transformer ratios, current calculations, and frequently used electrical formulas during preparation.
 
 With 80 questions and four hours available, candidates have an average of three minutes per question. Direct code questions may take less time, while calculations and multi-section research questions may require more. Timed practice helps candidates develop a balanced and controlled testing pace.
-
-## Open Book Test
-
-The ICC T17-N National Standard Journeyman Electrician examination is an open-book test. Candidates may use qualifying references in accordance with current ICC contractor and trades examination policies.
-
-The 2020 National Electrical Code is the primary reference for this exam preparation program. Candidates should study with the assigned 2020 edition because definitions, article wording, table values, numbering, and installation requirements may differ in later NEC editions.
-
-Open-book testing still requires strong familiarity with the NEC. Candidates should understand the code’s organization, including Article 100 definitions, general requirements in Chapters 1 through 4, specialized provisions in Chapters 5 through 7, communications systems in Chapter 8, and calculation tables in Chapter 9.
-
-Practice identifying the likely code location before beginning a search. Service questions commonly lead to Article 230. Grounding and bonding questions frequently involve Article 250. Motors are addressed in Article 430, transformers in Article 450, and generators in Article 445.
-
-Ugly's Electrical References supports preparation involving formulas, conductor properties, voltage drop, grounding, motors, transformers, electrical units, and conversions. It should complement direct NEC study rather than replace familiarity with the code.
-
-References brought into an examination must comply with the testing rules for the selected delivery method. Candidates should review applicable ICC policies concerning approved references, bindings, tabs, notes, calculators, identification, and testing procedures before exam day.
-
-During timed practice, read the complete question before opening a reference. Determine whether it asks for a minimum, maximum, permitted, prohibited, or required condition. Locate the applicable provision, review nearby exceptions, and confirm that the selected answer responds to the exact wording of the question.
-
-## Licensing Steps
-
-1. **Review Reno’s current journeyman requirements.** Confirm the credential required for the type of electrical work you intend to perform within Reno city limits.
-2. **Review the examinations currently listed by Reno.** Reno’s current journeyman licensing information directs electrician applicants to the ICC G17 Journeyman Electrician or G18 Residential Electrician examination.
-3. **Confirm acceptance before selecting T17-N.** Candidates pursuing a Reno identification card should confirm that the T17-N examination result will be accepted for their specific application.
-4. **Create or access your ICC account.** Use your individual account to review examination information, testing options, and registration requirements.
-5. **Review the assigned code cycle.** Confirm that the examination you intend to take is based on the 2020 National Electrical Code.
-6. **Review current testing policies.** Check identification rules, reference requirements, calculator policies, available testing methods, and examination procedures.
-7. **Purchase and schedule the examination.** Complete the current ICC contractor and trades exam-registration process.
-8. **Prepare the assigned references.** Study the 2020 National Electrical Code and use Ugly's Electrical References to reinforce formulas, calculations, and common electrical information.
-9. **Complete structured preparation.** Review electrical theory, code navigation, services, feeders, branch circuits, wiring methods, grounding, motors, transformers, equipment, and special installations.
-10. **Complete timed practice.** Work through code questions and calculations using the four-hour examination structure.
-11. **Take the applicable examination.** Complete the ICC examination accepted for your licensing or professional goal and retain the official score report.
-12. **Apply for the journeyman identification card.** Submit the examination result and required application materials through Reno’s recognized card provider.
-
-## State Requirements
-
-Nevada contractor licensing and Reno journeyman credentialing are separate regulatory matters. The Nevada State Contractors Board licenses electrical contractors and qualifying individuals, while the City of Reno requires appropriate credentials for individuals performing regulated electrical installations within city limits.
-
-Reno requires electrical wiring or equipment installations, alterations, and additions to be performed by a person holding a valid journeyman certificate unless an applicable exception applies. Individuals performing apprentice electrical work must hold a card from an approved apprenticeship program.
-
-Reno lists limited exceptions for qualifying homeowners, certain workers operating under documented contractor supervision, and contractors holding reciprocal licenses. Reciprocal-license holders working within Reno for the period identified by the City must obtain the appropriate local certification.
-
-Reno’s current licensing page identifies the ICC G17 Journeyman Electrician and G18 Residential Electrician examinations. These exams do not require preapproval. After passing an accepted examination, the applicant submits the score report to Electrical Safety Professionals for the Reno-recognized identification card.
-
-The T17-N course covered by this product is based on the 2020 National Electrical Code. Candidates using this training for a Reno credential should confirm the precise ICC exam code accepted for the identification-card application before scheduling the examination.
-
-Reno journeyman identification cards are valid for three years. Renewal requires the applicable continuing education and submission of the required renewal application. A card that has expired may be eligible for reinstatement within the period established by the administering organization.
-
-When a Reno identification card has been expired for more than one year, the individual must retake the applicable examination and obtain a passing score before receiving a new card.
-
-Reno adopted the 2023 National Electrical Code as part of its current building-code package effective July 1, 2025. The T17-N examination preparation covered by this product uses the 2020 NEC, so candidates should distinguish between the code edition used for their examination and the current code governing field installations in Reno.
-
-Passing an ICC journeyman examination does not create a Nevada electrical contractor license. Operating an electrical contracting business, offering contracting services, obtaining permits as a contractor, or assuming responsibility for contracted electrical work may require a separate Nevada contractor license, qualifying individual, business registration, insurance, bond, and local approvals.
 
 ## More on state Requirements
 
@@ -179,32 +102,6 @@ Passing the examination also does not automatically issue the Reno journeyman ca
 The primary code reference for this ICC T17-N exam prep program. It covers electrical definitions, branch circuits, feeders, services, overcurrent protection, grounding, bonding, wiring methods, conductors, equipment, motors, transformers, generators, special occupancies, special equipment, special conditions, and communications systems.
 - **Ugly's Electrical References**
 A compact electrical reference supporting preparation involving formulas, conductor data, voltage drop, electrical units, grounding, motors, transformers, conversions, and commonly used trade calculations.
-
-## Test Information and Study Materials
-
-Begin preparation by learning the organization of the 2020 NEC. Create focused study areas for services, feeders, branch circuits, conductor ampacity, overcurrent protection, grounding, bonding, wiring methods, electrical equipment, motors, transformers, generators, and special installations.
-
-Review electrical theory until the primary relationships are familiar. Practice voltage, current, resistance, power, series circuits, parallel circuits, alternating current, power factor, and voltage drop. Use Ugly's Electrical References to reinforce formulas and commonly used electrical data.
-
-Complete service and feeder calculations using the 2020 NEC. Practice general lighting loads, receptacle loads, appliance loads, continuous loads, motors, heating equipment, air-conditioning equipment, demand factors, neutral calculations, and conductor selection.
-
-Study conductor ampacity carefully. Practice applying insulation ratings, terminal-temperature limitations, ambient-temperature corrections, adjustment factors, conductor-use restrictions, and equipment termination requirements.
-
-Give grounding and bonding focused attention. Review grounding electrode systems, grounding electrode conductors, equipment grounding conductors, bonding jumpers, service bonding, separately derived systems, and effective ground-fault current paths.
-
-Practice box-fill and raceway-fill calculations. Learn which conductors, clamps, fittings, equipment grounding conductors, and devices count toward box volume. Review how conductor quantities and raceway types affect permitted fill.
-
-Complete timed practice using the 2020 NEC. Read the question, identify the subject, locate the likely article or table, apply the requirement, complete the calculation, and move forward. Mark difficult questions for later review rather than allowing one problem to consume too much examination time.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps Reno journeyman electrician candidates turn a large electrical code and a broad technical examination into an organized preparation plan. The training connects electrical theory, calculations, code requirements, wiring methods, grounding, equipment, motors, transformers, generators, and special installations with the subjects associated with the ICC T17-N examination.
-
-The complete online course provides flexibility for apprentices, electricians, maintenance professionals, electrical workers, supervisors, and experienced tradespeople. Recorded instruction allows students to repeat difficult lessons, revisit calculations, and review NEC navigation demonstrations whenever additional practice is needed.
-
-Live virtual classes add instructor-led structure to the preparation process. Sessions are organized around the books and technical subjects, allowing students to attend the classes covering the references included with their examination product.
-
-The training emphasizes organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, calculation skills, and confidence-building study structure. Students develop a repeatable method for identifying the topic, choosing the correct NEC location, applying the requirement, completing the calculation, and checking the result.
 
 ## Frequently Asked Questions
 
@@ -259,17 +156,6 @@ No. Candidates must submit an acceptable examination score report and complete t
 ### Do I need to attend every live class?
 
 No. Attend the sessions covering the books and electrical subjects included with your examination product while using the complete online course and recordings for continued review.
-
-## How does the Journeyman Electrician (ICC G17) exam work?
-
-The Journeyman Electrician (ICC G17) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- The ICC G17 Journeyman Electrician exam has 80 questions in 4 hours and is open book with the NEC.
-- The ID card is valid for 3 years and renews with continuing education from an approved provider.
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Journeyman Electrician (ICC G17) options
 

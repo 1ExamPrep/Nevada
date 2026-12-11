@@ -1,0 +1,27 @@
+{
+ "_comment": "Settings for tools/site_integrity.py, which build.py runs after every build. See the docstring at the top of that file.",
+ "siteUrl": "https://passyournevadacontractorexam.com",
+ "brand": "Pass Your Nevada Contractor Exam",
+ "owner": "1 Exam Prep",
+ "ownerUrl": "https://1examprep.com",
+ "phone": "(877) 775-9400",
+ "phoneTel": "+18777759400",
+ "email": "sales@1examprep.com",
+ "tradeLabel": "Nevada contractor (NSCB), Business and Law and electrician card exams",
+ "scope": "Pass Your Nevada Contractor Exam covers Nevada State Contractors Board licenses, the Business and Law exam and electrician card exams, with a page for every license and the study packages that match it.",
+ "quiz": "contractor",
+ "calculators": false,
+ "hub_up": 1,
+ "strip_product_sections": [
+  "^(exam details|open book test|licensing steps|state requirements|test information and study materials)(:? more detail.*| \\(continued\\))?$",
+  "^more on (test information|how ).*$",
+  "^how .* helps you reach your goal.*$",
+  "^how does the .* exam work\\?$",
+  "^which .* exam is it for\\?$",
+  "^how does it fit the .* exam\\?$"
+ ],
+ "strip_product_faq": [
+  "^which exam is the .* for\\?$"
+ ],
+ "page_rules": []
+}

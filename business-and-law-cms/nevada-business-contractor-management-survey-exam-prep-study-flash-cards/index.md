@@ -57,82 +57,6 @@ Use these 198 flash cards alongside the approved Nevada business and law manual,
 
 **Included:** 198 Nevada Business Contractor Management Survey Exam Prep Study Flash Cards.
 
-## Exam Details
-
-The Nevada State Contractors Board requires qualifying individuals seeking contractor licensure to pass a general Business and Law examination known as the **Contractor Management Survey** or **CMS**, unless the applicant qualifies for an applicable examination waiver. Depending on the contractor classification being pursued, a separate trade examination may also be required.
-
-The Nevada Contractor Management Survey examination is administered by **PSI Services LLC** on behalf of the Nevada State Contractors Board.
-
-The current CMS examination contains **60 scored questions**. Candidates receive **120 minutes** for the scored portion of the examination.
-
-The examination also includes **3 non-scored questions** with an additional **6 minutes** allotted for those items. This results in a total examination appointment time of approximately **126 minutes** for the CMS questions.
-
-The minimum passing score is **45 correct answers out of 60 scored questions**, which equals **75%**.
-
-The official examination content outline divides the 60 scored questions among the following subject areas:
-
-- **Licensing:** 10 questions
-- **Estimating and Bidding:** 7 questions
-- **Lien Law:** 3 questions
-- **Financial Management:** 12 questions
-- **Tax Laws:** 5 questions
-- **Labor Laws:** 5 questions
-- **Project Management:** 3 questions
-- **Contracts:** 6 questions
-- **Risk Management:** 4 questions
-- **Environmental and Safety:** 5 questions
-
-Financial Management represents the largest individual content area with 12 scored questions, followed by Licensing with 10 questions. Estimating and Bidding, Contracts, Tax Laws, Labor Laws, Environmental and Safety, Risk Management, Project Management, and Lien Law are also part of the examination.
-
-The distribution means candidates need a balanced preparation strategy. A contractor who is comfortable estimating construction work may still need significant preparation in licensing law, financial concepts, taxes, labor requirements, contracts, or lien law. Likewise, candidates with strong business backgrounds should still become familiar with the Nevada-specific contractor requirements contained in the approved reference.
-
-## Open Book Test
-
-The Nevada Contractor Management Survey examination is an **open-book test**. Candidates may use the approved **Construction Business and Law Manual for Nevada** during the examination.
-
-Open-book testing makes reference navigation an important part of exam preparation. Candidates have a limited amount of testing time and should not expect to read large sections of the manual for the first time while answering questions. Becoming familiar with the organization of the book before examination day can make it easier to locate the information associated with licensing, contracts, finances, tax laws, employment requirements, lien law, and other tested subjects.
-
-The approved reference may be highlighted, underlined, and indexed before the examination session. However, the reference may not contain written notes. Candidates also may not write in or highlight their references during the examination.
-
-Additional loose or attached papers are not permitted with the approved reference. Permanent tabs may be used to index the book, but temporary tabs such as Post-it notes are not allowed.
-
-Candidates may also use a silent, nonprinting, non-programmable calculator that complies with the testing requirements.
-
-Flash cards can complement an open-book testing strategy by strengthening recognition of the material before you begin searching the manual. When you understand whether a question concerns licensing, financial management, lien law, contracts, or another specific area, you can approach the reference with a more focused search.
-
-A useful study technique is to answer a flash card first and then locate the supporting subject in the Nevada manual. This combines recall practice with book-navigation training and helps you become increasingly familiar with where major topics are located.
-
-## Licensing Steps
-
-The Contractor Management Survey examination is part of the Nevada contractor licensing process administered by the Nevada State Contractors Board. Candidates must follow the state application and examination sequence before scheduling the required tests.
-
-1. **Determine the contractor classification you are pursuing.** Nevada licenses contractors according to specific classifications. The classification determines whether a separate trade examination is required in addition to the CMS examination.
-2. **Submit the contractor license application to the Nevada State Contractors Board.** Candidates may not schedule the licensing examinations before submitting the applicable contractor application.
-3. **Complete the required experience documentation.** The Nevada State Contractors Board reviews the qualifying individual’s experience as part of the application process.
-4. **Receive examination eligibility.** After the application is submitted and the Board verifies the applicable experience requirements, the qualifying individual receives an Examination Eligibility form and Candidate ID number.
-5. **Schedule the Contractor Management Survey examination.** Eligible candidates schedule their examination through PSI.
-6. **Prepare for the CMS examination.** Study the Construction Business and Law Manual for Nevada, review the examination content areas, and practice navigating the approved reference.
-7. **Take and pass the CMS examination.** Candidates must earn at least 45 correct answers out of 60 scored questions.
-8. **Take the required trade examination when applicable.** Nevada generally requires a trade examination specific to the contractor classification in addition to the CMS examination, unless the classification or applicant qualifies for an applicable waiver.
-9. **Complete the remaining licensing requirements.** Examination results are only one part of Nevada contractor licensing. Applicants must satisfy the other requirements established by the Nevada State Contractors Board.
-10. **Receive approval before operating under the contractor license.** Passing the examination does not by itself authorize a person or business to engage in contracting activities that require Nevada licensure.
-
-Candidates should pay close attention to the examination authorization process. The Nevada State Contractors Board states that applicants may not schedule their required examination until the contractor application has been submitted and an Examination Eligibility form has been issued.
-
-## State Requirements
-
-The **Nevada State Contractors Board** regulates contractor licensing in Nevada. The qualifying individual for a contractor license is generally required to pass the Business and Law Contractor Management Survey examination and the trade examination associated with the requested classification unless an applicable examination waiver applies.
-
-The CMS examination is the general business and law portion of the licensing examination process. It is intended to evaluate whether a candidate understands important responsibilities associated with operating and managing a contracting business in Nevada.
-
-Nevada’s licensing process begins with the contractor license application rather than with independent examination scheduling. The applicant submits the application to the Nevada State Contractors Board, and the Board reviews qualifying experience before issuing examination eligibility.
-
-Once approved, the qualifying individual receives the information needed to schedule the required examination through PSI. Candidates pursuing classifications that require a trade examination will generally need to complete both the CMS and the applicable trade examination.
-
-Nevada also establishes rules governing examination retakes. A candidate who fails an examination may reschedule after the required waiting period. The Nevada State Contractors Board states that if an examination is failed three times, the contractor license application becomes void under the applicable Nevada administrative requirements.
-
-The Contractor Management Survey examination should therefore be treated as a significant part of the overall licensing process. Preparation should cover both the tested business principles and the Nevada-specific contractor laws and procedures identified in the approved reference.
-
 ## Reference Books
 
 The Nevada Contractor Management Survey examination uses a focused approved reference. Candidates are responsible for bringing their own approved reference to the examination center.
@@ -143,42 +67,6 @@ The approved reference for the Nevada Contractor Management Survey examination. 
 Because this is the principal examination-room reference for the CMS exam, becoming familiar with the manual before test day should be a major part of your preparation. Learn how the chapters are organized, review the index, and identify where frequently tested topics appear.
 
 Do not rely only on remembering individual answers. Practice moving from a topic to the relevant section in the book. For example, when studying licensing, locate the corresponding licensing material. When working on lien law, identify the applicable section before moving on to the next subject.
-
-## Test Information and Study Materials
-
-The Nevada Contractor Management Survey examination is a business and law test, so preparation should be different from studying for a construction trade examination. The emphasis is on understanding how contractors operate within Nevada’s regulatory and business environment.
-
-Start by dividing the **198 flash cards** into manageable study groups. Rather than attempting to review every card during every session, work through smaller groups and track your results. Cards you answer confidently can move into a periodic review pile, while difficult cards can remain in a daily or high-frequency review group.
-
-Financial Management deserves significant study attention because it represents 12 of the 60 scored questions. Candidates should become comfortable with the financial concepts addressed in the approved Nevada contractor manual and understand how those concepts relate to operating a contracting business.
-
-Licensing is another major content area with 10 scored questions. Review Nevada contractor licensing responsibilities carefully, including the role of the qualifying individual and the regulatory framework applicable to licensed contractors.
-
-Estimating and Bidding accounts for seven questions, while Contracts accounts for six. Candidates should review how estimates, bids, agreements, and contractor obligations are addressed within the approved reference.
-
-Tax Laws and Labor Laws each account for five questions. Environmental and Safety also accounts for five questions. These areas should not be left until the end of your preparation simply because they have fewer questions than Financial Management or Licensing.
-
-Lien Law contains three scored questions, and Project Management also contains three. Risk Management contains four. Every question matters when the passing score requires at least 45 correct answers, so a balanced review across all examination categories can be valuable.
-
-Reference navigation should be practiced throughout your preparation. When working with the flash cards, identify the subject category and locate the corresponding section in the Construction Business and Law Manual for Nevada. Repeat this process until the structure of the manual becomes familiar.
-
-You can also use timed practice sessions. The scored examination allows 120 minutes for 60 questions, making efficient decision-making important. Practice recognizing questions you can answer confidently and questions that require reference research.
-
-The 198-card set works well as a continuing review tool. Repetition can help keep important terms, rules, and contractor-management concepts active while you work through the more detailed explanations in the official manual.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps Nevada contractor candidates create a more organized approach to the Business Contractor Management Survey examination. Business and law material can involve many rules, responsibilities, definitions, and management concepts, making repeated review an important part of preparation.
-
-The **Nevada Business Contractor Management Survey Exam Prep Study Flash Cards** give you 198 opportunities to practice active recall. Instead of simply reading information and assuming it has been retained, flash cards require you to think through the question before checking the answer.
-
-Pass Your Nevada Contractor Exam supports trade-focused and contractor-focused preparation through organized review, practice-oriented learning, reference navigation, and a consistent study structure. For the CMS examination, this means building familiarity with subjects such as Nevada licensing, business management, financial management, contracts, lien law, estimating, taxes, labor requirements, risk, project management, environmental requirements, and safety.
-
-Reference navigation is especially valuable because the Nevada CMS examination is open book. Candidates benefit from learning how to move through the approved Nevada manual efficiently. Pairing flash-card practice with regular use of the reference can help connect a subject with the section of the book where the information is located.
-
-A structured preparation routine can also help make 198 cards easier to manage. Review a smaller group each day, repeat missed material, return to previously learned cards periodically, and combine flash-card study with focused reading of the approved manual.
-
-The goal is to build a stronger study foundation through repetition, organized review, and familiarity with the materials used for the Nevada Contractor Management Survey examination.
 
 ## FAQ Section
 
@@ -239,17 +127,6 @@ Divide the cards into smaller study groups, answer each question before checking
 ### Do these flash cards guarantee that I will pass the Nevada CMS examination?
 
 No. Study materials support preparation but do not guarantee an examination result or contractor licensing approval. Candidates must satisfy Nevada’s applicable examination and licensing requirements.
-
-## How does the Business and Law Exam (CMS) exam work?
-
-The Business and Law Exam (CMS) side of a Nevada license is the same for every classification: the NSCB application, the Board's review of experience and finances, and the open-book CMS at PSI.
-
-- The CMS has 60 scored questions in 120 minutes, plus 3 unscored ones, and you need 45 right (75 percent) to pass.
-- PSI charges $95 for one exam portion and $140 for a trade exam and the CMS together.
-- The Business and Law exam (CMS) is required for every Nevada contractor license, whatever the classification.
-- The CMS is open book: the only reference allowed is the Construction Business and Law Manual for Nevada.
-- The CMS has 60 scored questions in 120 minutes, and 45 right (75 percent) is a pass.
-- The NSCB application fee is $300, and the Board sets your bond and monetary limit when it approves the license.
 
 ## Other Business and Law Exam (CMS) options
 

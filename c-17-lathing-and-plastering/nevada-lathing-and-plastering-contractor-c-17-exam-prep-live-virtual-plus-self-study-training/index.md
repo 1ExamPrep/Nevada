@@ -65,20 +65,6 @@ Because this examination is closed book, students should focus on understanding 
 
 [Live Class Schedule](https://1examprep.com/pages/live-classes) The live training schedule is organized around the books and technical references used on the exam. [Click Here to View the Current Live Class Schedule](https://1examprep.com/pages/live-classes)
 
-## Exam Details
-
-The Nevada Lathing and Plastering Contractor (C-17) Exam is connected to trade knowledge used in plastering, lathing, gypsum construction, wall and ceiling finishing, construction safety, and workmanship. Students preparing with this live virtual plus self-study training should be ready to review plastering tools, plaster materials, substrate preparation, lath installation awareness, base coat and finish coat concepts, gypsum board products, wall assemblies, ceiling assemblies, joint treatment, finishing, control joints, patching, repair awareness, OSHA safety, ladders, scaffolds, personal protective equipment, material handling, and hazard recognition.
-
-- **Exam Name:** Nevada Lathing and Plastering Contractor (C-17) Exam
-- **Product Type:** Live Virtual + Self Study Training
-- **Exam Format:** Closed book examination
-- **Study References:** Plastering Skills, 1984; Code of Federal Regulations - 29 CFR Part 1926 (OSHA); and Gypsum Construction Handbook, 7th edition.
-- **Study Focus:** Plastering, lathing, surface preparation, plaster materials, plaster tools, gypsum construction, wall systems, ceiling systems, joint treatment, finishing, OSHA safety, ladders, scaffolds, protective equipment, material handling, and workmanship.
-
-Students should prepare for questions related to plastering tools, plaster materials, mixing awareness, substrate condition, surface preparation, lath systems, plaster application, base coats, finish coats, patching, repair awareness, gypsum board products, drywall finishing, joint compound, joint tape, accessories, wall assemblies, ceiling assemblies, control joints, personal protective equipment, ladder safety, scaffold safety, fall protection awareness, material handling, hand and power tool safety, and construction hazards.
-
-Because this examination uses trade and safety references for study but is closed book for testing, students should focus on building memory and confidence with the major subject areas. A plastering or lathing question may connect to *Plastering Skills*. A construction safety question may connect to *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)*. A gypsum construction or finishing question may connect to *Gypsum Construction Handbook, 7th edition*. During preparation, students should review each reference and repeat the topics until they can recognize the correct concept without needing to search a book during the exam.
-
 ## Closed Book Test
 
 The Nevada Lathing and Plastering Contractor (C-17) Exam is a closed book examination. Students should prepare by studying the listed references before exam day and developing strong recall of plastering, lathing, gypsum construction, and OSHA safety topics. Closed book testing requires students to understand the material well enough to answer questions without using books during the exam.
@@ -89,34 +75,6 @@ A strong closed book study routine includes reading a topic, summarizing it from
 
 Students should also practice explaining key topics in their own words. This helps turn reading into understanding and makes it easier to answer exam-style questions. For lathing and plastering topics, students should focus on what the material is, where it is used, how it is applied, what preparation is required, what safety concern may exist, and what workmanship issue may result from improper preparation or application.
 
-## Licensing Steps
-
-The Nevada Lathing and Plastering Contractor (C-17) Exam may be part of a broader contractor licensing or qualification process. Licensing requirements, applications, classifications, qualifying rules, experience documentation, fees, approvals, insurance requirements, bonding requirements, local requirements, and testing procedures are controlled by the applicable Nevada authority or organization requiring the exam. Students should follow the current instructions for their specific licensing path.
-
-A practical preparation path for this live virtual plus self-study training may include the following steps:
-
-- Confirm that the Nevada Lathing and Plastering Contractor (C-17) Exam matches your licensing or qualification goal.
-- Review the listed study references before beginning class and self-study sessions.
-- Attend live virtual training sessions according to the posted class schedule.
-- Use self-study time to review the references and reinforce topics covered during training.
-- Study *Plastering Skills, 1984* for plastering tools, plaster materials, surface preparation, plaster application, lath-related concepts, finishing, patching, repair awareness, and workmanship topics.
-- Study *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* for construction safety, jobsite hazards, protective equipment, ladders, scaffolds, fall protection awareness, hand and power tool safety, material handling, and OSHA safety concepts.
-- Study *Gypsum Construction Handbook, 7th edition* for gypsum board products, wall assemblies, ceiling assemblies, fasteners, accessories, joint treatment, finishing, control joint awareness, surface preparation, and gypsum construction methods.
-- Create a closed book review routine that includes repeated reading, note review, topic summaries, and recall practice.
-- Review missed or weak topics after each training session and return to the appropriate reference.
-- Practice identifying whether a question is testing plastering tools, plaster materials, lath systems, surface preparation, plaster application, gypsum construction, wall assemblies, ceiling assemblies, joint treatment, finishing, OSHA safety, ladder safety, scaffold safety, protective equipment, material handling, or workmanship.
-- Review current exam-day rules for identification, scheduling, calculators, testing procedures, and closed book requirements.
-
-Students should treat Nevada C-17 Lathing and Plastering exam preparation as both a trade knowledge review and a memory-building exercise. Field experience is valuable, but the exam may require students to connect practical plastering and lathing work to written trade procedures, terminology, safety rules, material descriptions, application methods, gypsum finishing concepts, and jobsite safety requirements. Live virtual training and self-study support help students organize that material into a more focused preparation path.
-
-## State Requirements
-
-Nevada contractor requirements may vary by classification, application path, experience requirements, approval process, financial requirements, insurance requirements, bonding requirements, local rules, fees, renewal responsibilities, and other requirements. Students preparing for the Nevada Lathing and Plastering Contractor (C-17) Exam should make sure they are following the correct path and using the correct references for their exam preparation.
-
-The live virtual plus self-study training product supports exam preparation by helping students review the listed Nevada C-17 reference materials. It does not replace official applications, eligibility requirements, experience documentation, testing rules, local requirements, licensing approvals, insurance requirements, bonding responsibilities, or renewal responsibilities. Students should complete all required steps connected to the authority or organization requiring the exam.
-
-Students should also understand the relationship between exam preparation and licensing. Passing an exam may be one part of the process, but additional steps may apply depending on the jurisdiction, license classification, experience requirements, application requirements, approval process, and current Nevada instructions.
-
 ## Reference Books
 
 - **Plastering Skills, 1984**
@@ -125,52 +83,6 @@ A plastering trade reference used to study plastering tools, materials, surface 
 A construction safety reference used to study OSHA requirements, jobsite hazard awareness, personal protective equipment, ladders, scaffolds, fall protection awareness, hand and power tool safety, material handling, and construction safety practices.
 - **Gypsum Construction Handbook, 7th edition**
 A gypsum construction reference used to study gypsum board products, wall assemblies, ceiling assemblies, fasteners, accessories, joint treatment, finishing, control joint awareness, sound control awareness, surface preparation, and gypsum construction methods.
-
-## Test Information and Study Materials
-
-Students preparing for the Nevada Lathing and Plastering Contractor (C-17) Exam should use the live virtual training, self-study structure, and listed references together. The preparation process should include plastering review, lathing review, surface preparation review, gypsum construction review, OSHA safety review, finishing review, workmanship review, and closed book recall practice.
-
-*Plastering Skills, 1984* should be used as a key trade reference for plastering and lathing topics. Students should review plastering tools, material awareness, substrate preparation, surface preparation, plaster mixing awareness, application methods, base coat and finish coat concepts, patching, repair awareness, finishing, and workmanship. Plastering questions may describe a material, tool, coat, surface condition, preparation method, or application issue and require the student to identify the correct trade concept.
-
-*Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* should be used for construction safety topics. Students should review jobsite hazards, personal protective equipment, ladders, scaffolds, fall protection awareness, hand and power tools, material handling, housekeeping, silica and dust awareness, and general construction safety responsibilities. Lathing and plastering work can involve elevated work, scaffold use, ladders, surface preparation, dust, hand tools, power tools, materials, and active jobsite conditions, so safety review should be part of every study plan.
-
-*Gypsum Construction Handbook, 7th edition* should be used for gypsum construction and finishing topics. Students should review gypsum board products, wall systems, ceiling systems, fasteners, accessories, control joints, joint treatment, finishing, surface preparation, corner reinforcement, sound control awareness, fire-resistance-rated assembly awareness, and gypsum construction methods. Lathing and plastering contractors may encounter gypsum topics through wall and ceiling systems, surface preparation, finishing, patching, repair work, and finish-quality concerns.
-
-Surface preparation should receive steady attention during study. Students should review substrate condition, cleaning, patching awareness, repair awareness, removal of loose material, bond awareness, moisture awareness, material compatibility, and preparation methods that affect plaster or gypsum finish performance. Many plastering and finishing problems begin with poor preparation, so students should understand how surface condition affects workmanship.
-
-Lath-related study should include support awareness, attachment awareness, surface readiness, plaster base awareness, openings, corners, edges, and coordination with wall and ceiling conditions. Students should connect lathing concepts to plaster application and finished surface performance.
-
-## More on test Information and Study Materials
-
-Plaster materials and application procedures should be studied in connection with job conditions and workmanship. Students should review material purpose, mixing awareness, coat sequence, base coat concepts, finish coat concepts, tool use, curing awareness, drying awareness, patching, repair awareness, and finish quality. Closed book preparation should include repeated review of terms that may appear similar but serve different purposes.
-
-Gypsum finishing and drywall surface preparation should be studied as connected topics. Students should review joint treatment, joint compound, joint tape, fastener treatment, sanding awareness, surface smoothness, accessories, control joints, repair areas, and substrate readiness. A question may describe a surface condition or finish issue and require students to recognize the underlying preparation concern.
-
-Control joints and accessories should also be included in the study plan. Students should review accessory purpose, joint placement awareness, corner reinforcement, edge protection, trim awareness, and how movement or cracking concerns may relate to wall and ceiling systems. These topics support broader lathing, plastering, and gypsum construction exam preparation.
-
-Workmanship problems should be reviewed carefully. Students should study common finish issues, possible causes, prevention methods, and correction awareness. Questions may describe cracking, poor bond, surface defects, uneven finish, poor preparation, material handling concerns, or improper application and require the student to connect the symptom to a cause or preparation issue.
-
-Safety topics should be studied as part of the trade, not as a separate subject. Lathing and plastering contractors may work from ladders and scaffolds, handle materials, prepare surfaces, use tools, work near other trades, and deal with dust or jobsite hazards. Students should connect OSHA safety concepts to real plastering, lathing, gypsum finishing, and wall and ceiling construction conditions.
-
-Closed book study should include active recall. Students can read a topic, cover the material, explain it from memory, then check the reference again. This process helps build exam readiness because students will not be able to search the book during the test. Repeating this process across plastering, lathing, gypsum construction, finishing, and OSHA safety topics can help improve retention.
-
-## More on test Information and Study Materials
-
-Live virtual training helps students follow an organized review path, while self-study gives students time to return to the references, reinforce topics, and practice remembering the material. Students should use each live training session as a guide for what to review next, then use self-study time to work through the books in more detail.
-
-A strong study routine should include repeated review across all listed references. Students can begin by reviewing plastering and lathing topics, then move into gypsum construction and finishing topics, then review OSHA safety topics. After that, students can combine all subject areas into mixed review. This method helps students identify whether a question is testing trade knowledge, material selection, surface preparation, lath concepts, gypsum finishing, application methods, safety, or workmanship.
-
-Students should also practice reading each question carefully. Nevada C-17 exam questions may include details about plastering tools, surface condition, lath systems, plaster materials, application method, defect, gypsum surface, joint treatment, drywall finish, safety condition, ladder use, scaffold use, personal protective equipment, material handling, cleanup, or workmanship concern. Careful reading helps students avoid selecting an answer based only on field habit and supports stronger closed book performance.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps students prepare for the Nevada Lathing and Plastering Contractor (C-17) Exam through live virtual training, self-study structure, organized study guidance, trade-focused review, closed book preparation support, and confidence-building study structure. This product is designed to help students actively review the material, follow a structured preparation path, and become more comfortable with the topics connected to the exam.
-
-The live virtual training format helps students stay organized and focused while working through the exam topics. The self-study portion gives students time to review the references, strengthen weaker areas, revisit class topics, practice recall, and build a consistent study routine. Together, the live and self-study structure supports a more complete preparation experience.
-
-For students with plastering, lathing, gypsum construction, drywall finishing, wall and ceiling construction, surface preparation, remodeling, finish work, supervision, estimating, project management, or field construction experience, this product helps connect practical knowledge to contractor exam-style preparation. For students newer to the Nevada C-17 Lathing and Plastering subject area, the training helps break the study process into smaller, more manageable review areas.
-
-Pass Your Nevada Contractor Exam supports students through organized study guidance, trade-focused review, practice-oriented preparation, plastering review, lathing review, surface preparation review, gypsum construction review, wall and ceiling system review, OSHA review, safety review, workmanship review, closed book recall practice, and confidence-building study structure. This product does not guarantee a passing score, licensing approval, employment, state approval, local approval, or any specific exam outcome, but it gives students a more organized way to prepare for the Nevada Lathing and Plastering Contractor (C-17) Exam.
 
 ## FAQ Section
 
@@ -227,15 +139,6 @@ Students should attend the live virtual sessions, review the listed references, 
 ### Does this product guarantee that I will pass the exam?
 
 No. This product supports preparation through live virtual training, self-study structure, reference-based review, and organized study guidance, but it does not guarantee a passing score, licensing approval, employment, state approval, local approval, or any specific exam outcome.
-
-## How does the Lathing and Plastering Contractor (C-17) exam work?
-
-The Lathing and Plastering Contractor (C-17) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Lathing and Plastering Contractor (C-17) options
 

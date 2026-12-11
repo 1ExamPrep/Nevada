@@ -65,40 +65,6 @@ The Ultimate package includes **1 year of course access**, giving candidates tim
 - **Application Service:** Included with this package.
 - **Package Price:** $1,310 plus a refundable $150 book deposit, for a total due today of $1,460.
 
-## Exam Details
-
-The Nevada C-4A Painting Contractor trade examination is administered through PSI for candidates who receive examination eligibility through the Nevada State Contractors Board.
-
-- **Exam:** Nevada C-4A Painting Contractor
-- **Number of Questions:** 30
-- **Time Allowed:** 1 hour
-- **Minimum Passing Score:** 21 correct answers
-- **Testing Provider:** PSI
-
-The C-4A examination content is divided into seven technical categories:
-
-- **Materials:** 6 questions
-- **Surface Preparation:** 6 questions
-- **Application:** 6 questions
-- **Tools:** 4 questions
-- **Problems and Prevention:** 2 questions
-- **Safety:** 4 questions
-- **Color:** 2 questions
-
-Materials, Surface Preparation, and Application are the three largest categories, with six questions each. Together they represent 18 of the 30 examination questions, so these subjects should receive significant attention during preparation.
-
-**Materials** preparation should include paints, primers, stains, varnishes, shellacs, protective coatings, solvents, thinners, and related products. Candidates should understand how product selection can depend on substrate condition, project environment, desired finish, and application method.
-
-**Surface Preparation** should include cleaning, scraping, sanding, patching, priming, removing loose material, treating previous coatings, and preparing common substrates. Proper preparation is important because coating adhesion, appearance, and durability can all depend on the condition of the surface before application begins.
-
-**Application** preparation should cover brushing, rolling, spraying, coating sequence, coverage, handling, and practical workmanship considerations. Candidates should understand how different application methods affect tools, preparation, control, and finished results.
-
-**Tools** contains four questions. Candidates should be familiar with brushes, rollers, spray equipment, scrapers, sanding tools, ladders, and other equipment commonly used during painting and preparation work.
-
-**Safety** also contains four questions. Study should include personal protective equipment, ladders, scaffolds, fall hazards, ventilation, respiratory concerns, tools, and safe handling of coatings, solvents, and related materials.
-
-**Problems and Prevention** and **Color** each contain two questions. Although smaller, both categories should be included in a complete study plan because every question contributes toward the minimum passing score.
-
 ## Closed Book Test
 
 The Nevada C-4A Painting Contractor trade examination is a **closed-book test**. The technical study books are used for preparation but are not allowed into the examination room.
@@ -120,42 +86,6 @@ OSHA safety concepts must be learned before testing because the reference cannot
 
 Practice-oriented preparation is particularly useful for a closed-book exam. Candidates should review why an answer is correct and understand the trade principle behind it instead of memorizing isolated questions and answers.
 
-## Licensing Steps
-
-The Nevada State Contractors Board regulates licensing for the C-4A Painting Contractor classification. Passing the trade examination is one part of the overall contractor licensing process.
-
-1. **Confirm the C-4A classification.** Determine that Painting Contractor matches the type of work the business intends to perform.
-2. **Identify the qualifying individual.** Designate the person who will satisfy the applicable trade experience and qualification requirements.
-3. **Document qualifying experience.** Prepare records showing relevant painting and coating work.
-4. **Prepare the Nevada contractor license application.** Gather the required business, qualifier, experience, financial, and supporting information.
-5. **Submit the application to the Nevada State Contractors Board.** The Board reviews the application before examination eligibility is issued.
-6. **Complete applicable background requirements.** Follow required fingerprint and background procedures.
-7. **Provide applicable financial information.** Nevada evaluates financial responsibility as part of contractor licensing.
-8. **Receive examination eligibility.** Qualified applicants may proceed with testing after the applicable review process.
-9. **Schedule the C-4A examination through PSI.** Arrange the Painting Contractor trade examination after receiving authorization.
-10. **Prepare for the closed-book examination.** Review Materials, Surface Preparation, Application, Tools, Problems and Prevention, Safety, and Color.
-11. **Prepare for Nevada Business and Law.** Use the included Construction Business and Law Manual for Nevada for Contractor Management Survey preparation.
-12. **Complete applicable examinations.** Meet the trade and management qualification requirements unless an approved waiver applies.
-13. **Complete final licensing requirements.** Address applicable financial responsibility, bonding, and remaining Board requirements before license issuance.
-
-Application Service is included with this Ultimate package to support organization of the Nevada contractor licensing application process while candidates focus on trade preparation and Business and Law study.
-
-## State Requirements
-
-The Nevada C-4A Painting Contractor classification is a specialty contractor classification focused on qualifying painting and coating work. The scope includes application of paints, varnishes, protective coatings, shellacs, stains, and other pigments using brush, spray, or roller methods.
-
-Professional painting involves more than applying the finish coat. Contractors should understand surface condition, preparation requirements, material selection, tool selection, application procedures, safety practices, and common coating problems.
-
-For the standard Nevada contractor licensing pathway, the Trade Qualified Individual generally must demonstrate at least four years of qualifying experience as a journeyman, foreman, supervising employee, or contractor in the requested classification.
-
-The qualifying experience generally must have been obtained within the 15 years immediately preceding the application. Applicants should maintain clear records showing the type of painting and coating work performed and the period during which the experience was gained.
-
-Nevada contractor licensing distinguishes between trade and management qualification. One individual may fulfill both roles when all applicable requirements are satisfied, or separate qualified individuals may be designated.
-
-The Trade Qualified Individual establishes the applicable experience and trade qualification for C-4A. The Management Qualified Individual generally satisfies the Nevada Business and Law requirement unless an applicable waiver is approved.
-
-The Nevada licensing process also includes financial responsibility, background requirements, contractor bonding, and other licensing conditions. Passing the C-4A examination alone does not complete the contractor licensing process.
-
 ## Reference Books
 
 - **Painting & Decorating Craftsman's Manual and Textbook, Eighth Edition, 1995Included Book:** Highlighted and tabbed rental study reference supporting painting materials, surface preparation, application procedures, tools, color, coating problems, prevention methods, and practical painting knowledge. This book is not allowed into the closed-book C-4A examination.
@@ -165,50 +95,6 @@ The Nevada licensing process also includes financial responsibility, background 
 All included technical and Business and Law rental books are highlighted and tabbed. Because the C-4A trade examination is closed book, these features are used during preparation to help candidates organize study, identify important sections, and repeatedly review key technical concepts before examination day.
 
 **Please allow up to 15 business days for Ultimate book package orders.**
-
-## Test Information and Study Materials
-
-A productive Nevada C-4A study plan should reflect both the examination weighting and the closed-book format. Candidates should devote the most attention to Materials, Surface Preparation, and Application while also preparing thoroughly for Tools, Safety, Problems and Prevention, and Color.
-
-**Prioritize Materials.** Review paints, primers, stains, varnishes, shellacs, protective coatings, solvents, thinners, and related products. Understand how surface type, desired finish, and project conditions affect material selection.
-
-**Study Surface Preparation thoroughly.** Review cleaning, sanding, scraping, patching, priming, removal of damaged coatings, and preparation of common substrates. Learn why correct preparation is important for adhesion and durability.
-
-**Review Application methods.** Study brushing, rolling, spraying, coating sequence, handling, coverage, and workmanship considerations.
-
-**Know the Tools.** Become familiar with brushes, rollers, spray systems, sanding equipment, scrapers, ladders, and other tools used in preparation and coating work.
-
-**Prepare Safety for recall.** OSHA cannot be used during the trade examination, so candidates should learn ladder, scaffold, PPE, fall protection, respiratory, ventilation, tool, and material-handling concepts before test day.
-
-**Review Problems and Prevention.** Study common coating failures and the conditions that can contribute to them. Understanding the cause of a defect can make troubleshooting and prevention questions easier to approach.
-
-**Review Color concepts.** Color is a smaller category, but candidates should still understand basic color principles relevant to painting and decorating work.
-
-**Use active recall.** After studying a topic, close the reference and work through the concept from memory. This directly supports preparation for a closed-book examination.
-
-**Review missed questions by subject.** Repeated errors in one category should guide additional study toward that topic instead of simply repeating an entire practice set.
-
-**Practice under timed conditions.** Candidates have one hour to answer 30 questions. Timed practice can help build a steady pace and improve comfort answering without reference materials.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada C-4A Painting Contractor candidates through organized study guidance, painting trade-focused review, practice-oriented preparation, closed-book study strategies, Nevada Business and Law preparation, Application Service, and confidence-building study structure.
-
-The highlighted and tabbed rental books provide an organized study library for painting knowledge, construction safety, and Nevada contractor management preparation. Candidates can use the materials throughout the 1-year course access period to reinforce technical and business concepts.
-
-Trade-focused review helps candidates connect surface preparation, material selection, application techniques, tools, safety, and troubleshooting. Understanding how these areas work together can provide a stronger study foundation than memorizing isolated terms or answers.
-
-Practice-oriented preparation helps identify weaker areas. Missed questions can reveal whether more study is needed in Materials, Surface Preparation, Application, Tools, Safety, Problems and Prevention, or Color.
-
-The closed-book format makes repetition and recall especially important. Pass Your Nevada Contractor Exam helps candidates structure study around understanding and retaining technical material so it can be applied without relying on reference books during testing.
-
-With 1 year of course access, candidates can revisit difficult topics and adjust their study schedule based on progress. A candidate with strong application experience may devote additional time to materials or OSHA safety, while another may need more preparation in surface treatment or coating problems.
-
-The included Nevada Business and Law manual supports preparation for the contractor management portion of the licensing process. Candidates can keep technical painting study and Business and Law preparation organized as separate but related licensing responsibilities.
-
-Application Service is included with the Ultimate package to support organization of the Nevada contractor licensing application process while candidates concentrate on exam preparation.
-
-By combining highlighted and tabbed rental books, 1 year of course access, Application Service, C-4A painting preparation, OSHA safety study, closed-book recall strategies, and Nevada Business and Law preparation, Pass Your Nevada Contractor Exam provides a comprehensive study and licensing-support solution for professionals pursuing the Nevada Painting Contractor license.
 
 ## Frequently Asked Questions
 
@@ -273,15 +159,6 @@ Yes. Application Service is included with the Nevada C-4A Ultimate Exam Prep Ren
 ## More on frequently Asked Questions
 
 Please allow up to 15 business days for Ultimate book package orders.
-
-## How does the Painting Contractor (C-4A) exam work?
-
-The Painting Contractor (C-4A) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Painting Contractor (C-4A) options
 

@@ -58,22 +58,6 @@ The Nevada General Building Contractor (B) exam can require preparation across b
 - **Package Price:** $1560 plus a refundable deposit of $450, for a total of $2010.
 - **Order Timing:** Please allow up to 15 business days for Ultimate Books Exam Room Approved package orders.
 
-## Exam Details
-
-The Nevada General Building Contractor (B) exam is connected to broad building contractor knowledge for candidates pursuing the Nevada B contractor classification. Preparation should include building code awareness, concrete, masonry, OSHA construction safety, steel joist handling and erection, excavation, gypsum construction, utility marking awareness, post-tensioning field fundamentals, contractor business practices, and reference navigation.
-
-Contractor exam questions may describe a building code requirement, concrete condition, masonry wall issue, excavation condition, gypsum assembly, steel joist handling topic, OSHA safety concern, underground utility marking matter, post-tensioning field topic, project coordination issue, business law topic, contract issue, estimating concern, documentation problem, or licensing-related business issue. Candidates need to read carefully, identify the topic, and select the answer supported by the code book, concrete reference, masonry reference, safety reference, steel joist reference, excavation reference, gypsum reference, Nevada One Call material, post-tensioning reference, or business and law manual.
-
-**International Building Code, 2018** supports study of commercial building code concepts and general building requirements. Candidates should become familiar with code organization, definitions, occupancy and construction concepts, fire-resistance awareness, structural awareness, means of egress awareness, general building provisions, tables, and code language that may affect construction decisions.
-
-**ACI 318-14: Building Code Requirements for Structural Concrete and Commentary** supports review of structural concrete requirements and concrete code concepts. Candidates should be familiar with concrete-related terminology, reinforcement awareness, structural provisions, concrete construction concepts, and the way concrete code information is organized.
-
-**ACI 530/530.1-13 (2011 or 2013): Building Code Requirements and Specification for Masonry Structures and Companion Commentaries** supports study of masonry structure requirements and masonry specification concepts. Candidates should review masonry construction terminology, structural masonry awareness, materials, reinforcement awareness, specifications, and masonry code organization.
-
-**Code of Federal Regulations - 29 CFR Part 1926 (OSHA)** supports study of construction safety requirements. General building work may involve ladders, scaffolds, fall hazards, excavation hazards, steel erection awareness, tools, equipment, material handling, personal protective equipment, hazard communication, housekeeping, temporary access, and jobsite safety responsibilities.
-
-**Technical Digest No. 9 – Handling and Erection of Steel Joists and Joist Girders** supports study of handling, erection, placement, stability, coordination, and safety awareness for steel joists and joist girders. Candidates should review how steel joists are handled and erected in the field and how coordination affects safe construction practices.
-
 ## More on exam Details
 
 **Pipe and Excavation Contracting** supports study of excavation, trenching, pipe-related construction, soil conditions, safety awareness, layout, equipment, project coordination, and field practices connected to underground or site-related construction work.
@@ -89,32 +73,6 @@ Contractor exam questions may describe a building code requirement, concrete con
 **The Contractor's Guide to Quality Concrete Construction - 4th Edition** supports practical concrete construction review, including quality practices, placement awareness, finishing, curing, workmanship, field coordination, and concrete construction methods.
 
 **Construction Business and Law Manual for Nevada** supports preparation for contractor business and law topics. Candidates should review business responsibilities, contracts, project documentation, estimating, scheduling, risk management, financial practices, licensing responsibilities, safety responsibilities, and Nevada-specific contractor requirements connected to the application and licensing process.
-
-## Open Book Test
-
-The Nevada General Building Contractor (B) exam is an open book test. Candidates are expected to prepare with the approved references and become familiar with how to locate information efficiently. Open book testing still requires serious preparation because the reference set is broad and covers several construction, code, safety, structural, excavation, and business subjects.
-
-The Ultimate package supports open book preparation by providing the supplied exam-room-approved books highlighted and tabbed. Highlighting and tabs can help students organize important areas and move through the references more efficiently during study. Students should still spend time learning each book’s structure, chapter layout, index, tables, definitions, illustrations, safety sections, code provisions, construction topics, technical guidelines, and business law material.
-
-Open book does not mean unlimited materials. Candidates should follow current testing rules for approved books, tabs, highlighting, handwritten notes, calculators, and exam-room materials. The exam-room-approved books in this package are the supplied references listed for the Nevada B exam. Students should use those books during course study and practice so they become familiar with the materials before exam day.
-
-## Licensing Steps
-
-The Nevada General Building Contractor (B) exam may be one step in the contractor licensing process for the applicable Nevada B classification. Passing the exam does not automatically issue a license, approve a business, satisfy every application requirement, or authorize work outside the scope of state rules. Candidates must complete the licensing process required by the appropriate Nevada contractor licensing authority.
-
-A typical preparation path begins with confirming that the Nevada B classification is the correct classification for the work the candidate intends to perform. Candidates should review current application requirements, business information, financial or insurance-related requirements, experience requirements, fees, identification requirements, examination approval, testing procedures, and any supporting documentation required for licensing.
-
-The Ultimate package includes **Application Service**, which helps support candidates through the application side of the licensing process. Application Service is included with this package and is intended to help students move through required application steps in a more organized way. Candidates remain responsible for meeting all current state requirements, providing accurate information, submitting required documents, and following the licensing authority’s rules.
-
-After confirming the correct license classification, students can use the included course access and supplied books to prepare for the exam. A strong study plan includes reviewing each reference, learning how the books are organized, working through course materials, practicing reference navigation, reviewing missed topics, and repeating difficult subjects until they become more familiar.
-
-## State Requirements
-
-Nevada contractor licensing requirements may include application approval, examination requirements, business documentation, financial information, insurance or bonding requirements, fees, experience information, identification, and other supporting documents. Requirements can vary by classification, so candidates preparing for the Nevada General Building Contractor (B) exam should review the current requirements for the exact license classification they are pursuing.
-
-General building contractor work may involve building code compliance, concrete, masonry, steel joists, excavation, gypsum systems, post-tensioning coordination, utility marking awareness, safety responsibilities, material handling, customer communication, project documentation, estimating, scheduling, subcontractor coordination, and inspection coordination. Candidates should understand that exam preparation and licensing approval are separate responsibilities. This package supports exam preparation and includes Application Service, but the licensing authority determines eligibility, license approval, license issuance, renewal requirements, and scope of work.
-
-Students should use the included 1 year of course access to build a study schedule that covers the supplied references, code navigation, OSHA safety, concrete, masonry, steel joists, excavation, gypsum construction, Nevada One Call requirements, post-tensioning fundamentals, business and law topics, and missed-topic review. Trade experience is valuable, but exam preparation should also include consistent reference practice and structured review.
 
 ## Reference Books
 
@@ -175,44 +133,6 @@ Exam-room-approved concrete construction reference for quality concrete construc
 - **Construction Business and Law Manual for Nevada**
 Included business and law reference for Nevada contractor business practices, project administration, and licensing-related study.
 
-## Test Information and Study Materials
-
-The Ultimate package helps candidates prepare by combining books, course access, and application support. The supplied books are highlighted and tabbed, giving students a more organized reference set for study and exam preparation. The included course access gives students a structured way to review topics and build stronger familiarity with the Nevada General Building Contractor (B) exam content over time.
-
-Students should begin by becoming familiar with each included book. The International Building Code should be used for building code and general construction concepts. ACI 318-14 and The Contractor's Guide to Quality Concrete Construction should be used for concrete code and practical concrete review. ACI 530/530.1-13 and Modern Masonry should be used for masonry structure and masonry field knowledge. OSHA 29 CFR Part 1926 should be used for construction safety. Technical Digest No. 9 should support steel joist handling and erection review. Pipe and Excavation Contracting should support excavation and underground work review. Gypsum Construction Handbook should support drywall and gypsum system study. Suggested Marking Guidelines and The Nevada One Call Law should support excavation notification and utility marking awareness. The post-tensioning reference should support unbonded post-tensioning field fundamentals. Construction Business and Law Manual for Nevada should be used for business and law preparation.
-
-Building code topics should include code organization, definitions, occupancy and construction concepts, fire-resistance awareness, structural awareness, wall and floor assemblies, building safety provisions, means of egress awareness, and general building requirements. The International Building Code can be difficult to navigate without practice, so students should work with the index, chapter headings, tables, and tabs regularly.
-
-Concrete preparation should include concrete terminology, forming awareness, reinforcement awareness, placement, finishing, curing, joints, structural concrete concepts, quality practices, post-tensioning awareness, and field coordination. Students should use both concrete references and the post-tensioning reference so they can prepare for code-based, field-based, and specialty concrete topics.
-
-Masonry preparation should include brick, block, stone, mortar, masonry tools, wall layout, masonry units, reinforcement awareness, structural masonry concepts, specifications, openings, construction methods, repair conditions, and material handling. Since general building work may involve masonry coordination and structural awareness, masonry reference navigation is an important part of preparation.
-
-## More on test Information and Study Materials
-
-Excavation and utility awareness should receive focused attention. Students should review trenching, site conditions, underground work, pipe-related construction, excavation safety, utility marking, Nevada One Call requirements, and damage prevention concepts. Questions may require students to understand both field practices and notification or marking responsibilities.
-
-Steel joist and gypsum topics should also be reviewed. Steel joist topics may involve handling, erection, storage, placement, stability, and coordination. Gypsum topics may include drywall systems, framing coordination, fasteners, finishing, control joints, wall assemblies, ceiling systems, accessories, and construction sequencing.
-
-Safety topics should be reviewed consistently. General building work may involve ladders, scaffolds, fall hazards, excavation hazards, hand tools, power tools, steel erection awareness, material handling, personal protective equipment, hazard communication, housekeeping, temporary access, and jobsite coordination. Candidates should review OSHA safety requirements and connect safety questions to the correct reference sections.
-
-Business and law topics should not be overlooked. Contractors must understand contracts, estimating, scheduling, documentation, financial practices, risk management, customer communication, safety responsibilities, and project administration. The included Construction Business and Law Manual for Nevada supports this part of preparation and helps candidates prepare for licensing-related business topics.
-
-Reference navigation should be practiced throughout the 1 year of course access. Students should learn how each book is organized, where major topics are located, and how to use indexes, tables, headings, illustrations, safety provisions, code sections, trade chapters, technical digests, guidelines, and tabs. Open book exams can be challenging when students spend too much time searching. Repeated reference practice helps improve pacing and confidence.
-
-The total package price is **$2010**, consisting of **$1560 plus a refundable deposit of $450**. Please allow up to **15 business days** for Ultimate Books Exam Room Approved package orders.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps candidates prepare for the Nevada General Building Contractor (B) exam with organized study guidance, general building review, reference navigation support, business and law preparation, course access, and application support. Contractor exams can be challenging because they require practical construction knowledge, building code awareness, safety preparation, concrete knowledge, masonry understanding, steel joist awareness, excavation review, gypsum knowledge, post-tensioning fundamentals, Nevada One Call awareness, business preparation, and the ability to use multiple references efficiently.
-
-The Ultimate package gives students a structured way to prepare with the supplied exam-room-approved books, 1 year of course access, and Application Service included. The highlighted and tabbed books help support reference organization. The course access helps students review important topics over time. Application Service adds support for the licensing application side of the process.
-
-Pass Your Nevada Contractor Exam supports preparation by helping students move from passive reading to organized review. Students can work through course materials, study the supplied books, practice finding information, and build confidence with the references before exam day. This package is promotional, practical, and designed to support a more focused approach to preparation.
-
-General building candidates often need to balance code navigation with practical knowledge across several trades. Pass Your Nevada Contractor Exam helps organize the study process so students can review building code, concrete, masonry, OSHA safety, steel joists, excavation, gypsum, Nevada One Call material, post-tensioning, and business law with a clearer plan. The highlighted and tabbed books support reference organization, while the course access gives students a structured path for preparation.
-
-Pass Your Nevada Contractor Exam does not guarantee a passing score, licensing approval, employment, earnings, state approval, or any specific exam outcome. Success depends on the candidate’s study effort, trade knowledge, reference skills, test performance, and compliance with Nevada licensing requirements.
-
 ## FAQ Section
 
 ### What is included with the Nevada General Building Contractor B Ultimate Books Exam Room Approved package?
@@ -260,15 +180,6 @@ No. This package supports exam preparation, but it does not guarantee a passing 
 ## More on fAQ Section
 
 No. Passing the exam may satisfy one requirement, but licensing approval is controlled by the appropriate Nevada licensing authority. Candidates must meet all current application, documentation, business, and licensing requirements.
-
-## How does the General Building Contractor (B) exam work?
-
-The General Building Contractor (B) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- Nevada accepts a passing NASCLA Commercial General Building exam in place of the B trade exam, and since March 2026 issues a B-7 Restricted License for jobs up to $7,000.
 
 ## Other General Building Contractor (B) options
 

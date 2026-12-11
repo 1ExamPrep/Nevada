@@ -43,17 +43,6 @@ The “Construction Business and Law Manual for Nevada” is the officially reco
 
 Construction Business and Law Manual for Nevada
 
-## How does the Business and Law Exam (CMS) exam work?
-
-The Business and Law Exam (CMS) side of a Nevada license is the same for every classification: the NSCB application, the Board's review of experience and finances, and the open-book CMS at PSI.
-
-- The CMS has 60 scored questions in 120 minutes, plus 3 unscored ones, and you need 45 right (75 percent) to pass.
-- PSI charges $95 for one exam portion and $140 for a trade exam and the CMS together.
-- The Business and Law exam (CMS) is required for every Nevada contractor license, whatever the classification.
-- The CMS is open book: the only reference allowed is the Construction Business and Law Manual for Nevada.
-- The CMS has 60 scored questions in 120 minutes, and 45 right (75 percent) is a pass.
-- The NSCB application fee is $300, and the Board sets your bond and monetary limit when it approves the license.
-
 ## Other Business and Law Exam (CMS) options
 
 [**Online Practice Questions** Nevada Contractor Management Survey Examination Exam - Onlin… $79.99](https://passyournevadacontractorexam.com/business-and-law-cms/nevada-contractor-management-survey-examination-exam-online-practice-questions/) · [**Flash Cards** Nevada Business Contractor Management Survey Exam Prep Study… $65](https://passyournevadacontractorexam.com/business-and-law-cms/nevada-business-contractor-management-survey-exam-prep-study-flash-cards/) · [**Book Package** Nevada Contractor Management Survey Exam Book Package $145](https://passyournevadacontractorexam.com/business-and-law-cms/nevada-contractor-management-survey-exam-book-package/) · [**Highlighted and Tabbed Books** Nevada Contractor Management Survey Exam Highlighted & Tabbe… $225](https://passyournevadacontractorexam.com/business-and-law-cms/nevada-contractor-management-survey-exam-highlighted-and-tabbed-book-package/) · [**Complete Pass Package** Nevada Business Contractor Management Survey Exam Complete P… $425.99](https://passyournevadacontractorexam.com/business-and-law-cms/nevada-business-contractor-management-survey-exam-complete-pass-package/) [Compare every Business and Law Exam (CMS) package →](https://passyournevadacontractorexam.com/business-and-law-cms/) [Choose a different license →](https://passyournevadacontractorexam.com/)

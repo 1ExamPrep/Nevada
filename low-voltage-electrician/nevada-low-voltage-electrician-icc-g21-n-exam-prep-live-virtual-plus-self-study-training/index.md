@@ -84,97 +84,9 @@ The live virtual classes complement the complete online course and recorded inst
 - **Grounding and Bonding Review:** Preparation involving equipment grounding, bonding, communications grounding, grounding conductors, and protection of low-voltage systems.
 - **Practice-Oriented Study Structure:** Guidance for identifying the system in a question, locating the applicable NEC requirement, evaluating the installation, and managing examination time.
 
-## Exam Details
-
-The ICC G21-N National Standard Low-Voltage Electrician examination is based on NFPA 70, National Electrical Code, 2017 Edition. The examination contains 50 multiple-choice questions, and candidates are allowed three hours to complete it.
-
-The examination focuses on code requirements and electrical knowledge associated with low-voltage wiring and equipment. Candidates should prepare for direct code questions, system-identification questions, installation scenarios, grounding and bonding requirements, cable-use questions, and basic electrical calculations.
-
-Important areas of preparation include:
-
-- General electrical knowledge and terminology
-- Electrical safety and basic theory
-- Low-voltage circuit classifications
-- Remote-control and signaling circuits
-- Class 1, Class 2, and Class 3 circuits
-- Power-limited circuit requirements
-- Fire alarm circuit concepts
-- Communications circuits and equipment
-- Optical fiber cables and raceways
-- Cable markings and permitted uses
-- Conductor and cable support
-- Separation from electric light and power conductors
-- Grounding and bonding requirements
-- Building entrances and protection methods
-- Raceways, boxes, fittings, and enclosures
-- Environmental and physical-protection requirements
-- Basic electrical formulas and calculations
-- Testing, troubleshooting, and system verification concepts
-
-Class 1, Class 2, and Class 3 circuits are central preparation areas. Candidates should understand how these circuits are classified, the wiring methods permitted for each category, where cables may be installed, and how low-voltage conductors must be separated from power and lighting conductors.
-
-Remote-control and signaling questions may involve control circuits, signaling equipment, cable ratings, circuit power limitations, enclosures, raceways, support requirements, and permitted methods of installation. Candidates should practice distinguishing between a general wiring rule and a specialized power-limited circuit provision.
-
-Communications questions may involve cable types, communications raceways, building entrances, grounding, bonding, equipment locations, abandoned cable, support, fire-resistance classifications, and separation from other electrical conductors.
-
-Optical fiber questions may address conductive and nonconductive cable types, cable markings, raceways, support, routing, building spaces, separation, and the conditions under which optical fiber cables may share an enclosure or pathway with other conductors.
-
-Grounding and bonding questions may require candidates to identify the correct conductor, connection point, routing method, or protection requirement. Preparation should include the general grounding concepts in Article 250 along with the specialized grounding provisions found in the applicable low-voltage and communications articles.
-
 ## More on exam Details
 
 With 50 questions and three hours available, candidates have an average of slightly more than three and one-half minutes per question. Direct code questions may require less time, while questions involving several NEC sections may take longer. Timed practice helps candidates maintain a steady pace throughout the examination.
-
-## Open Book Test
-
-The ICC G21-N National Standard Low-Voltage Electrician examination is an open-book test. Candidates may use qualifying references in accordance with applicable ICC contractor and trades examination policies.
-
-The 2017 National Electrical Code is the primary reference for this exam preparation program. Candidates should study with the assigned 2017 edition because article wording, definitions, cable designations, table information, and installation requirements may differ in later NEC editions.
-
-Open-book testing still requires strong familiarity with the code. Candidates should know how the NEC is organized and how general provisions interact with specialized low-voltage requirements. General wiring methods, grounding, bonding, and equipment rules may apply unless modified by a more specific article.
-
-Important low-voltage study areas include Article 725 for remote-control, signaling, and power-limited circuits; Article 760 for fire alarm systems; Article 770 for optical fiber cables and raceways; and Chapter 8 for communications systems.
-
-Candidates should also be prepared to use Article 250 for grounding and bonding concepts, Chapter 3 for wiring methods and materials, Article 300 for general wiring requirements, and Article 800 for communications circuits.
-
-Ugly's Electrical References supports preparation involving electrical symbols, formulas, conductor properties, voltage drop, grounding, units, conversions, and practical electrical information. It should complement direct NEC study rather than replace familiarity with the code.
-
-References used during the examination must comply with the rules for the selected testing method. Candidates should review current policies concerning approved books, bindings, tabs, handwritten notes, calculators, identification, and test-center procedures before exam day.
-
-During timed practice, read the complete question before opening a reference. Identify the system or circuit classification, locate the applicable article, review definitions and exceptions, and confirm that the selected answer applies to the exact installation described.
-
-## Licensing Steps
-
-1. **Identify the Nevada authority receiving your score.** Determine whether the examination is being requested by a municipality, employer, apprenticeship organization, card provider, or another licensing authority.
-2. **Review the current credential requirements.** Confirm the accepted examination code, NEC edition, experience requirements, application documents, and passing-score standard.
-3. **Confirm acceptance of G21-N.** Verify that the ICC G21-N examination based on the 2017 NEC remains acceptable for your intended Nevada credential.
-4. **Create or access your ICC account.** Use your individual account to review examination information and registration options.
-5. **Review the testing policies.** Confirm identification requirements, approved references, calculator rules, testing locations, and examination procedures.
-6. **Purchase and schedule the examination.** Complete the applicable ICC contractor and trades registration process.
-7. **Prepare the assigned references.** Study the 2017 National Electrical Code and use Ugly's Electrical References to reinforce formulas and electrical concepts.
-8. **Complete structured preparation.** Review circuit classifications, power-limited wiring, communications systems, optical fiber cables, grounding, bonding, wiring methods, and electrical calculations.
-9. **Complete timed practice.** Work through low-voltage code questions using the three-hour examination structure.
-10. **Take the examination.** Complete the ICC G21-N National Standard Low-Voltage Electrician test and retain the official result.
-11. **Submit the score report.** Provide the official examination result to the authority or organization requiring it.
-12. **Complete remaining requirements.** Submit all applicable applications, experience records, identification, photographs, fees, affidavits, or supporting documents.
-
-## State Requirements
-
-Nevada electrical contractor licensing and individual electrical card requirements are separate regulatory matters. The Nevada State Contractors Board licenses contracting businesses and qualifying individuals, while local jurisdictions and recognized card providers may establish credentials for individuals performing electrical work.
-
-Passing the ICC G21-N examination does not automatically issue a Nevada contractor license, journeyman card, low-voltage card, or municipal credential. The organization receiving the examination result determines whether the exam is accepted and what additional requirements apply.
-
-Nevada contractor applicants generally must complete the Nevada State Contractors Board application process and pass the examinations required for the requested contractor classification unless a waiver or endorsement provision applies. That process is separate from an ICC low-voltage electrician examination.
-
-Low-voltage contracting work may fall within a Nevada contractor classification based on the nature and scope of the systems being installed. Operating a contracting business, advertising contracting services, submitting bids, obtaining permits, or assuming responsibility for contracted work may require an appropriate Nevada contractor license.
-
-Requirements for individual workers may vary by jurisdiction. A city or card provider may require an approved examination, identification card, apprenticeship status, documented training, employer supervision, continuing education, or periodic renewal.
-
-The G21-N examination uses the 2017 National Electrical Code. Nevada electrical card administrators announced that 2017 NEC-based testing would be accepted only through March 31, 2026. Beginning April 1, 2026, only qualifying examinations based on the 2020 or 2023 NEC are accepted for Nevada Electrical Card issuance through that program.
-
-Candidates preparing for the G21-N examination for an employer, an existing application, professional development, or another authority should confirm that the 2017 NEC-based examination remains valid for that specific purpose before scheduling the test.
-
-Current Nevada jurisdictions may also enforce a newer NEC edition for field installations. Candidates should use the 2017 NEC when preparing for the G21-N examination and follow the code edition and local amendments currently adopted by the authority having jurisdiction when performing electrical work.
 
 ## Reference Books
 
@@ -182,34 +94,6 @@ Current Nevada jurisdictions may also enforce a newer NEC edition for field inst
 The primary code reference for the ICC G21-N exam prep program. It covers electrical definitions, general wiring requirements, grounding, bonding, wiring methods, remote-control circuits, signaling circuits, power-limited circuits, fire alarm systems, communications systems, optical fiber cables, equipment, and installation restrictions.
 - **Ugly's Electrical References**
 A compact electrical reference supporting preparation involving formulas, electrical symbols, conductor data, voltage drop, grounding, electrical units, conversions, and commonly used trade calculations.
-
-## Test Information and Study Materials
-
-Begin preparation by learning how general NEC rules connect with specialized low-voltage articles. Review Article 300 wiring requirements and Article 250 grounding concepts before moving into power-limited, alarm, communications, and optical fiber systems.
-
-Study circuit classifications carefully. Practice distinguishing Class 1, Class 2, and Class 3 circuits and identifying the wiring methods, cable types, equipment, and separation rules associated with each classification.
-
-Review cable markings and permitted uses. Candidates should understand how cable ratings relate to plenums, risers, general-purpose spaces, raceways, environmental conditions, and building construction.
-
-Give separation requirements focused attention. Practice identifying when low-voltage cables may occupy the same enclosure, raceway, cable tray, or pathway as power conductors and when barriers, separation, or different wiring methods are required.
-
-Study communications grounding, building entrances, primary protectors, bonding connections, cable routing, and abandoned-cable requirements. Review both the applicable communications article and related general NEC provisions.
-
-Practice optical fiber questions involving conductive and nonconductive cables, cable support, pathways, markings, building spaces, and separation from electric light and power conductors.
-
-Use Ugly's Electrical References to reinforce Ohm’s law, power calculations, voltage drop, conductor properties, electrical units, and conversions. Calculation questions should be practiced until the correct formula and units can be identified quickly.
-
-Complete timed practice using the 2017 NEC. Read the question, identify the system, locate the likely article, review the applicable provision and exceptions, and move forward. Mark difficult questions for later review instead of allowing one item to consume too much examination time.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps low-voltage electrician candidates turn a large electrical code and a specialized technical examination into an organized preparation plan. The training connects electrical theory, circuit classifications, power-limited systems, communications wiring, optical fiber cables, grounding, bonding, cable requirements, and wiring methods with the subjects associated with the ICC G21-N examination.
-
-The complete online course provides flexibility for low-voltage technicians, electrical apprentices, communications installers, alarm-system workers, maintenance professionals, and experienced tradespeople. Recorded instruction allows students to repeat difficult lessons, revisit code-navigation demonstrations, and review electrical calculations whenever additional practice is needed.
-
-Live virtual classes add instructor-led structure to the preparation process. Sessions are organized around the books and technical subjects, allowing students to attend the classes covering the references included with their examination product.
-
-The training emphasizes organized study guidance, trade-focused review, practice-oriented preparation, NEC navigation, reference familiarity, and confidence-building study structure. Students develop a repeatable method for identifying the system, selecting the correct article, applying the requirement, reviewing exceptions, and choosing the best answer.
 
 ## Frequently Asked Questions
 
@@ -260,15 +144,6 @@ No. Operating a low-voltage contracting business may require the appropriate Nev
 ### Do I need to attend every live class?
 
 No. Attend the sessions covering the books and low-voltage subjects included with your examination product while using the complete online course and recordings for continued review.
-
-## How does the Low Voltage Electrician (ICC G21) exam work?
-
-The Low Voltage Electrician (ICC G21) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Low Voltage Electrician (ICC G21) options
 

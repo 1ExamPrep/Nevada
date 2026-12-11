@@ -64,94 +64,6 @@ The 1 Package extends beyond exam preparation. It includes **1 year of course ac
 - **Contractor Compliance Guidance:** Assistance understanding compliance requirements necessary for Nevada contractors so the business is positioned for organized, long-term operation.
 - **Package Price:** $2,410 plus a refundable $300 book deposit, for a total initial payment of $2,710.
 
-## Exam Details
-
-The Nevada C-4E Drywall trade examination is administered through PSI for candidates who have received examination eligibility through the Nevada State Contractors Board.
-
-- **Exam:** Nevada C-4E Drywall
-- **Number of Questions:** 20
-- **Time Allowed:** 1 hour
-- **Minimum Passing Score:** 14 correct answers
-- **Testing Provider:** PSI
-
-The current C-4E examination outline is divided into four technical subject areas:
-
-- **Installation:** 6 questions
-- **Taping and Finishing:** 6 questions
-- **Materials:** 4 questions
-- **Special Applications and Accessories:** 4 questions
-
-Installation and Taping and Finishing are the two largest categories, with six questions each. Together they account for 12 of the 20 questions, so candidates should give both subjects substantial attention during preparation.
-
-Installation study should include gypsum wallboard handling, layout, measuring, cutting, fastening, attachment methods, joints, openings, ceilings, sheathing, and general procedures used to produce a properly installed drywall system.
-
-Taping and Finishing preparation should include joint treatment, tape, joint compounds, corner treatments, finishing sequences, surface preparation, and the procedures used to create completed gypsum board surfaces.
-
-The Materials category contains four questions. Candidates should become familiar with gypsum wallboard products, sheathing, fasteners, compounds, trims, accessories, and other materials associated with drywall construction.
-
-Special Applications and Accessories also contains four questions. Preparation should include suspended gypsum wallboard ceilings, specialty installations, trims, accessories, assemblies, and other conditions that go beyond basic wallboard installation.
-
-Because the exam contains only 20 questions, each answer matters. Candidates should prepare across all four content areas instead of relying solely on practical installation experience or concentrating only on the largest categories.
-
-## Open Book Test
-
-The Nevada C-4E Drywall examination is an **open-book test** with a specific approved reference permitted in the examination center.
-
-The approved exam-room technical reference included with this package is:
-
-- **International Building Code, 2018**
-
-The International Building Code supports preparation involving gypsum board, interior construction, materials, assemblies, fire-resistance-related requirements, and other building-code provisions relevant to drywall work. Candidates should practice using the index, chapter organization, definitions, sections, tables, exceptions, and cross-references throughout their study period.
-
-Approved references may be highlighted, underlined, and indexed before the examination. Permanent tabs may be used. Temporary tabs such as Post-it notes are not permitted, and candidates should follow the current PSI requirements concerning book markings and additional papers.
-
-The following included technical references are **not allowed into the C-4E trade examination:**
-
-- **Carpentry and Building Construction, 2016**
-- **Gypsum Construction Handbook, 7th Edition**
-
-The books should be used during preparation to develop trade knowledge that can be recalled without access to the references during testing. Framing relationships, board installation, gypsum materials, fastening, finishing methods, ceiling systems, and accessory applications should become familiar before exam day.
-
-Open-book testing still requires preparation. With one hour to complete 20 questions, candidates benefit from knowing which answers can be reached from trade knowledge and when a precise International Building Code lookup is appropriate.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the C-4E Drywall classification. Applicants must complete the applicable experience, application, examination, financial, background, and final licensing requirements.
-
-1. **Confirm the C-4E classification.** Determine that the Drywall subclassification matches the type of contracting work the business intends to perform.
-2. **Identify the qualifying individual.** Designate the person who will satisfy the trade qualification requirements for the C-4E classification.
-3. **Document qualifying experience.** Prepare acceptable records showing relevant drywall-related experience.
-4. **Prepare the Nevada contractor application.** Gather the required business, qualifier, financial, and supporting information.
-5. **Submit the application.** Provide the required licensing materials to the Nevada State Contractors Board.
-6. **Complete applicable background requirements.** Follow the fingerprint and background procedures required during the licensing process.
-7. **Provide financial information.** Nevada evaluates financial responsibility as part of contractor licensing.
-8. **Receive examination eligibility.** Qualified applicants may proceed with testing after the applicable Board review.
-9. **Schedule the C-4E examination through PSI.** Arrange the trade examination after receiving examination authorization.
-10. **Prepare for the trade examination.** Review Installation, Taping and Finishing, Materials, Special Applications and Accessories, and IBC navigation.
-11. **Prepare for contractor Business and Law.** Use the included Construction Business and Law Manual for Nevada for contractor management preparation.
-12. **Complete the required examinations.** Satisfy the applicable trade and management qualification requirements unless an approved waiver applies.
-13. **Complete final licensing requirements.** Address applicable bonding, financial, and remaining Board requirements before license issuance.
-14. **Establish the business entity.** Business Formation for an LLC or corporation is included with The 1 Package.
-15. **Obtain the EIN.** EIN Filing with the IRS is included to support the new Nevada contracting business.
-
-Application Service is included with The 1 Package to support candidates with organizing the Nevada contractor licensing application while they focus on the C-4E trade examination and Business and Law preparation.
-
-## State Requirements
-
-The Nevada C-4E Drywall subclassification covers the installation and coating of gypsum wallboard and sheathing, including installation of suspended ceiling systems made of gypsum wallboard.
-
-The classification is specialized and should not be treated as unrestricted authority for unrelated construction trades. Contractors must operate within the classification and scope for which their Nevada license is issued.
-
-For the standard Nevada contractor licensing pathway, the qualifying individual generally must have at least four years of qualifying experience as a journeyman, foreman, supervising employee, or contractor in the specific classification requested.
-
-The qualifying experience generally must have been obtained within the 15 years immediately preceding the application. Applicants should maintain clear documentation showing the nature of the work performed and how it relates to drywall contracting.
-
-Nevada contractor licensing also includes financial responsibility and applicable bonding requirements. These obligations are separate from passing the C-4E examination and must be satisfied as part of the overall licensing process.
-
-The contractor license is issued to the business entity, while qualifying individuals satisfy applicable management and trade qualification requirements. One person may serve in both roles when qualified, or the company may designate separate qualifying individuals.
-
-The 1 Package supports the broader licensing and business setup process with Application Service, Business Formation, EIN Filing, and Contractor Compliance Guidance in addition to exam preparation.
-
 ## Reference Books
 
 - **International Building Code, 2018Included Book:** Highlighted and tabbed rental code reference supporting preparation involving gypsum board, interior construction, materials, assemblies, fire-resistance-related requirements, and other building-code provisions relevant to drywall work. This reference is approved for C-4E exam-room use.
@@ -169,48 +81,6 @@ International Building Code, 2018 is the technical reference included with The 1
 **Carpentry and Building Construction, 2016** and the **Gypsum Construction Handbook, 7th Edition** are study references and are not allowed into the C-4E trade examination.
 
 **Please allow up to 15 business days for The 1 Package book orders.**
-
-## Test Information and Study Materials
-
-The 1 Package includes **1 year of course access**, giving candidates time to work through the complete C-4E examination outline, strengthen International Building Code navigation, and prepare separately for Nevada contractor Business and Law requirements.
-
-**Prioritize Installation.** Installation contains six of the 20 questions. Review wallboard layout, handling, cutting, fastening, attachment, walls, ceilings, openings, and sheathing.
-
-**Study Taping and Finishing thoroughly.** The category also contains six questions. Review tapes, compounds, joints, corners, finishing sequences, surface preparation, and completed wallboard finishes.
-
-**Learn the materials.** Materials account for four questions. Become familiar with gypsum board products, sheathing, compounds, fasteners, trims, and related accessories.
-
-**Review Special Applications and Accessories.** The category contributes four questions. Study suspended gypsum wallboard ceilings, specialty conditions, trims, accessories, and other applications beyond basic wall installation.
-
-**Practice IBC navigation.** The International Building Code is the approved technical exam reference, so candidates should repeatedly practice finding applicable requirements under timed conditions.
-
-**Use study-only references to build understanding.** Carpentry and Building Construction and the Gypsum Construction Handbook cannot be used during the trade examination. Use them to develop practical knowledge that can be recalled independently on test day.
-
-**Prepare Business and Law separately.** The Construction Business and Law Manual for Nevada supports contractor management preparation and should receive dedicated study sessions separate from technical drywall review.
-
-**Use timed practice.** Candidates have one hour to complete 20 questions. Practice pacing can help determine when a code lookup is worthwhile and when the question should be answered from trade knowledge.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada C-4E Drywall Contractor candidates through organized study guidance, drywall-focused trade review, practice-oriented preparation, approved IBC navigation, Nevada Business and Law preparation, licensing support, and business setup services.
-
-The highlighted and tabbed rental books provide an organized technical and business reference library. Candidates can work with the International Building Code, general construction material, gypsum-specific content, and Nevada Business and Law subjects throughout the preparation period.
-
-With 1 year of course access, students have time to revisit installation, taping and finishing, materials, special applications, accessories, and code-navigation topics instead of relying on a short period of last-minute study.
-
-Practice-oriented preparation helps candidates apply what they study. Missed questions can identify whether additional work is needed in installation, finishing, material knowledge, specialty applications, code navigation, or Nevada contractor Business and Law.
-
-Reference-navigation preparation focuses on the International Building Code because it is the approved technical book permitted in the C-4E examination room. Becoming familiar with the book before testing can help candidates approach code questions in a more organized way.
-
-The Gypsum Construction Handbook and Carpentry and Building Construction provide additional trade study for information that must be understood before testing because those books are not available in the examination room.
-
-Application Service supports organization of the Nevada contractor licensing application. Business Formation provides assistance establishing an LLC or corporation so the customer has a legally structured entity for the drywall contracting business.
-
-EIN Filing with the IRS is included to obtain the Employer Identification Number used to open business bank accounts, manage taxes properly, hire employees, and operate the contracting business professionally.
-
-Contractor Compliance Guidance supports customers in understanding important Nevada contractor responsibilities so the company can approach licensing and ongoing business operations with a more organized structure.
-
-By combining highlighted and tabbed rental books, 1 year of course access, Application Service, Business Formation, EIN Filing, Contractor Compliance Guidance, C-4E technical preparation, and Nevada Business and Law study, The 1 Package provides a comprehensive solution for professionals pursuing the Nevada Drywall Contractor license and establishing their contracting business.
 
 ## FAQ Section
 
@@ -279,15 +149,6 @@ Yes. Contractor Compliance Guidance is included to assist customers in understan
 ### How long should I allow for The 1 Package book order?
 
 Please allow up to 15 business days for The 1 Package book orders.
-
-## How does the Drywall Contractor (C-4E) exam work?
-
-The Drywall Contractor (C-4E) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Drywall Contractor (C-4E) options
 

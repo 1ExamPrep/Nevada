@@ -58,49 +58,9 @@ The Nevada C-2D exam requires preparation across low voltage installation knowle
 - **Package Price:** $1214 plus a refundable deposit of $200, for a total of $1414.
 - **Order Timing:** Please allow up to 15 business days for Ultimate Books Exam Room Approved package orders.
 
-## Exam Details
-
-The Nevada Low Voltage Contractor (C-2D) exam is connected to trade knowledge for candidates pursuing the Nevada C-2D contractor classification. Preparation should include National Electrical Code requirements, low voltage wiring methods, telecommunications wiring practices, cable routing, raceways, boxes, grounding and bonding awareness, system layout, electrical terminology, contractor business practices, and reference navigation.
-
-Contractor exam questions may describe a low voltage system condition, cable installation issue, wiring method requirement, telecommunications wiring topic, raceway or box condition, conductor or cable question, grounding or bonding topic, equipment installation concern, code navigation issue, business law topic, contract matter, project management question, documentation concern, or licensing-related business issue. Candidates need to read carefully, identify the topic, and select the answer supported by the electrical code, telecommunications reference, or business and law manual.
-
-**NFPA 70 - National Electrical Code, 2017 edition** supports study of electrical installation requirements. Candidates should review NEC organization, definitions, wiring and protection, wiring methods and materials, grounding and bonding, boxes, raceways, conductors, equipment requirements, communications systems, low voltage-related provisions, and electrical code language. Code navigation is a major part of preparation because many questions require finding the correct article, table, definition, exception, or section.
-
-**Telecommunications Wiring, Clyde Herrick, 2001, 3rd Edition** supports study of telecommunications cabling and wiring practices. Candidates should review cable types, wiring layouts, terminations, pathways, system components, installation methods, testing concepts, symbols, drawings, wiring organization, and practical telecommunications installation knowledge.
-
-**Construction Business and Law Manual for Nevada** supports preparation for contractor business and law topics. Candidates should review business responsibilities, contracts, project documentation, estimating, scheduling, risk management, financial practices, licensing responsibilities, safety responsibilities, and Nevada-specific contractor requirements connected to the application and licensing process.
-
-The exam can require both low voltage trade judgment and reference-based study. Students should use the included course access to review the supplied references, learn how the books are organized, and practice identifying the correct book, article, section, table, topic, or chapter for each type of question. Open book preparation should focus on both content knowledge and reference navigation.
-
 ## More on exam Details
 
 Students should also prepare for questions that connect field conditions to reference use. A low voltage contractor may need to understand wiring pathways, installation environments, cable limitations, support, separation, equipment placement, documentation, jobsite coordination, and customer requirements. The better a candidate understands how to move between practical field knowledge and reference material, the more organized the preparation process becomes.
-
-## Open Book Test
-
-The Nevada Low Voltage Contractor (C-2D) exam is an open book test. Candidates are expected to prepare with the approved references and become familiar with how to locate information efficiently. Open book testing still requires serious preparation because the NEC and telecommunications reference can be detailed and difficult to use quickly without practice.
-
-The Ultimate package supports open book preparation by providing the supplied exam-room-approved books highlighted and tabbed. Highlighting and tabs can help students organize important areas and move through the references more efficiently during study. Students should still spend time learning each book’s structure, chapter layout, index, tables, definitions, electrical articles, telecommunications topics, business sections, and trade-specific content.
-
-Open book does not mean unlimited materials. Candidates should follow current testing rules for approved books, tabs, highlighting, handwritten notes, calculators, and exam-room materials. The exam-room-approved books in this package are the supplied references listed for the Nevada C-2D exam. Students should use those books during course study and practice so they become familiar with the materials before exam day.
-
-## Licensing Steps
-
-The Nevada Low Voltage Contractor (C-2D) exam may be one step in the contractor licensing process for the applicable Nevada C-2D classification. Passing the exam does not automatically issue a license, approve a business, satisfy every application requirement, or authorize work outside the scope of state rules. Candidates must complete the licensing process required by the appropriate Nevada contractor licensing authority.
-
-A typical preparation path begins with confirming that the Nevada C-2D classification is the correct classification for the work the candidate intends to perform. Candidates should review current application requirements, business information, financial or insurance-related requirements, experience requirements, fees, identification requirements, examination approval, testing procedures, and any supporting documentation required for licensing.
-
-The Ultimate package includes **Application Service**, which helps support candidates through the application side of the licensing process. Application Service is included with this package and is intended to help students move through required application steps in a more organized way. Candidates remain responsible for meeting all current state requirements, providing accurate information, submitting required documents, and following the licensing authority’s rules.
-
-After confirming the correct license classification, students can use the included course access and supplied books to prepare for the exam. A strong study plan includes reviewing each reference, learning how the books are organized, working through course materials, practicing reference navigation, reviewing missed topics, and repeating difficult subjects until they become more familiar.
-
-## State Requirements
-
-Nevada contractor licensing requirements may include application approval, examination requirements, business documentation, financial information, insurance or bonding requirements, fees, experience information, identification, and other supporting documents. Requirements can vary by classification, so candidates preparing for the Nevada Low Voltage Contractor (C-2D) exam should review the current requirements for the exact license classification they are pursuing.
-
-Low voltage contractor work may involve low voltage cabling, telecommunications wiring, system pathways, equipment installation, raceways, boxes, cable support, terminations, drawings, testing awareness, electrical code compliance, customer communication, project documentation, permit coordination, and inspection coordination. Candidates should understand that exam preparation and licensing approval are separate responsibilities. This package supports exam preparation and includes Application Service, but the licensing authority determines eligibility, license approval, license issuance, renewal requirements, and scope of work.
-
-Students should use the included 1 year of course access to build a study schedule that covers the supplied references, NEC navigation, telecommunications wiring, low voltage system concepts, business and law topics, and missed-topic review. Trade experience is valuable, but exam preparation should also include consistent reference practice and structured review.
 
 ## Reference Books
 
@@ -121,42 +81,6 @@ Exam-room-approved electrical code reference for NEC navigation, wiring methods,
 Exam-room-approved telecommunications reference for cabling, wiring organization, pathways, terminations, drawings, system components, and installation practices.
 - **Construction Business and Law Manual for Nevada**
 Included business and law reference for Nevada contractor business practices, project administration, and licensing-related study.
-
-## Test Information and Study Materials
-
-The Ultimate package helps candidates prepare by combining books, course access, and application support. The supplied books are highlighted and tabbed, giving students a more organized reference set for study and exam preparation. The included course access gives students a structured way to review topics and build stronger familiarity with C-2D low voltage contractor exam content over time.
-
-Students should begin by becoming familiar with each included book. The National Electrical Code should be used for code-based electrical installation requirements and low voltage-related code topics. Telecommunications Wiring should be used for telecommunications cabling, installation practices, system layout, and low voltage wiring concepts. Construction Business and Law Manual for Nevada should be used for contractor business and law preparation.
-
-Low voltage topics should include cable pathways, wiring organization, terminations, conductors, boxes, raceways, supports, separation awareness, system components, equipment placement, installation environments, labeling, drawings, and testing awareness. Candidates should practice identifying whether a question is asking for a code-based answer, a telecommunications wiring answer, or a business and law answer.
-
-NEC navigation should receive consistent attention. Students should learn how to use the table of contents, index, article headings, definitions, tables, exceptions, informational notes, wiring method sections, communications-related provisions, grounding and bonding requirements, and raceway or box rules. Open book exams can be challenging when students do not know where to look. Repeated reference practice helps improve speed and confidence.
-
-Telecommunications wiring preparation should include cable types, wiring layouts, pathways, terminations, connection points, symbols, drawings, installation procedures, testing concepts, and documentation. Students should also review how low voltage work is coordinated with the building environment, electrical systems, and customer needs.
-
-Grounding and bonding awareness should be part of the study plan. Low voltage and telecommunications systems may involve grounding, bonding, surge protection awareness, equipment connection requirements, and coordination with electrical systems. Candidates should read questions carefully to determine whether the NEC or telecommunications reference best supports the answer.
-
-Business and law topics should not be overlooked. Contractors must understand contracts, estimating, scheduling, documentation, financial practices, risk management, customer communication, safety responsibilities, and project administration. The included Construction Business and Law Manual for Nevada supports this part of preparation and helps candidates prepare for licensing-related business topics.
-
-## More on test Information and Study Materials
-
-Reference navigation should be practiced throughout the 1 year of course access. Students should learn how each book is organized, where major topics are located, and how to use indexes, tables, headings, formulas, illustrations, diagrams, and tabs. The highlighted and tabbed books can help support study organization, but students still need to practice using the references before exam day.
-
-A practical study routine should include reading the references, completing course lessons, reviewing highlighted sections, practicing with tabs, studying telecommunications wiring topics, reviewing NEC sections, and returning to missed areas repeatedly. Students should also practice pacing, because open book exams reward candidates who know where information is located and can work through questions efficiently.
-
-The total package price is **$1414**, consisting of **$1214 plus a refundable deposit of $200**. Please allow up to **15 business days** for Ultimate Books Exam Room Approved package orders.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps candidates prepare for the Nevada Low Voltage Contractor (C-2D) exam with organized study guidance, low voltage trade-focused review, NEC navigation support, telecommunications wiring review, business and law preparation, course access, and application support. Contractor exams can be challenging because they require practical trade knowledge, code familiarity, system awareness, business knowledge, and the ability to use multiple references efficiently.
-
-The Ultimate package gives students a structured way to prepare with the supplied exam-room-approved books, 1 year of course access, and Application Service included. The highlighted and tabbed books help support reference organization. The course access helps students review important topics over time. Application Service adds support for the licensing application side of the process.
-
-Pass Your Nevada Contractor Exam supports preparation by helping students move from passive reading to organized review. Students can work through course materials, study the supplied books, practice finding information, and build confidence with the references before exam day. This package is promotional, practical, and designed to support a more focused approach to preparation.
-
-Low voltage candidates often need to balance code navigation with practical telecommunications wiring knowledge. Pass Your Nevada Contractor Exam helps organize the study process so students can review NEC topics, telecommunications wiring topics, and business law topics with a clearer plan. The highlighted and tabbed books support reference organization, while the course access gives students a structured path for preparation.
-
-Pass Your Nevada Contractor Exam does not guarantee a passing score, licensing approval, employment, earnings, state approval, or any specific exam outcome. Success depends on the candidate’s study effort, trade knowledge, reference skills, test performance, and compliance with Nevada licensing requirements.
 
 ## FAQ Section
 
@@ -203,15 +127,6 @@ No. This package supports exam preparation, but it does not guarantee a passing 
 ### Will passing the exam automatically give me a Nevada contractor license?
 
 No. Passing the exam may satisfy one requirement, but licensing approval is controlled by the appropriate Nevada licensing authority. Candidates must meet all current application, documentation, business, and licensing requirements.
-
-## How does the Low Voltage Contractor (C-2D) exam work?
-
-The Low Voltage Contractor (C-2D) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Low Voltage Contractor (C-2D) options
 

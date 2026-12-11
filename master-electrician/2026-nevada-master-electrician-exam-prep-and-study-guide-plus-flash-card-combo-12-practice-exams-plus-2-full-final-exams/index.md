@@ -63,72 +63,6 @@ Many experienced electricians already understand the work but still need a focus
 - **Combo Study Format:** Study guide review, practice exams, final exams, and flash cards in one preparation package.
 - **Trusted by 50k Electricians:** A practical exam-prep option for electrical professionals who want organized, trade-focused preparation.
 
-## Exam Details
-
-The Nevada C-2 Electrical Contractor examination is administered by PSI for the Nevada State Contractors Board after the Board determines the applicant’s eligibility. Nevada requires each contractor applicant to pass a trade examination specific to the classification applied for and a general business and law, or CMS, examination when required by the Board.
-
-The Nevada C-2 Electrical Contractor exam covers the installation of electrical wires, fixtures, appliances, apparatuses, raceways, and conduits. The exam contains **80 questions**, requires a **minimum passing score of 56 correct answers**, and allows **4 hours** for completion. This equals a 70% passing standard.
-
-The official content outline for the Nevada C-2 Electrical Contractor exam includes:
-
-- **General Electrical Knowledge:** 6 questions
-- **Service, Feeders, and Branch Circuits:** 7 questions
-- **Grounding and Bonding:** 7 questions
-- **Conductors and Cables:** 8 questions
-- **Raceways and Boxes:** 7 questions
-- **Special Occupancies and Equipment:** 5 questions
-- **Electrical Power:** 6 questions
-- **Motors:** 6 questions
-- **Low Voltage:** 2 questions
-- **Lighting:** 5 questions
-- **Illuminated Signs:** 2 questions
-- **Fire Detection and Alarm Systems:** 2 questions
-- **Safety Information:** 8 questions
-- **Transmission Lines:** 5 questions
-- **Overcurrent Protection:** 4 questions
-
-The outline shows why balanced preparation matters. Candidates should study both code-heavy topics and practical trade knowledge. Services, feeders, branch circuits, grounding and bonding, conductors, raceways, motors, overcurrent protection, and safety all require careful review. The exam may also include questions based on trade knowledge and general industry practices, so strong preparation should go beyond memorizing a small group of code references.
-
-The PSI candidate information bulletin identifies the current Nevada C-2 Electrical Contractor exam as based on the 2017 National Electrical Code for code questions. This product title states that the study package is based on the 2026 National Electrical Code. Candidates should use the code edition required by the Nevada State Contractors Board and PSI for their scheduled exam while using this combo for structured study, practice exams, final exams, flash card reinforcement, and NEC-focused preparation.
-
-## Open Book Test
-
-The Nevada C-2 Electrical Contractor exam is an **open book test**. Candidates are responsible for bringing their own approved references to the examination center. Approved reference materials may be highlighted, underlined, and indexed before the examination session, but references may not be written in before or during the exam.
-
-Permanent tabs are allowed. Temporary tabs, such as Post-it notes, are not allowed and must be removed before the exam begins. Candidates may not bring additional papers, whether loose or attached, with approved references. Any additional materials are removed from the references and confiscated.
-
-Open-book testing still requires serious preparation. The exam is not simply about bringing a code book into the room. Candidates need to know how the NEC is organized, how to identify the subject being tested, how to locate the correct Article or table quickly, and how to apply the rule accurately within the time allowed.
-
-The combo supports open-book preparation by combining practice exams, full final exams, and flash card review. The practice exams help you recognize the topic being tested. The final exams help you work through longer exam-style sessions. The flash cards help strengthen recall so you do not have to search for every basic concept during the test.
-
-For open-book preparation, candidates should practice code navigation across major topics such as services, feeders, branch circuits, grounding and bonding, wiring methods, conductor sizing, overcurrent protection, boxes, raceways, motors, low voltage, lighting, signs, fire alarms, transmission lines, and special occupancies. Repeated practice helps build speed and confidence with the reference material.
-
-## Licensing Steps
-
-1. **Confirm the Nevada license classification.** Electrical contracting in Nevada is handled through the Nevada State Contractors Board, including the C-2 Electrical Contractor classification.
-2. **Review the experience requirement.** Nevada contractor applicants generally must document experience in the classification being requested.
-3. **Complete the license application.** Applicants submit the required application materials to the Nevada State Contractors Board.
-4. **Submit fingerprints and supporting documents.** Nevada contractor applicants must submit fingerprints for a state and national fingerprint-based criminal history record check.
-5. **Receive eligibility approval.** If the Board accepts the applicant’s qualifications, the candidate receives an eligibility letter and exam registration instructions.
-6. **Schedule the examination through PSI.** Approved candidates follow PSI’s scheduling and examination procedures.
-7. **Prepare for the trade exam and business exam.** Use the study guide, flash cards, 12 practice exams, full final exams, NEC review, and business-law preparation when required.
-8. **Take and pass the required exam portions.** Nevada requires the trade examination for the license classification and a CMS or business-law examination when required.
-9. **Complete final Board processing.** After passing, PSI forwards results to the Board for processing, and the applicant completes the remaining licensing requirements.
-
-The product supports the exam preparation stage. It does not replace the Nevada State Contractors Board application process, PSI scheduling process, documentation requirements, licensing approval, business-law examination, bonding requirements, or state-issued contractor license.
-
-## State Requirements
-
-Nevada contractor licensing is regulated by the Nevada State Contractors Board. The Board determines eligibility for examination and licensing. For electrical contracting, the C-2 classification applies to electrical wires, fixtures, appliances, apparatuses, raceways, and conduits.
-
-Applicants must file the required application with the Nevada State Contractors Board. After the application is filed and Board staff verifies the applicant’s experience, the Board provides an exam eligibility letter when the applicant qualifies to test. The candidate then registers for the required examination through PSI.
-
-Nevada contractor applicants should expect to provide experience documentation, financial information, fingerprints, application fees, and any other materials required by the Board. The Board may also require bonding, insurance, business-entity documentation, and license classification information before license issuance.
-
-Nevada’s electrical licensing structure includes statewide contractor licensing and local jurisdiction requirements. Electricians working as employees may be subject to local journeyman, master electrician, or card requirements depending on the city or county where the work is performed. Contractors should follow the rules of the Nevada State Contractors Board and any local jurisdiction where electrical work is performed.
-
-Nevada also offers licensure by endorsement under certain circumstances. The Board may waive the state-specific trade examination requirement and the experience certification process requirement for applicants who qualify based on licensing in states determined to have substantially equivalent requirements. Endorsement is handled through the Nevada State Contractors Board and is separate from standard exam preparation.
-
 ## Reference Books
 
 - **National Electrical Code or National Electrical Code Handbook**
@@ -142,36 +76,6 @@ NFPA 72 supports fire detection and alarm system topics, alarm notification, sig
 Allowed in the examination room for the Nevada C-2 Electrical Contractor exam. Candidates must use the code edition required by PSI for the scheduled exam.
 - **NFPA 72 - National Fire Alarm Code or National Fire Alarm Code Handbook**
 Allowed in the examination room for fire alarm, signaling, and fire detection content on the Nevada C-2 Electrical Contractor exam.
-
-## Test Information and Study Materials
-
-The Nevada C-2 Electrical Contractor exam requires preparation across technical electrical topics, fire alarm knowledge, safety information, and open-book reference use. Candidates should study general electrical knowledge, services, feeders, branch circuits, grounding and bonding, conductors, cables, raceways, boxes, special occupancies, special equipment, electrical power, motors, low voltage, lighting, illuminated signs, fire detection and alarm systems, transmission lines, and overcurrent protection.
-
-The technical portion requires strong code knowledge and practical electrical understanding. Candidates should be comfortable identifying the topic being tested, locating the correct reference area, applying the rule accurately, and working through electrical calculations with care. Services, feeders, branch circuits, grounding and bonding, overcurrent protection, conductors, raceways, and motors are especially important because they appear throughout electrical exam preparation.
-
-Safety content also matters. Nevada’s C-2 outline includes safety information, so candidates should review safe work practices, electrical hazards, equipment safety, installation safety, and jobsite awareness. Fire detection and alarm systems also appear in the outline, making NFPA 72 familiarity useful for candidates preparing for the approved-reference exam.
-
-The 12 practice exams in this combo are designed to help you build familiarity with exam-style questions over time. After each practice exam, review missed questions carefully. Missed questions show where your next study session should focus. If you miss a calculation question, return to the formula or code method behind it. If you miss a grounding question, review the related NEC Article. If you miss a fire alarm question, return to the fire alarm reference area being tested.
-
-The 2 full final exams are best used after completing a broader review of the guide and flash cards. Treat each final exam as a readiness checkpoint. Work through the questions in a focused setting, monitor your pacing, and review the results afterward. This helps you identify whether you are ready for longer testing conditions and where final review time should go.
-
-The flash cards support active recall, which is valuable for an open-book exam. Even when references are allowed, stronger recall helps you save time and avoid unnecessary searching. Flash cards can help reinforce definitions, formulas, Article topics, electrical theory concepts, fire alarm terms, safety terms, calculation methods, and exam vocabulary.
-
-## More on test Information and Study Materials
-
-A strong study routine may include reviewing one subject area, working related flash cards, taking a practice exam, reviewing missed questions, and repeating the cycle. This process helps turn scattered study into organized preparation and makes it easier to track improvement over time.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps electricians prepare with organized study guidance, trade-focused review, practice-oriented materials, reference navigation support, and confidence-building structure. This combo is designed to give Nevada electrical exam candidates a clearer path through exam preparation instead of relying on random review or last-minute cramming.
-
-The study guide helps organize your preparation around important electrical exam topics. The practice exams help you test your knowledge repeatedly and identify weak areas. The full final exams give you a larger checkpoint for pacing and readiness. The flash cards support active recall, which helps you review efficiently between longer study sessions.
-
-For open-book exams, Pass Your Nevada Contractor Exam’s structured approach helps candidates become more comfortable moving through code-based questions. You can practice identifying the topic, locating the right reference area, applying the rule, and managing time. These are important skills for electricians preparing for exams that include NEC content, fire alarm content, safety topics, and practical trade knowledge.
-
-Many electricians have years of field experience but still need structured exam preparation. The test requires careful reading, accurate interpretation, code familiarity, calculation accuracy, reference navigation, and the ability to recognize how a question is being asked. Pass Your Nevada Contractor Exam supports that transition by helping you practice in a format that reflects the demands of electrical exam preparation.
-
-No exam prep product can guarantee a passing score, licensing approval, or state acceptance, but structured preparation can help you use your study time more effectively. With repeated practice, targeted review, flash card reinforcement, and final exam-style preparation, this combo helps you approach Nevada master-level electrical exam preparation with a stronger plan.
 
 ## FAQ Section
 
@@ -220,15 +124,6 @@ Nevada requires contractor applicants to pass the required trade examination and
 ## More on fAQ Section
 
 No. This product is designed to support preparation through structured study, practice exams, final exams, flash card review, reference navigation, and NEC-based preparation. Exam results and licensing approval depend on the candidate’s preparation, testing performance, and Nevada licensing requirements.
-
-## How does the Master Electrician (ICC G16) exam work?
-
-The Master Electrician (ICC G16) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Master Electrician (ICC G16) options
 

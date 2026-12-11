@@ -65,36 +65,9 @@ The Nevada B-2 preparation process should include steady review of every listed 
 
 [Live Class Schedule](https://1examprep.com/pages/live-classes) The live training schedule is organized around the books and technical references used on the exam. [Click Here to View the Current Live Class Schedule](https://1examprep.com/pages/live-classes)
 
-## Exam Details
-
-The Nevada Residential and Small Commercial (B-2) Exam is connected to construction knowledge used in residential building, small commercial construction, safety, carpentry, masonry, excavation, gypsum construction, wood truss systems, concrete construction, residential code requirements, commercial building code requirements, and structural concrete code topics. Students preparing with this live virtual plus self-study training should be ready to review OSHA safety practices, jobsite hazards, framing, wall systems, floor systems, roof systems, masonry materials, excavation awareness, drywall systems, wood truss handling and bracing, concrete construction, IBC navigation, IRC navigation, and ACI 318-14 navigation.
-
-- **Exam Name:** Nevada Residential and Small Commercial (B-2) Exam
-- **Product Type:** Live Virtual + Self Study Training
-- **Study References:** Code of Federal Regulations - 29 CFR Part 1926 (OSHA); Carpentry and Building Construction, 2016; Modern Masonry - Brick, Block, Stone, Clois E. Kicklighter 10th edition; Pipe and Excavation Contracting; Gypsum Construction Handbook, 7th edition; BCSI: Guide to Good Practice for Handling, Installing, Restraining, and Bracing of Metal Plate Connected Wood Trusses, 2025; and The Contractor's Guide to Quality Concrete Construction - 4th Edition.
-- **Exam Room Approved Books:** International Building Code, 2018; International Residential Code for One- and Two-Family Dwellings, 2018; and ACI 318-14: Building Code Requirements for Structural Concrete and Commentary.
-- **Additional Included Material:** Suggested Marking Guidelines and The Nevada One Call Law included not highlighted and tabbed.
-- **Study Focus:** OSHA safety, carpentry, masonry, excavation, gypsum construction, wood trusses, concrete construction, residential building code, small commercial building code, structural concrete, workmanship, and reference use.
-
-Students should prepare for questions related to construction safety, personal protective equipment, ladders, scaffolds, fall protection awareness, material handling, hand and power tools, framing, sheathing, floor systems, wall systems, roof systems, trusses, masonry units, mortar, brick, block, stone, excavation awareness, pipe-related construction awareness, drywall installation, gypsum board products, fasteners, accessories, concrete materials, concrete placement, finishing, curing, building code provisions, residential code provisions, structural concrete requirements, tables, definitions, exceptions, and jobsite coordination.
-
 ## More on exam Details
 
 Because this exam uses multiple trade references and exam room approved code references, students should practice identifying which topic belongs to which book. A safety question may point to OSHA. A framing or general construction question may point to Carpentry and Building Construction. A masonry question may point to Modern Masonry. An excavation or pipe-related topic may point to Pipe and Excavation Contracting. A drywall or gypsum topic may point to the Gypsum Construction Handbook. A truss question may point to BCSI. A concrete construction question may point to The Contractor's Guide to Quality Concrete Construction. A code-based question may point to the IBC, IRC, or ACI 318-14.
-
-## Open Book Test
-
-The Nevada Residential and Small Commercial (B-2) Exam is prepared for as an open book test using approved references. Open book testing can be helpful, but it is not a shortcut. Students still need to understand construction concepts, recognize exam topics, know how the references are organized, and practice locating information efficiently.
-
-Open book preparation should focus on reference familiarity and topic recognition. Students should practice matching each question to the reference most likely to contain the answer before searching. This is especially important for a residential and small commercial building exam because the study materials cover construction safety, carpentry, masonry, excavation, gypsum construction, wood trusses, concrete construction, residential code topics, commercial building code topics, and structural concrete requirements.
-
-Students should practice with the exam room approved books and the listed study references throughout preparation. It is important to understand where OSHA safety rules, framing methods, masonry trade information, excavation topics, gypsum construction information, truss bracing guidance, concrete construction practices, residential code provisions, small commercial code provisions, and ACI 318-14 provisions appear. Open book testing rewards organization, repeated reference use, and careful reading.
-
-## Licensing Steps
-
-The Nevada Residential and Small Commercial (B-2) Exam may be part of a broader contractor licensing or qualification process. Licensing requirements, applications, classifications, qualifying rules, experience documentation, fees, approvals, insurance requirements, bonding requirements, local requirements, and testing procedures are controlled by the applicable Nevada authority or organization requiring the exam. Students should follow the current instructions for their specific licensing path.
-
-A practical preparation path for this live virtual plus self-study training may include the following steps:
 
 ## More on licensing Steps
 
@@ -119,14 +92,6 @@ A practical preparation path for this live virtual plus self-study training may 
 ## More on licensing Steps
 
 Students should treat Nevada B-2 exam preparation as both a construction knowledge review and a reference-navigation exercise. Field experience is valuable, but the exam may require students to connect practical construction work to written safety rules, code language, trade reference content, tables, definitions, diagrams, installation details, and approved book organization.
-
-## State Requirements
-
-Nevada contractor requirements may vary by classification, application path, experience requirements, approval process, financial requirements, insurance requirements, bonding requirements, local rules, fees, renewal responsibilities, and other requirements. Students preparing for the Nevada Residential and Small Commercial (B-2) Exam should make sure they are following the correct path and using the correct references for their exam preparation.
-
-The live virtual plus self-study training product supports exam preparation by helping students review the listed Nevada B-2 reference materials. It does not replace official applications, eligibility requirements, experience documentation, testing rules, local requirements, licensing approvals, insurance requirements, bonding responsibilities, or renewal responsibilities. Students should complete all required steps connected to the authority or organization requiring the exam.
-
-Students should also understand the relationship between exam preparation and licensing. Passing an exam may be one part of the process, but additional steps may apply depending on the jurisdiction, license classification, experience requirements, application requirements, approval process, and current Nevada instructions.
 
 ## Reference Books
 
@@ -155,52 +120,6 @@ An exam room approved building code reference used to prepare for building provi
 An exam room approved residential code reference used to prepare for one- and two-family dwelling provisions, residential construction requirements, definitions, tables, exceptions, and IRC navigation.
 - **ACI 318-14: Building Code Requirements for Structural Concrete and Commentary**
 An exam room approved structural concrete reference used to prepare for concrete code requirements, concrete provisions, reinforcement awareness, strength concepts, structural concrete topics, tables, definitions, and code navigation.
-
-## Test Information and Study Materials
-
-Students preparing for the Nevada Residential and Small Commercial (B-2) Exam should use the live virtual training, self-study structure, and listed references together. The preparation process should include OSHA safety review, carpentry review, masonry review, excavation review, gypsum construction review, wood truss review, concrete construction review, IBC review, IRC review, ACI 318-14 review, and repeated reference-navigation practice.
-
-*Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* should be used for construction safety topics. Students should review jobsite hazards, personal protective equipment, ladders, scaffolds, fall protection awareness, hand and power tools, material handling, housekeeping, excavation safety awareness, and general construction safety responsibilities. Residential and small commercial building work can involve multiple trades, changing conditions, elevated work, tools, heavy materials, excavation-related hazards, and jobsite coordination, so safety review should be part of every study plan.
-
-*Carpentry and Building Construction, 2016* should be used for framing and building construction topics. Students should review layout, floor systems, wall systems, roof systems, ceiling framing, sheathing, fasteners, building materials, construction tools, rough carpentry, and general construction methods. These topics support both residential and small commercial construction preparation.
-
-*Modern Masonry - Brick, Block, Stone, Clois E. Kicklighter 10th edition* should be used for masonry trade topics. Students should review masonry units, mortar, joints, tools, brickwork, blockwork, stone masonry, walls, repair awareness, and workmanship. Masonry questions may describe a wall condition, material, mortar joint, or construction method and require the student to connect the topic to the correct reference.
-
-*Pipe and Excavation Contracting* should be used for excavation and pipe-related construction topics. Students should review sitework awareness, trenching-related concepts, excavation coordination, materials, installation planning, and construction safety awareness. These topics support broader B-2 preparation because residential and small commercial projects can involve sitework, underground coordination, and excavation-related conditions.
-
-*Gypsum Construction Handbook, 7th edition* should be used for drywall and gypsum topics. Students should review gypsum board products, wall systems, ceiling systems, fasteners, accessories, control joints, joint treatment, finishing, sound control awareness, fire-resistance awareness, and gypsum construction methods.
-
-## More on test Information and Study Materials
-
-*BCSI: Guide to Good Practice for Handling, Installing, Restraining, and Bracing of Metal Plate Connected Wood Trusses, 2025* should be used for wood truss topics. Students should review truss handling, delivery, storage awareness, lifting awareness, installation planning, temporary restraint, temporary bracing, permanent restraint, permanent bracing coordination, and jobsite safety around truss systems.
-
-*The Contractor's Guide to Quality Concrete Construction - 4th Edition* should be used for concrete construction topics. Students should review concrete materials, placement, finishing, curing, quality construction practices, repair awareness, surface preparation, and concrete workmanship. Concrete questions may connect to slabs, foundations, repairs, reinforcement awareness, placement, finishing, or curing.
-
-The *International Building Code, 2018* and the *International Residential Code for One- and Two-Family Dwellings, 2018* should be studied as separate code references. Students should practice distinguishing when a question is addressing a small commercial building topic and when it is addressing a residential dwelling topic. The correct code reference may depend on the construction type, occupancy context, or dwelling condition described in the question.
-
-*ACI 318-14* should be used for structural concrete code topics. Students should review concrete requirements, reinforcement awareness, strength concepts, tables, definitions, and code organization. Students should practice finding and applying code language instead of relying only on general field knowledge.
-
-General building topics should be studied as connected systems. A B-2 project may involve sitework, excavation, concrete, framing, trusses, masonry, gypsum systems, residential code, small commercial code, structural concrete requirements, and construction safety. Students should practice identifying the main system being tested before choosing the reference or answer.
-
-Reference navigation should be part of every study session. Students should practice using indexes, tables, chapter headings, section titles, code definitions, trade reference headings, diagrams, installation details, truss guide headings, concrete provisions, masonry topics, excavation topics, and safety rule organization. Because this exam covers several construction categories, students should become comfortable switching between references quickly and accurately.
-
-Live virtual training helps students follow an organized review path, while self-study gives students time to return to the references, reinforce topics, and practice locating information. Students should use each live training session as a guide for what to review next, then use self-study time to work through the books in more detail.
-
-## More on test Information and Study Materials
-
-A strong study routine should include repeated review across all listed references. Students can begin by reviewing one reference at a time, then combine topics to practice switching between OSHA, Carpentry and Building Construction, Modern Masonry, Pipe and Excavation Contracting, the Gypsum Construction Handbook, BCSI, The Contractor's Guide to Quality Concrete Construction, the IBC, IRC, and ACI 318-14. This method helps improve both construction understanding and open book reference navigation.
-
-Students should also practice reading each question carefully. Nevada B-2 exam questions may include details about jobsite safety, framing, masonry, excavation, pipe-related construction, gypsum systems, trusses, concrete placement, concrete curing, small commercial code, residential code, structural concrete, tables, definitions, exceptions, or workmanship. Careful reading helps students avoid selecting an answer based only on field habit. When a question points to written reference material, students should return to the correct source and confirm the answer during study.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps students prepare for the Nevada Residential and Small Commercial (B-2) Exam through live virtual training, self-study structure, organized study guidance, trade-focused review, reference-based preparation, and confidence-building study support. This product is designed to help students actively review the material, follow a structured preparation path, and become more comfortable with the references connected to the exam.
-
-The live virtual training format helps students stay organized and focused while working through the exam topics. The self-study portion gives students time to review the references, strengthen weaker areas, revisit class topics, practice book navigation, and build a consistent study routine. Together, the live and self-study structure supports a more complete preparation experience.
-
-For students with residential construction, small commercial construction, carpentry, masonry, concrete, gypsum construction, excavation, truss installation, construction supervision, estimating, project management, or field construction experience, this product helps connect practical knowledge to contractor exam-style preparation. For students newer to the Nevada B-2 subject area, the training helps break the study process into smaller, more manageable review areas.
-
-Pass Your Nevada Contractor Exam supports students through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, OSHA review, carpentry review, masonry review, excavation review, gypsum construction review, truss review, concrete construction review, IBC review, IRC review, ACI 318-14 review, workmanship review, safety review, and confidence-building study structure. This product does not guarantee a passing score, licensing approval, employment, state approval, local approval, or any specific exam outcome, but it gives students a more organized way to prepare for the Nevada Residential and Small Commercial (B-2) Exam.
 
 ## FAQ Section
 
@@ -249,15 +168,6 @@ Students should attend the live virtual sessions, review the listed references, 
 ## More on fAQ Section
 
 No. This product supports preparation through live virtual training, self-study structure, reference-based review, and organized study guidance, but it does not guarantee a passing score, licensing approval, employment, state approval, local approval, or any specific exam outcome.
-
-## How does the Residential and Small Commercial Contractor (B-2) exam work?
-
-The Residential and Small Commercial Contractor (B-2) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- Nevada accepts a passing NASCLA Commercial General Building exam in place of the B trade exam, and since March 2026 issues a B-7 Restricted License for jobs up to $7,000.
 
 ## Other Residential and Small Commercial Contractor (B-2) options
 

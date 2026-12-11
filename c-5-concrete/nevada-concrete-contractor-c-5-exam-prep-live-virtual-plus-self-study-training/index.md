@@ -63,34 +63,6 @@ The Nevada C-5 Concrete Contractor preparation process should include steady rev
 
 [Live Class Schedule](https://1examprep.com/pages/live-classes) The live training schedule is organized around the books and technical references used on the exam. [Click Here to View the Current Live Class Schedule](https://1examprep.com/pages/live-classes)
 
-## Exam Details
-
-The Nevada Concrete Contractor (C-5) Exam is connected to trade knowledge used in concrete construction, formwork, concrete placement, finishing, curing, sawcutting, excavation awareness, construction safety, building code provisions, and structural concrete requirements. Students preparing with this live virtual plus self-study training should be ready to review OSHA safety practices, jobsite hazards, excavation-related conditions, concrete formwork, shoring awareness, bracing awareness, concrete materials, batching awareness, placement, finishing, curing, joints, sawcutting methods, concrete flatwork, quality construction, IBC reference navigation, and ACI 318-14 reference navigation.
-
-- **Exam Name:** Nevada Concrete Contractor (C-5) Exam
-- **Product Type:** Live Virtual + Self Study Training
-- **Study References:** Code of Federal Regulations - 29 CFR Part 1926 (OSHA); SP-4 Formwork for Concrete, 2014, 8th Edition; The Contractor's Guide to Quality Concrete Construction - 4th Edition; Pipe and Excavation Contracting; Sawcutting Joints in Concrete, Bruce A. Suprenant, 1995; Sawcutting Concrete Flatwork, Rosalie Johnston, 1994; Taking the Tedium Out of Cutting, 1981; and Tips for Cutting Concrete, 1987.
-- **Exam Room Approved Books:** International Building Code, 2018; and ACI 318-14: Building Code Requirements for Structural Concrete and Commentary.
-- **Study Focus:** OSHA safety, concrete construction, formwork, excavation awareness, concrete materials, placement, finishing, curing, joints, sawcutting, concrete flatwork, building code navigation, structural concrete requirements, workmanship, and reference use.
-
-Students should prepare for questions related to jobsite safety, personal protective equipment, ladders, scaffolds, fall protection awareness, excavation awareness, trenching-related safety awareness, material handling, hand and power tools, formwork, form pressure awareness, shoring, bracing, stripping, concrete materials, placement, finishing, curing, joints, sawcutting, crack control awareness, concrete flatwork, slab conditions, cutting equipment awareness, concrete quality practices, building code provisions, structural concrete requirements, reinforcement awareness, tables, definitions, exceptions, and code navigation.
-
-Because this exam uses multiple trade references and exam room approved code references, students should practice identifying which topic belongs to which book. A safety question may point to OSHA. A formwork question may point to SP-4 Formwork for Concrete. A concrete material, placement, finishing, curing, or quality construction question may point to The Contractor's Guide to Quality Concrete Construction. An excavation question may point to Pipe and Excavation Contracting. A sawcutting or joint question may point to the sawcutting references. A building code question may point to the International Building Code. A structural concrete question may point to ACI 318-14.
-
-## Open Book Test
-
-The Nevada Concrete Contractor (C-5) Exam is prepared for as an open book test using approved references. Open book testing can be helpful, but it is not a shortcut. Students still need to understand concrete construction concepts, recognize exam topics, know how the references are organized, and practice locating information efficiently.
-
-Open book preparation should focus on reference familiarity and topic recognition. Students should practice matching each question to the reference most likely to contain the answer before searching. This is especially important for a concrete contractor exam because the study materials cover OSHA construction safety, formwork, concrete quality practices, excavation, sawcutting, concrete flatwork, building code topics, and structural concrete requirements.
-
-Students should practice with the exam room approved books and the listed study references throughout preparation. It is important to understand where OSHA safety rules, formwork guidance, concrete construction quality practices, excavation topics, sawcutting information, building code provisions, and ACI 318-14 structural concrete provisions appear. Open book testing rewards organization, repeated reference use, and careful reading. Students who only bring approved books without practicing reference navigation may lose valuable time searching for answers.
-
-## Licensing Steps
-
-The Nevada Concrete Contractor (C-5) Exam may be part of a broader contractor licensing or qualification process. Licensing requirements, applications, classifications, qualifying rules, experience documentation, fees, approvals, insurance requirements, bonding requirements, local requirements, and testing procedures are controlled by the applicable Nevada authority or organization requiring the exam. Students should follow the current instructions for their specific licensing path.
-
-A practical preparation path for this live virtual plus self-study training may include the following steps:
-
 ## More on licensing Steps
 
 - Confirm that the Nevada Concrete Contractor (C-5) Exam matches your licensing or qualification goal.
@@ -114,14 +86,6 @@ A practical preparation path for this live virtual plus self-study training may 
 ## More on licensing Steps
 
 Students should treat Nevada C-5 Concrete Contractor exam preparation as both a trade knowledge review and a reference-navigation exercise. Field experience is valuable, but the exam may require students to connect practical concrete work to written safety rules, formwork guidance, concrete quality practices, excavation concepts, sawcutting references, building code language, structural concrete provisions, tables, definitions, and approved book organization.
-
-## State Requirements
-
-Nevada contractor requirements may vary by classification, application path, experience requirements, approval process, financial requirements, insurance requirements, bonding requirements, local rules, fees, renewal responsibilities, and other requirements. Students preparing for the Nevada Concrete Contractor (C-5) Exam should make sure they are following the correct path and using the correct references for their exam preparation.
-
-The live virtual plus self-study training product supports exam preparation by helping students review the listed Nevada C-5 reference materials. It does not replace official applications, eligibility requirements, experience documentation, testing rules, local requirements, licensing approvals, insurance requirements, bonding responsibilities, or renewal responsibilities. Students should complete all required steps connected to the authority or organization requiring the exam.
-
-Students should also understand the relationship between exam preparation and licensing. Passing an exam may be one part of the process, but additional steps may apply depending on the jurisdiction, license classification, experience requirements, application requirements, approval process, and current Nevada instructions.
 
 ## Reference Books
 
@@ -148,54 +112,6 @@ A concrete cutting reference used to study concrete cutting guidance, equipment 
 An exam room approved building code reference used to prepare for building provisions, concrete-related construction topics, definitions, tables, exceptions, construction requirements, and IBC navigation.
 - **ACI 318-14: Building Code Requirements for Structural Concrete and Commentary**
 An exam room approved structural concrete reference used to prepare for concrete code requirements, reinforcement awareness, strength concepts, structural concrete provisions, tables, definitions, and ACI 318-14 navigation.
-
-## Test Information and Study Materials
-
-Students preparing for the Nevada Concrete Contractor (C-5) Exam should use the live virtual training, self-study structure, and listed references together. The preparation process should include OSHA safety review, formwork review, concrete construction review, excavation review, sawcutting review, concrete flatwork review, building code review, structural concrete review, workmanship review, and repeated reference-navigation practice.
-
-*Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* should be used for construction safety topics. Students should review jobsite hazards, personal protective equipment, ladders, scaffolds, fall protection awareness, hand and power tools, material handling, housekeeping, excavation safety awareness, concrete-related hazards, and general construction safety responsibilities. Concrete work can involve heavy materials, forms, excavation, cutting equipment, reinforcing steel awareness, powered equipment, elevated work, and changing jobsite conditions, so safety review should be part of every study plan.
-
-*SP-4 Formwork for Concrete, 2014, 8th Edition* should be used for formwork topics. Students should review formwork planning, form materials, form pressure awareness, bracing, shoring, alignment, support, stripping awareness, and formwork safety. Formwork questions may describe a concrete placement condition, support condition, bracing issue, or form removal concern and require the student to identify the correct formwork concept.
-
-*The Contractor's Guide to Quality Concrete Construction - 4th Edition* should be used as a key concrete construction reference. Students should review concrete materials, placement, consolidation awareness, finishing, curing, cold weather and hot weather awareness, repair awareness, surface preparation, quality construction practices, and workmanship. Concrete questions may describe a material, placement condition, finish issue, curing concern, surface defect, or quality practice.
-
-*Pipe and Excavation Contracting* should be used for excavation and pipe-related construction topics. Students should review sitework awareness, trenching-related concepts, excavation coordination, materials, installation planning, and construction safety awareness. Concrete contractors may encounter excavation-related conditions when preparing footings, slabs, trenches, utility coordination areas, or site preparation work.
-
-The sawcutting references should be studied together for concrete cutting topics. *Sawcutting Joints in Concrete*, *Sawcutting Concrete Flatwork*, *Taking the Tedium Out of Cutting*, and *Tips for Cutting Concrete* support review of joint cutting, timing awareness, cutting procedures, equipment awareness, flatwork conditions, crack control awareness, and practical cutting considerations. Sawcutting questions may describe when to cut, where to cut, how cutting affects joints, or how cutting relates to concrete flatwork performance.
-
-## More on test Information and Study Materials
-
-The *International Building Code, 2018* should be used for exam room building code navigation. Students should review definitions, tables, exceptions, construction provisions, concrete-related building provisions, and code organization. Code questions may require careful reading because the correct answer can depend on exact code language, construction condition, table note, exception, or definition.
-
-*ACI 318-14* should be used for structural concrete code topics. Students should review concrete requirements, reinforcement awareness, strength concepts, structural concrete provisions, tables, definitions, and code organization. Students should practice finding and applying ACI 318-14 code language instead of relying only on general field knowledge.
-
-Concrete placement and finishing should receive steady attention during study. Students should review preparation before placement, form readiness, subgrade awareness, concrete delivery awareness, placement methods, consolidation awareness, finishing sequence, surface condition, curing, and protection of completed work. Many concrete questions depend on understanding the sequence of work and the effect of timing on the final result.
-
-Formwork and concrete quality should be studied as connected topics. Forms affect line, shape, support, alignment, and finished appearance. Quality concrete construction depends on preparation, placement, finishing, curing, timing, and workmanship. Students should connect formwork concepts with concrete placement and finishing practices instead of studying each topic separately.
-
-Joints and sawcutting should be reviewed carefully. Students should study joint purpose, layout awareness, timing awareness, sawcutting methods, flatwork conditions, crack control awareness, and cutting equipment considerations. Sawcutting questions may include details that require careful reading because timing, slab condition, and joint purpose can affect the correct concept.
-
-Excavation awareness should be included in the study plan. Concrete work can involve site preparation, trenches, footings, slabs, utility coordination, soil conditions, and excavation-related hazards. Students should connect excavation topics to OSHA safety and concrete construction sequencing.
-
-Reference navigation should be part of every study session. Students should practice using indexes, tables, chapter headings, section titles, code definitions, diagrams, formwork topics, sawcutting topics, concrete provisions, safety rule organization, and technical terminology. Because the Nevada C-5 preparation references cover several construction categories, students should become comfortable switching between references quickly and accurately.
-
-## More on test Information and Study Materials
-
-Live virtual training helps students follow an organized review path, while self-study gives students time to return to the references, reinforce topics, and practice locating information. Students should use each live training session as a guide for what to review next, then use self-study time to work through the books in more detail.
-
-A strong study routine should include repeated review across all listed references. Students can begin by reviewing OSHA safety, then move into formwork, then concrete construction quality, then excavation, then sawcutting, then IBC and ACI 318-14 code navigation. After that, students can combine all subject areas into mixed review. This method helps students identify whether a question is testing safety, formwork, concrete materials, placement, finishing, curing, excavation, sawcutting, joints, building code, structural concrete, workmanship, or reference navigation.
-
-Students should also practice reading each question carefully. Nevada Concrete Contractor (C-5) exam questions may include details about jobsite safety, excavation, formwork, shoring, bracing, concrete placement, concrete finishing, curing, sawcutting, joint layout, flatwork, concrete cutting, building code provisions, structural concrete requirements, tables, definitions, exceptions, or workmanship. Careful reading helps students avoid selecting an answer based only on field habit. When a question points to written reference material, students should return to the correct source and confirm the answer during study.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps students prepare for the Nevada Concrete Contractor (C-5) Exam through live virtual training, self-study structure, organized study guidance, trade-focused review, reference-based preparation, and confidence-building study support. This product is designed to help students actively review the material, follow a structured preparation path, and become more comfortable with the references connected to the exam.
-
-The live virtual training format helps students stay organized and focused while working through the exam topics. The self-study portion gives students time to review the references, strengthen weaker areas, revisit class topics, practice book navigation, and build a consistent study routine. Together, the live and self-study structure supports a more complete preparation experience.
-
-For students with concrete construction, formwork, flatwork, concrete finishing, sawcutting, excavation, sitework, construction safety, concrete supervision, estimating, project management, or field construction experience, this product helps connect practical knowledge to contractor exam-style preparation. For students newer to the Nevada C-5 Concrete Contractor subject area, the training helps break the study process into smaller, more manageable review areas.
-
-Pass Your Nevada Contractor Exam supports students through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, OSHA review, formwork review, concrete construction review, excavation review, sawcutting review, flatwork review, IBC review, ACI 318-14 review, workmanship review, safety review, and confidence-building study structure. This product does not guarantee a passing score, licensing approval, employment, state approval, local approval, or any specific exam outcome, but it gives students a more organized way to prepare for the Nevada Concrete Contractor (C-5) Exam.
 
 ## FAQ Section
 
@@ -252,15 +168,6 @@ Students should attend the live virtual sessions, review the listed references, 
 ### Does this product guarantee that I will pass the exam?
 
 No. This product supports preparation through live virtual training, self-study structure, reference-based review, and organized study guidance, but it does not guarantee a passing score, licensing approval, employment, state approval, local approval, or any specific exam outcome.
-
-## How does the Concrete Contractor (C-5) exam work?
-
-The Concrete Contractor (C-5) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Concrete Contractor (C-5) options
 

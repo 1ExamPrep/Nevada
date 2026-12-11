@@ -65,18 +65,6 @@ The package price is **$885**, plus a **refundable deposit of $150**, for a **to
 
 The package is a practical option for candidates who want both the technical study books and the Nevada business reference in a prepared format. The highlighted and tabbed books are designed to support organized review, while the course access helps candidates structure preparation over time instead of relying on unplanned reading.
 
-## Exam Details
-
-The Nevada Finish Carpentry Contractor (C-3B) trade examination focuses on knowledge associated with finish carpentry and related woodworking and installation practices. Candidates should prepare for concepts involving cabinets, millwork, trim, furniture construction, measuring, layout, fitting, fastening, hand tools, power tools, materials, and construction safety.
-
-Finish carpentry requires a higher level of visual accuracy than many rough construction activities. Small errors in layout, cutting, fastening, alignment, or fitting can affect the finished appearance of cabinets, trim, casing, baseboards, and other millwork. That makes precision an important part of exam preparation.
-
-Candidates should become comfortable with practical questions involving the selection of tools, materials, joints, fasteners, and installation methods. Study should also include cabinet construction, door and drawer components, hardware, finish woodworking techniques, and common jobsite safety practices.
-
-Because the C-3B trade test is closed book, candidates should focus on building working knowledge rather than relying on reference navigation. The highlighted and tabbed books are intended to make preparation more efficient before test day by helping important areas stand out and making major subjects easier to revisit.
-
-The included business book supports preparation for the business and law portion of the Nevada contractor licensing process. Candidates should treat the trade examination and business requirements as separate areas of preparation and give each one dedicated study time.
-
 ## Closed Book Test
 
 The Nevada C-3B Finish Carpentry Contractor trade examination is a **closed-book test**. The rental books included in this package are study references and are not used inside the trade examination room.
@@ -91,34 +79,6 @@ Safety concepts should be approached the same way. OSHA information is most usef
 
 Because the test is closed book, repeated active recall is especially valuable. The more often candidates retrieve and apply the information without the reference open, the more familiar the concepts become.
 
-## Licensing Steps
-
-The Nevada C-3B trade examination is one part of the contractor licensing process. Candidates should prepare for both the technical trade requirements and the applicable business and law requirements associated with contractor licensing.
-
-1. **Confirm the C-3B classification.** Determine that Finish Carpentry matches the type of contractor work the business intends to perform.
-2. **Identify the qualifying individual.** The contractor application must designate the individual who provides the trade qualification for the business.
-3. **Prepare qualifying experience documentation.** Organize applicable finish carpentry and related trade experience information for the application.
-4. **Complete the contractor license application.** Provide the required business, qualifying individual, experience, and supporting information.
-5. **Submit the application for review.** The licensing process includes review of the applicant and qualifying individual before examination eligibility is established.
-6. **Prepare for the C-3B trade examination.** Study finish carpentry, cabinet construction, woodworking, tools, installation methods, and safety.
-7. **Prepare for Nevada Business and Law.** Use the included Construction Business and Law Manual for Nevada and course materials to review business-related contractor topics.
-8. **Complete required examinations.** Satisfy the examinations that apply to the contractor license application.
-9. **Complete remaining licensing requirements.** Finish any other applicable requirements before the contractor license can be issued.
-
-The included business book helps candidates organize their business and law preparation alongside the trade material. The 6 months of course access gives candidates additional structure for working through both areas over time.
-
-## State Requirements
-
-The Nevada C-3B Finish Carpentry classification is a specialty contractor classification focused on finished carpentry work. Candidates should understand the trade knowledge associated with cabinets, casing, trim, millwork, wooden finish components, installation, repair, fitting, and finishing.
-
-Applicants must satisfy the contractor licensing requirements that apply to the requested classification. The qualifying individual is responsible for demonstrating the trade background required for the application.
-
-The licensing process includes requirements beyond the trade examination. Candidates should prepare for the applicable business and law requirements as well as the finish carpentry trade material.
-
-The included Construction Business and Law Manual for Nevada supports preparation for the business portion of the licensing process, while the trade books support technical C-3B study.
-
-Passing an examination is only one part of the overall contractor licensing process. Applicants must complete all applicable licensing requirements before a Nevada contractor license is issued.
-
 ## Reference Books
 
 - **Included Rental Book: Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
@@ -131,121 +91,6 @@ Passing an examination is only one part of the overall contractor licensing proc
  The business reference supports preparation for Nevada contractor business and law topics. The included rental copy is highlighted and tabbed to help candidates organize business-related study.
 
 All books included with this rental package are highlighted and tabbed. The prepared format is intended to make study sessions easier to organize and to help candidates return quickly to major topics while preparing for the closed-book trade exam and applicable business requirements.
-
-## Test Information and Study Materials
-
-A strong Nevada C-3B study plan should divide preparation into manageable categories such as finish carpentry methods, cabinets, woodworking, trim, tools, layout, materials, safety, and business and law.
-
-**Cabinet construction** should be a major study area. Review cabinet boxes, frames, doors, drawers, shelves, backs, hardware, fasteners, joints, and assembly methods. Understanding how these parts work together makes installation questions easier to interpret.
-
-**Cabinet installation** requires accurate measuring and sequence. Study leveling, plumb, shimming, fastening, joining, spacing, alignment, door adjustment, drawer operation, and final fit.
-
-**Furniture and cabinet joinery** should also receive focused review. Learn common woodworking joints and understand where different types are used. Joinery affects strength, durability, alignment, and appearance.
-
-**Trim and millwork** should include baseboards, casing, moldings, built-ins, and other finished wood components. Review measuring, cutting, fitting, fastening, corner treatment, and methods for producing consistent finished work.
-
-**Mitering and coping** are especially useful finish carpentry concepts. Candidates should understand when each method is appropriate and how accurate fitting affects the final appearance of trim.
-
-**Doors, drawers, and hardware** should also be reviewed. Study hinges, slides, adjustments, clearances, alignment, installation, and component relationships.
-
-**Measuring and layout** should be practiced throughout preparation. Finish carpentry depends on accuracy, so candidates should be comfortable checking dimensions, square, level, plumb, alignment, spacing, and reveals.
-
-**Hand and power tools** are another important study category. Review the intended uses of common saws, drills, routers, nailers, sanders, chisels, planes, measuring tools, and other woodworking equipment.
-
-**OSHA construction safety** should be incorporated into regular study. Candidates should understand safe practices involving ladders, hand tools, power tools, materials, work areas, electrical hazards, and personal protective equipment.
-
-**Business and law preparation** should be treated as a separate study track. Use the Construction Business and Law Manual for Nevada along with the course materials to build familiarity with contractor business topics and licensing responsibilities.
-
-The 6 months of course access allows candidates to work through preparation over a longer period rather than compressing all study into a short schedule. A consistent weekly routine can help candidates retain more information and identify weak areas earlier.
-
-Practice questions should be completed without the trade books open to match the closed-book nature of the examination. When a question is missed, return to the highlighted section in the reference and review the underlying concept.
-
-## More on test Information and Study Materials
-
-The tabs help make this review cycle more efficient. If cabinet questions are difficult, return to the cabinet sections. If safety questions are missed, use the OSHA tabs to focus additional study. If business concepts need more attention, return to the Nevada business and law material.
-
-Scenario-based study is especially useful for finish carpentry. Ask how you would correct an out-of-level cabinet, fit trim against an uneven wall, choose a joint for a cabinet component, safely use a power tool, or maintain consistent reveals around a finished opening.
-
-The goal is to turn book knowledge into practical understanding. Because the trade exam is closed book, candidates should be able to recognize the correct procedure, tool, material, or safety practice without needing to search for it.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada C-3B Finish Carpentry candidates through organized study guidance, trade-focused review, practice-oriented preparation, highlighted and tabbed rental references, and structured course access.
-
-The Books & Courses Rental Package combines the technical trade books with the Construction Business and Law Manual for Nevada, allowing candidates to prepare for both major areas of the contractor licensing process within one package.
-
-The highlighted and tabbed books help candidates organize repeated review. Important areas are easier to identify, and tabs make it more convenient to return to major topics after practice questions reveal areas that need additional study.
-
-The 6 months of course access gives candidates a structured preparation period for working through finish carpentry, cabinet construction, woodworking, OSHA safety, and business and law topics.
-
-Because the C-3B trade examination is closed book, Pass Your Nevada Contractor Exam emphasizes learning the material rather than relying on exam-room references. Candidates should study a concept, practice applying it without the book, and use the prepared references to reinforce weaker areas.
-
-The Finish Carpenter's Manual supports practical preparation in trim, measuring, fitting, cabinets, cutting, fastening, and finish work. The Complete Illustrated Guide to Furniture and Cabinet Construction helps reinforce casework, joints, doors, drawers, and woodworking methods.
-
-OSHA 29 CFR Part 1926 supports jobsite safety preparation, while the Construction Business and Law Manual for Nevada supports the business side of contractor licensing preparation.
-
-Practice-oriented preparation helps candidates identify weaknesses before test day. A candidate who struggles with cabinet questions can spend more time in the cabinet reference, while someone who misses safety questions can return to OSHA study. The same approach can be used for business and law material.
-
-A consistent study routine, combined with highlighted and tabbed books and course access, can help candidates approach the Nevada C-3B licensing process with a more organized preparation strategy and stronger familiarity with the trade and business material.
-
-### What books are included in the Nevada C-3B Books & Courses Rental Package?
-
-The package includes Code of Federal Regulations - 29 CFR Part 1926 (OSHA), Finish Carpenter's Manual by Jim Tolpin, The Complete Illustrated Guide to Furniture and Cabinet Construction, and Construction Business and Law Manual for Nevada.
-
-### Are all of the rental books highlighted and tabbed?
-
-## More on how Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Yes. All books included with this package are highlighted and tabbed to support organized preparation.
-
-### How much course access is included?
-
-The package includes **6 months of course access**.
-
-### Is the Nevada C-3B Finish Carpentry examination open book?
-
-No. The Nevada C-3B Finish Carpentry trade examination is a **closed-book test**.
-
-### Can I use the rental books inside the C-3B trade exam?
-
-No. The books are study materials used to prepare before the closed-book trade examination.
-
-### Is the Nevada business book included?
-
-Yes. **Construction Business and Law Manual for Nevada** is included with the rental package and is highlighted and tabbed.
-
-### What is the package price?
-
-The package price is **$885**, plus a **refundable $150 deposit**, for a total of **$1,035**.
-
-### Why is OSHA 29 CFR Part 1926 included?
-
-Finish carpenters work with ladders, hand tools, power tools, materials, and other construction hazards. OSHA 29 CFR Part 1926 supports preparation for safe jobsite practices.
-
-### Why is the Finish Carpenter's Manual included?
-
-The book supports practical study of trim, cabinets, fitting, measuring, cutting, fastening, layout, and other finish carpentry methods.
-
-### Why is the furniture and cabinet construction reference included?
-
-It supports preparation involving cabinet components, furniture construction, woodworking joints, casework, doors, drawers, hardware, and assembly methods.
-
-### How should I study for a closed-book finish carpentry exam?
-
-Study each topic, answer practice questions without using the books, review missed concepts, and repeat weaker subjects until you can recognize and apply the material independently.
-
-### Does this rental package guarantee a passing score?
-
-No. The package provides highlighted and tabbed rental books, course access, and structured preparation support. Examination results depend on each candidate's knowledge, preparation, and performance.
-
-## How does the Finish Carpentry Contractor (C-3B) exam work?
-
-The Finish Carpentry Contractor (C-3B) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Finish Carpentry Contractor (C-3B) options
 

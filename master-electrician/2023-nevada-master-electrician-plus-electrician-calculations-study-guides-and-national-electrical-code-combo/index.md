@@ -63,19 +63,6 @@ Calculations-focused practice to improve setup discipline, unit consistency, and
 - **National Electrical Code 2023 Paperback**
 Your core 2023 NEC reference for studying definitions, rules, exceptions, and tables—ideal for building code fluency and table confidence during preparation.
 
-## Exam Details
-
-Nevada contractor licensing examinations are administered through the Nevada State Contractors Board’s testing program, and PSI is the testing vendor used for the state’s examination system. Nevada requires each applicant to pass a **general business and law (CMS)** exam and a **trade exam** specific to the license classification being pursued. After your application is filed and your experience is verified, Nevada issues an eligibility letter so you can schedule your examinations through PSI.
-
-From a study standpoint, that structure matters because it means most candidates are preparing for **two different types of testing**:
-
-- **Business/management concepts** tested on the CMS exam.
-- **Trade knowledge and code application** tested on the electrical trade exam for your classification.
-
-The CMS examination is designed to confirm that contractors understand business and law fundamentals relevant to contracting work. PSI’s Nevada contractor bulletin describes the CMS exam as a scored exam with a fixed time limit and a required passing score, and it notes important retake rules: candidates who test unsuccessfully must wait before retaking, and after a third failed attempt the application becomes void and you must reapply with the Board.
-
-For the electrical trade exam portion, Nevada publishes exam content outlines by classification. Those outlines identify the topics emphasized on the exam and clarify what references (if any) may be used in the testing center. This combo is built to help you perform on the trade side by strengthening NEC reasoning, code-rule recognition, and the calculations habits that keep you moving under time limits.
-
 ## Closed Book Test
 
 Nevada’s exam rules are not “one-size-fits-all.” In general, Nevada’s Contractors Board explains that the **CMS (business and law)** exam is open book, while **trade exams are closed book** with limited exceptions for certain code references depending on the specific exam content outline.
@@ -95,35 +82,6 @@ The exam style is important because it changes how you should prepare:
 
 Even when the exam is not fully open book, the NEC 2023 paperback is still a powerful part of preparation. It teaches you the structure of the code, how rules are written, and how tables and exceptions actually work—so you can perform without depending on last-minute lookups.
 
-## Licensing Steps
-
-Nevada’s contractor exam process follows a clear approval-to-testing flow. While the exact requirements vary by classification and applicant background, Nevada’s Contractors Board describes a standard pattern that candidates can plan around:
-
-1. **Apply with the Nevada State Contractors Board.**
-Your experience is verified as part of the process, and you receive an eligibility letter after approval.
-2. **Schedule your exams through PSI using your eligibility letter.**
-Nevada requires the CMS exam and the trade exam tied to your classification.
-3. **Prepare for both exams with a structured plan.**
-CMS is a business/law-focused exam; the trade exam emphasizes electrical knowledge, code application, and practical decision-making.
-4. **Test and receive results immediately after completion.**
-Nevada indicates scores are provided immediately after you complete the exam.
-5. **Follow retest rules if needed.**
-Retesting requires a waiting period after an unsuccessful attempt, and after a third failed attempt your application becomes void and you must reapply with the Board.
-
-The combo supports the part you control most: the preparation phase where you turn experience into consistent exam performance.
-
-## State Requirements
-
-Nevada contractor licensing requires both business and trade competency. Nevada’s Contractors Board states that applicants must pass the **CMS (business and law)** examination and a **trade examination** specific to the classification of license. The Board also explains that an eligibility letter is issued after your application is filed and your experience has been verified.
-
-Exam format and reference rules are also important Nevada requirements candidates should plan around:
-
-- **CMS is open book** (business/law manual permitted).
-- **Trade exams are generally closed book**, with limited exceptions for certain code references depending on the exam content outline.
-- **Retest rules apply** after unsuccessful attempts, and the application becomes void after a third failure with a required reapplication process.
-
-Because reference rules can differ by exam outline, the best preparation strategy is building strong underlying skill—not relying on a specific exam-day reference strategy. That’s why this combo focuses on rule recognition, code application habits, and calculation workflow.
-
 ## Reference Books
 
 - **National Electrical Code 2023 Paperback**
@@ -132,59 +90,6 @@ The NEC is the foundation for modern electrical safety rules and the backbone of
 A practice-focused guide that helps you translate NEC knowledge into exam performance by training scenario interpretation and code-backed decision-making.
 - **2023 Electrician Calculations Study Guide**
 A dedicated calculations workbook that helps you build speed and accuracy through repeatable setup habits and clear step-by-step problem solving.
-
-## Test Information and Study Materials
-
-Master-level electrical exams rarely fail people because of “hard math” or “mystery code.” Most missed points come from predictable patterns—and the good news is those patterns are fixable with the right practice routine.
-
-**The four most common score killers:**
-
-- **Misreading the question.** One word (location, equipment type, condition of use) can change the entire rule path.
-- **Missing an exception or definition.** Many questions are won or lost by whether you remembered to check what changes under special conditions.
-- **Wrong table or wrong column.** Table errors are common, but they disappear quickly when you practice them intentionally.
-- **Calculation rework.** Most wrong answers start with a setup mistake, not a math mistake.
-
-**How this combo helps you fix those issues:**
-
-- **Master Study Guide:** strengthens scenario interpretation and trains you to identify the deciding detail before committing to an answer.
-- **Calculations Study Guide:** builds a consistent workflow so math problems don’t slow you down or cause restarts.
-- **NEC 2023 Paperback:** improves code fluency so rules, tables, and exceptions feel familiar and logical instead of overwhelming.
-
-**A calculations workflow that protects points:**
-
-- **Write the givens first:** voltage, phase, load type, and any constraints stated in the question.
-- **Keep units visible:** volts, amps, watts, VA—unit discipline prevents avoidable mistakes.
-- **Use one consistent step order:** setup → formula → substitute → compute → sanity check.
-- **Sanity-check the result:** ask “Does this number make sense for the scenario?” before finalizing.
-
-**A practical weekly study plan (built for working electricians):**
-
-- **Day 1: Scenario practice**
-Work a focused set from the Nevada master study guide. After the set, review every miss and label the cause: misread question, missed qualifier, missed exception/definition, wrong table, or wrong rule path.
-- **Day 2: Calculations focus**
-Work calculation sets with clean steps and visible units. Consistency first—speed follows naturally.
-- **Day 3: NEC skill session**
-Choose one high-value category and practice it deeply: services/feeders/branch circuits, grounding and bonding concepts, wiring methods, overcurrent protection logic, motors/equipment, and special conditions.
-- **Day 4: Mixed exam-mode set**
-Combine scenario questions and calculations under a timer. Practice moving on from slow questions and returning later to protect pacing.
-- **Day 5: Review and weak-spot cleanup**
-Rework missed questions and drill the biggest pattern until it becomes reliable.
-
-## More on test Information and Study Materials
-
-The structure works because it trains what exams reward: correct decisions, clean math, and steady performance under pressure.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam is built around organized, practice-driven preparation that supports real exam performance. This combo helps you study with structure so you can stop guessing what to do next and start building measurable improvement.
-
-- **Organized study guidance:** A repeatable routine that keeps preparation focused and consistent.
-- **Trade-focused review:** Practice built around real electrical decision-making—code-backed, safety-driven, and practical.
-- **Practice-oriented preparation:** Repetition builds speed, and speed protects pacing on timed exams.
-- **Reference navigation when applicable:** Even when reference use is limited, NEC practice builds rule recognition and table confidence that improves performance.
-- **Confidence-building study structure:** Cleaner calculations, fewer avoidable misses, and better control when questions get detailed.
-
-The combo doesn’t promise outcomes. It supports the preparation habits that help you perform your best when it counts.
 
 ## FAQ Section
 
@@ -219,15 +124,6 @@ Because calculations affect pacing and accuracy. A consistent setup routine help
 ### Will this combo guarantee I pass?
 
 No. Exam outcomes depend on your preparation and performance. This combo is designed to strengthen the skills electrical exams reward—code application, disciplined calculations, and steady exam habits—so you can prepare with structure and confidence.
-
-## How does the Master Electrician (ICC G16) exam work?
-
-The Master Electrician (ICC G16) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Master Electrician (ICC G16) options
 

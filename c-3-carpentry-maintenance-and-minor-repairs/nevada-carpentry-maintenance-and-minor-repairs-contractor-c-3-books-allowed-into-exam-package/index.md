@@ -54,68 +54,6 @@ The International Building Code can support preparation involving framing, roofs
 
 Open-book testing is most effective when the candidate already understands the trade material and uses the reference selectively. The goal is not to search the code book for every answer. Instead, candidates should rely on technical knowledge for familiar questions and use the IBC when a precise code provision needs to be located or confirmed.
 
-## Exam Details
-
-The Nevada C-3 Carpentry, Maintenance, and Minor Repairs trade examination is administered through PSI for eligible candidates pursuing the classification through the Nevada State Contractors Board.
-
-- **Exam:** Nevada C-3 Carpentry, Maintenance, and Minor Repairs
-- **Testing Provider:** PSI
-- **Number of Questions:** 56
-- **Time Allowed:** 120 minutes
-- **Minimum Passing Score:** 40 correct answers
-
-The C-3 examination covers the full Carpentry, Maintenance, and Minor Repairs classification rather than only one narrow area of carpentry. Candidates should prepare for a broad technical range that can include framing, finish work, structural components, repairs, drywall, trusses, doors, windows, maintenance, and related construction topics.
-
-With 56 questions and two hours available, candidates need to maintain a steady pace. Reference lookups should be deliberate and efficient. Spending too much time searching through the code for a single question can reduce the time available for the rest of the examination.
-
-Repeated practice with the International Building Code can make a significant difference in exam pacing. Candidates should become familiar with the code's chapter structure, index, definitions, tables, exceptions, and cross-references so they can locate relevant information more efficiently.
-
-Preparation should also include practical trade knowledge beyond code navigation. The IBC is valuable for code-specific requirements, but it does not replace knowledge of carpentry methods, materials, layouts, repairs, installations, or construction practices.
-
-## Open Book Test
-
-The Nevada C-3 Carpentry, Maintenance, and Minor Repairs examination is an **open-book test**. The approved reference included in this package is:
-
-- **International Building Code, 2018**
-
-Candidates should use the International Building Code regularly before the exam. The more familiar the book becomes during preparation, the easier it can be to identify where a code requirement is located when a related question appears on test day.
-
-Useful navigation practice can include structural systems, framing relationships, roof construction, exterior walls, openings, stairs, guards, doors, windows, and other building-code subjects associated with carpentry and repair work.
-
-A productive study method is to choose a topic, find the applicable code section, and repeat the process under a time limit. This helps candidates become more comfortable moving between the index, chapters, sections, and tables.
-
-The open-book format should not be treated as permission to rely on the IBC for every answer. Many questions may be based on trade knowledge that should be understood before the exam. Candidates should learn to distinguish between questions that require a specific code lookup and questions that can be answered directly from carpentry knowledge.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the C-3 Carpentry, Maintenance, and Minor Repairs classification. Passing the trade exam is one component of the contractor licensing process.
-
-1. **Confirm the C-3 classification.** Determine that Carpentry, Maintenance, and Minor Repairs matches the scope of work the contracting business intends to perform.
-2. **Identify the qualifying individual.** Designate the person who will satisfy the applicable experience and technical qualification requirements.
-3. **Document qualifying experience.** Prepare records describing relevant carpentry, maintenance, repair, and related construction work.
-4. **Prepare the Nevada contractor license application.** Gather business information, qualifier details, experience documentation, financial information, and required supporting materials.
-5. **Submit the application.** The Nevada State Contractors Board reviews the application and determines whether the applicant is eligible to proceed with testing.
-6. **Complete applicable background requirements.** Follow required fingerprint, disclosure, and background procedures.
-7. **Meet financial responsibility requirements.** Provide applicable financial information requested during the licensing process.
-8. **Receive examination eligibility.** Qualified applicants can proceed with scheduling after authorization.
-9. **Schedule the C-3 examination through PSI.** Arrange the trade examination after eligibility is established.
-10. **Prepare for the C-3 trade exam.** Review carpentry, framing, finish work, repairs, drywall, truss concepts, code requirements, and IBC navigation.
-11. **Prepare for Nevada Business and Law.** Nevada contractor applicants generally must also satisfy the applicable management qualification requirement unless an approved waiver applies.
-12. **Complete applicable examinations.** Meet required trade and management testing requirements.
-13. **Complete remaining licensing requirements.** Address applicable bonding, financial responsibility, background, and other Nevada State Contractors Board requirements.
-
-## State Requirements
-
-The Nevada C-3 Carpentry, Maintenance, and Minor Repairs classification incorporates several related areas of carpentry and repair work. The full C-3 classification includes work associated with C-3A Carpentry and Repairs, C-3B Finish Carpentry, C-3C Insulation and Weather Stripping, C-3D Overhead Doors, and C-3E Maintenance and Minor Repairs.
-
-Because the full C-3 classification spans multiple areas, candidates should prepare for a broader scope than they would encounter when pursuing only one subclassification. Technical knowledge may involve structural carpentry, finish carpentry, maintenance, repair work, installation activities, and related building systems.
-
-For the standard Nevada contractor licensing pathway, the qualifying individual generally must document at least four years of qualifying experience within the 10 years immediately preceding the application.
-
-Experience should directly relate to the classification being requested. Applicants should maintain organized records describing the work performed, responsibilities held, and the time period during which the qualifying experience was obtained.
-
-Nevada contractor licensing also includes management qualification, financial responsibility review, background procedures, bonding, and other requirements administered by the Nevada State Contractors Board. Passing the C-3 trade examination alone does not automatically result in license issuance.
-
 ## Reference Books
 
 - **International Building Code, 2018**
@@ -129,44 +67,6 @@ International Building Code, 2018 is the specific reference included in this pac
 The package does not include the study-only books that are not permitted into the trade exam. Candidates who already have separate carpentry, safety, truss, drywall, and finish carpentry study materials can use this Books Allowed into Exam Package to complete their approved exam-room reference setup.
 
 The International Building Code should be used repeatedly during preparation. Candidates can practice finding relevant provisions related to framing, structural systems, roofs, exterior construction, stairs, guards, openings, doors, windows, and other code-regulated topics that may connect with the C-3 scope.
-
-## Test Information and Study Materials
-
-A strong Nevada C-3 preparation plan should combine practical carpentry knowledge with efficient International Building Code navigation. Because the full C-3 classification covers multiple areas of construction and repair, candidates should avoid concentrating on only one subject.
-
-**Review rough carpentry.** Study floor framing, wall framing, roof systems, sheathing, subflooring, structural components, measurements, layouts, fastening, and related construction methods.
-
-**Review finish carpentry.** Prepare for doors, windows, trim, cabinets, fixtures, millwork, fitting, alignment, measurements, and detail-oriented installation concepts.
-
-**Study repair and maintenance concepts.** The full C-3 classification includes maintenance and minor repair work, so candidates should be comfortable evaluating existing conditions and understanding appropriate repair approaches.
-
-**Review truss-related concepts.** Candidates should understand the fundamentals of handling, installing, restraining, and bracing wood truss systems as part of broader framing preparation.
-
-**Include drywall and gypsum-system study.** Review basic materials, installation relationships, framing coordination, and common repair or finishing concepts.
-
-**Prepare for construction safety.** Candidates should understand common jobsite hazards, safe tool use, fall protection, ladders, material handling, personal protective equipment, and general safety practices.
-
-**Practice IBC navigation.** Use the International Building Code to locate requirements connected with structural systems, roofs, exterior walls, stairs, guards, openings, doors, windows, and related construction areas.
-
-**Use timed code searches.** With 56 questions in 120 minutes, candidates should become comfortable finding information without spending excessive time on a single lookup.
-
-**Know when not to search.** Open-book testing rewards efficient reference use. Candidates should answer familiar technical questions directly and save code navigation for questions that require a precise rule or provision.
-
-**Review weak areas separately.** If practice reveals repeated mistakes in framing, repairs, finish carpentry, code navigation, drywall, trusses, or safety, candidates should dedicate additional study time to those topics instead of repeatedly reviewing stronger subjects.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada C-3 Carpentry, Maintenance, and Minor Repairs Contractor candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure.
-
-The Books Allowed into Exam Package focuses specifically on the approved International Building Code reference candidates can use during the C-3 trade examination. It is well suited for individuals who already have their study-only materials and need the correct exam-room book.
-
-Reference-navigation preparation is particularly important for an open-book exam. Candidates can practice identifying the subject of a code question, locating the relevant chapter or section, and confirming the answer without losing unnecessary testing time.
-
-Trade-focused preparation also helps candidates keep the code book in perspective. The C-3 examination covers broad carpentry and repair knowledge, so practical understanding remains essential even when an approved reference is available.
-
-Practice-oriented review can help candidates identify which subjects need additional attention. One candidate may need more work with framing and structural systems, while another may need additional review of finish carpentry, maintenance, drywall, truss concepts, or code navigation.
-
-By combining the approved International Building Code with structured study, practical trade review, and repeated reference-navigation practice, Pass Your Nevada Contractor Exam helps candidates build a more organized approach to preparing for the Nevada C-3 Carpentry, Maintenance, and Minor Repairs Contractor examination.
 
 ## Frequently Asked Questions
 
@@ -221,15 +121,6 @@ No. Passing the trade examination is one part of the licensing process. Applican
 ### Who is this package best for?
 
 The package is best for candidates who already have their broader C-3 study materials and specifically need the approved International Building Code, 2018 reference for use during the Nevada trade examination.
-
-## How does the Carpentry, Maintenance and Minor Repairs Contractor (C-3) exam work?
-
-The Carpentry, Maintenance and Minor Repairs Contractor (C-3) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Carpentry, Maintenance and Minor Repairs Contractor (C-3) options
 

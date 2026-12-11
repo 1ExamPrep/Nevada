@@ -54,101 +54,6 @@ Highlighted and tabbed references can be especially useful for an open-book exam
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
 
-## Exam Details
-
-The Nevada B-6 Commercial Remodeling Contractor trade examination is administered through PSI for candidates authorized to test through the Nevada State Contractors Board.
-
-- **Exam:** Nevada B-6 Commercial Remodeling Contractor
-- **Testing Provider:** PSI
-- **Number of Questions:** 80
-- **Time Allowed:** 3 hours
-- **Minimum Passing Score:** 56 correct answers
-
-The examination covers the following subject areas:
-
-- **Concrete:** 4 questions
-- **Masonry:** 4 questions
-- **Metals:** 3 questions
-- **Carpentry:** 7 questions
-- **Thermal and Moisture Protection:** 10 questions
-- **Doors and Windows:** 5 questions
-- **Drywall and Finishes:** 17 questions
-- **Tile:** 10 questions
-- **Safety:** 10 questions
-- **Plan Reading and Estimating:** 10 questions
-
-**Drywall and Finishes** is the largest individual exam category with 17 questions. Candidates should review gypsum systems, wall and ceiling assemblies, finishing methods, materials, installation practices, and common interior remodeling applications.
-
-**Thermal and Moisture Protection**, **Tile**, **Safety**, and **Plan Reading and Estimating** each contain 10 questions. Together, these categories make up a significant portion of the examination and should be major study priorities.
-
-**Carpentry** accounts for seven questions and may involve framing relationships, interior construction, finish work, openings, and related remodeling concepts. **Doors and Windows** contributes five questions, while **Concrete** and **Masonry** each account for four.
-
-**Metals** is the smallest section with three questions, but candidates should still prepare for it because every correct answer contributes toward the passing score.
-
-## Open Book Test
-
-The Nevada B-6 Commercial Remodeling trade examination is an **open-book test** with specific approved references permitted in the exam room.
-
-The exam-room-approved books included in this package are:
-
-- **International Building Code, 2012**
-- **ACI 318-14: Building Code Requirements for Structural Concrete and Commentary**
-- **ACI 530/530.1-13: Building Code Requirements and Specification for Masonry Structures and Companion Commentaries**
-
-The approved references are highlighted and tabbed to support faster navigation. Candidates should still study the books before test day and become familiar with the organization of each reference rather than relying entirely on the tabs.
-
-The **International Building Code, 2012** supports preparation involving occupancy, construction types, fire-resistance, means of egress, accessibility, interior finishes, materials, and other commercial building requirements relevant to remodeling work.
-
-**ACI 318-14** supports concrete-related questions involving materials, reinforcement, structural concrete provisions, construction requirements, and related technical topics.
-
-**ACI 530/530.1-13** supports masonry-related questions involving masonry materials, reinforcement, construction provisions, and specifications.
-
-The following books in this package are **not allowed into the B-6 examination:**
-
-- **Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
-- **Gypsum Construction Handbook, 7th edition**
-- **Modern Masonry - Brick, Block, Stone, Clois E. Kicklighter, 10th edition**
-- **ANSI A108/A118/A136.1:2017, American National Standard Specifications for the Installation of Ceramic Tile, 2017**
-- **Builders Guide to Floors, 1997**
-- **Setting Tile, 1995**
-- **Handbook for Ceramic, Glass, and Stone Tile Installation, 2017**
-- **The Contractor's Guide to Quality Concrete Construction - 4th Edition**
-
-The study-only references should be used before the exam to develop knowledge that candidates can apply without having those books available in the testing room.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the B-6 Commercial Remodeling classification. Passing the trade examination is one step in the complete Nevada contractor licensing process.
-
-1. **Confirm the B-6 classification.** Determine that Commercial Remodeling matches the work the business intends to perform.
-2. **Identify the qualifying individual.** Designate the person who will satisfy the applicable experience and examination requirements.
-3. **Document qualifying experience.** Prepare records showing relevant commercial remodeling work, responsibilities, project types, materials, trades, and supervision experience.
-4. **Prepare the Nevada contractor license application.** Gather business information, qualifier information, experience documentation, financial information, and required supporting materials.
-5. **Submit the application.** The Nevada State Contractors Board reviews the applicant's qualifications before examination eligibility is established.
-6. **Complete applicable background requirements.** Follow required disclosure, fingerprint, and background procedures.
-7. **Meet financial responsibility requirements.** Provide the applicable financial documentation required during the licensing process.
-8. **Receive examination eligibility.** Candidates required to test can proceed with scheduling after authorization.
-9. **Schedule the B-6 examination through PSI.** Arrange the Commercial Remodeling trade examination after eligibility has been established.
-10. **Prepare for the trade examination.** Review drywall, finishes, tile, moisture protection, safety, plan reading, estimating, carpentry, concrete, masonry, metals, doors, and windows.
-11. **Complete applicable management qualification requirements.** Nevada contractor licensing includes management qualification in addition to the trade examination.
-12. **Complete remaining licensing requirements.** Satisfy applicable financial, bonding, background, and other Nevada State Contractors Board requirements before license issuance.
-
-## State Requirements
-
-The Nevada B-6 Commercial Remodeling subclassification authorizes remodeling and improvement of qualifying interior spaces in structures that support, shelter, or enclose persons, animals, or other property.
-
-The classification includes important limitations. A B-6 contractor is not authorized to install, remove, or modify structural members, mechanical systems, fire protection systems, or other life-safety systems solely under the authority of the B-6 classification.
-
-The limitations are important in both exam preparation and licensed practice. Commercial remodeling can involve many interior building trades, but work that extends into restricted structural or life-safety systems requires the proper licensing and qualified trade involvement.
-
-Typical B-6 knowledge areas include drywall, finishes, tile, doors, windows, carpentry, moisture protection, concrete, masonry, metals, estimating, and plan reading. Candidates should understand how these systems and materials come together in a commercial interior remodeling project.
-
-For the standard Nevada contractor licensing pathway, the qualifying individual generally must document at least four years of qualifying experience within the applicable experience period required by the Nevada State Contractors Board.
-
-Applicants should maintain organized records describing the work performed, responsibilities held, project types, scope of work, and the period during which qualifying experience was obtained.
-
-Passing the B-6 trade examination alone does not automatically issue a Nevada contractor license. Applicants must also satisfy applicable experience, management qualification, financial responsibility, bonding, background, and other licensing requirements.
-
 ## Reference Books
 
 - **International Building Code, 2012**
@@ -186,46 +91,6 @@ Highlighted and tabbed masonry reference approved for use during the Nevada B-6 
 The exam-room-approved books are prepared with highlighting and tabs to support reference navigation. Candidates should review the highlighted material and tab locations during their study period so the organization feels familiar before the examination.
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
-
-## Test Information and Study Materials
-
-A productive B-6 study plan should match the weighting of the examination. Drywall and Finishes deserves significant attention because it is the largest category, while Thermal and Moisture Protection, Tile, Safety, and Plan Reading and Estimating are also major sections.
-
-**Prioritize drywall and finishes.** Study gypsum products, interior wall and ceiling systems, installation practices, finishing methods, materials, and typical commercial interior assemblies.
-
-**Review thermal and moisture protection.** Understand insulation relationships, waterproofing, moisture control, sealants, and other protective systems used in commercial remodeling.
-
-**Study tile thoroughly.** Review substrate preparation, setting materials, layout, installation methods, joint requirements, and practices involving ceramic, glass, and stone tile.
-
-**Prepare for safety questions.** Use OSHA during study to reinforce fall protection, personal protective equipment, ladders, scaffolds, tools, material handling, and common construction hazards. Because OSHA is not allowed into the B-6 examination, candidates should develop enough familiarity to answer safety questions without relying on the book.
-
-**Practice plan reading and estimating.** Candidates should be comfortable reading dimensions, interpreting plans, calculating quantities, identifying materials, and working with basic estimating information.
-
-**Review carpentry, doors, and windows.** Study framing relationships, interior carpentry, openings, installation concepts, hardware, and finish work.
-
-**Use ACI 318-14 during preparation.** Become familiar with the organization of the concrete reference so you can find relevant requirements efficiently.
-
-**Practice with ACI 530/530.1-13.** Learn where key masonry topics are located and use the highlighted and tabbed sections as part of regular study.
-
-**Practice International Building Code navigation.** Focus on occupancy, egress, accessibility, fire-resistance, interior finishes, and other topics relevant to commercial remodeling.
-
-**Use timed reference exercises.** Candidates have three hours for 80 questions. Practice identifying the proper reference and locating information efficiently instead of searching through multiple books unnecessarily.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada B-6 Commercial Remodeling Contractor candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure.
-
-The Highlighted & Tabbed Book Package is designed to make approved reference navigation more organized. Important material is highlighted and tabs are added to help candidates move through the International Building Code, ACI 318-14, and ACI 530/530.1-13 more efficiently.
-
-Reference-navigation preparation helps candidates build a repeatable approach. A building-code question may direct the candidate toward the IBC, a concrete question may require ACI 318-14, and a masonry question may require ACI 530/530.1-13. Learning to select the right book first can save valuable exam time.
-
-The study-only books provide additional technical depth in drywall, masonry, tile, concrete, flooring, and OSHA safety. These references help candidates build the knowledge needed for subjects that cannot always be solved through a direct code lookup.
-
-Practice-oriented study helps identify weak areas before test day. A candidate with strong drywall experience may need more review of tile or plan reading, while someone with extensive remodeling experience may need additional practice using the approved code references.
-
-Highlighted and tabbed books are most useful when candidates actively study with them. Becoming familiar with the tabs, highlighted sections, chapter organization, and indexes before exam day can make the references easier to use under testing conditions.
-
-By combining prepared exam-room references, broader technical study books, organized review, and practical reference-navigation practice, Pass Your Nevada Contractor Exam helps candidates build a focused preparation strategy for the Nevada B-6 Commercial Remodeling Contractor examination.
 
 ## Frequently Asked Questions
 
@@ -286,15 +151,6 @@ No. Passing the trade examination is one part of the licensing process. Applican
 ### Who is this package best for?
 
 The package is best for Nevada B-6 candidates who want the approved exam-room references professionally organized with highlighting and tabs while also receiving the broader study books used to prepare for commercial remodeling subjects.
-
-## How does the Commercial Remodeling Contractor (B-6) exam work?
-
-The Commercial Remodeling Contractor (B-6) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- Nevada accepts a passing NASCLA Commercial General Building exam in place of the B trade exam, and since March 2026 issues a B-7 Restricted License for jobs up to $7,000.
 
 ## Other Commercial Remodeling Contractor (B-6) options
 

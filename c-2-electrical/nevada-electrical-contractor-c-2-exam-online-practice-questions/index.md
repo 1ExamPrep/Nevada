@@ -61,63 +61,9 @@ The Nevada C-2 preparation process should include steady review of all listed re
 - **Trade-Focused Review:** Practice covering electrical code navigation, wiring methods, grounding, bonding, services, feeders, branch circuits, overcurrent protection, fire alarm systems, electrical calculations, jobsite safety, utility safety, linework, cablework, tools, materials, and reference navigation.
 - **Flexible Study Format:** Online access allows students to practice during scheduled study sessions and review electrical contractor topics throughout the access period.
 
-## Exam Details
-
-The Nevada Electrical Contractor (C-2) exam is connected to electrical trade knowledge and the references used to support safe, code-compliant, and professional electrical work. Students preparing with online practice questions should be ready to review electrical code requirements, fire alarm requirements, electrical formulas, conductor and cable concepts, grounding and bonding, electrical safety, OSHA construction safety, utility safety, linework, cablework, equipment installation, tools, materials, and construction sequencing.
-
-- **Exam Name:** Nevada Electrical Contractor (C-2) Exam
-- **Product Type:** Online Practice Questions
-- **Access Period:** 3 months access included
-- **Study Materials:** National Electrical Code or National Electrical Code Handbook, 2017; NFPA 72 - Standard for National Fire Alarm Code, 2013; Ugly's Electrical References; Code of Federal Regulations - 29 CFR Part 1926 (OSHA); National Electrical Safety Code 2012; and Lineman’s and Cableman’s Handbook.
-- **Study Focus:** Electrical code navigation, wiring methods, services, feeders, branch circuits, grounding, bonding, overcurrent protection, raceways, conductor sizing, fire alarm systems, OSHA safety, NESC safety concepts, linework, cablework, electrical calculations, tools, equipment, and reference navigation.
-
-Students should prepare for questions related to electrical definitions, wiring methods, conductor ampacity, grounding and bonding, raceway fill, box fill, outlet and device boxes, overcurrent protection, service equipment, feeders, branch circuits, motors, transformers, panelboards, disconnects, fire alarm systems, signaling, workplace safety, ladders, scaffolding, trenching awareness, personal protective equipment, electrical hazards, utility safety, overhead and underground line awareness, cable handling, tools, and jobsite procedures. The preparation process should include reading the references, answering practice questions, reviewing missed topics, and returning to the correct reference for deeper study.
-
-Because this exam path uses several references, students should practice identifying which book applies to each question. A core electrical code question may require the *National Electrical Code or National Electrical Code Handbook, 2017*. A fire alarm question may require *NFPA 72 - Standard for National Fire Alarm Code, 2013*. A quick-reference calculation or electrical data question may require *Ugly's Electrical References*. A construction safety question may require *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)*. A utility-related safety question may require *National Electrical Safety Code 2012*. A linework or cablework question may require the *Lineman’s and Cableman’s Handbook*.
-
 ## More on exam Details
 
 Strong preparation means knowing where to look before spending time searching. Students should repeatedly practice moving from question topic to reference, then from reference to article, chapter, table, definition, diagram, formula, safety section, or field explanation. This habit helps build speed, accuracy, and confidence during open book preparation.
-
-## Open Book Test
-
-The Nevada Electrical Contractor (C-2) exam is prepared for as an open book test using approved references. Open book testing can be helpful, but it is not a shortcut. Students still need to understand the subject matter, know how the references are organized, and practice locating information efficiently.
-
-Open book preparation should focus on reference familiarity and topic recognition. Students should practice matching each question to the most likely reference before searching for the answer. This is especially important for an electrical contractor exam because the preparation materials include electrical code requirements, fire alarm standards, quick-reference electrical data, OSHA construction safety standards, utility safety provisions, and line and cable work information.
-
-Students should practice using the listed references before exam day. It is important to understand where major NEC articles, tables, definitions, wiring method rules, grounding and bonding provisions, fire alarm requirements, OSHA safety sections, NESC safety information, formulas, diagrams, and linework topics appear. Open book testing rewards preparation, organization, and repeated use of the materials. Students who only bring books without practicing reference navigation may lose time searching for answers.
-
-A strong open book study routine includes reading a question, identifying the topic, choosing the most likely reference, locating the answer, and reviewing nearby material. This process helps students understand why the correct answer applies and how similar questions may be asked in a different way.
-
-## Licensing Steps
-
-The Nevada Electrical Contractor (C-2) exam may be part of a broader contractor licensing process. Licensing requirements, applications, classifications, qualifying party rules, fees, approvals, financial requirements, and business requirements are controlled by the applicable Nevada licensing authority. Students should follow the current instructions for their specific license classification and application path.
-
-A practical preparation path for this online practice question product may include the following steps:
-
-- Confirm that the Nevada Electrical Contractor (C-2) exam matches your licensing goal.
-- Review the listed reference materials before beginning practice questions.
-- Use the online practice questions during the included 3 months access period.
-- Study the *National Electrical Code or National Electrical Code Handbook, 2017* for electrical installation requirements, wiring methods, services, feeders, branch circuits, grounding, bonding, overcurrent protection, conductor sizing, raceways, boxes, equipment, and code navigation.
-- Study *NFPA 72 - Standard for National Fire Alarm Code, 2013* for fire alarm and signaling topics, system requirements, devices, installation concepts, testing awareness, and fire alarm terminology.
-- Study *Ugly's Electrical References* for quick electrical data, formulas, charts, symbols, conversions, calculations, and practical reference information.
-- Study *Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* for construction safety requirements, electrical safety awareness, personal protective equipment, ladders, tools, equipment, excavation safety, fall protection, and jobsite safety responsibilities.
-- Study *National Electrical Safety Code 2012* for utility-related electrical safety concepts, supply and communication line safety topics, clearances, and safety practices connected to electrical systems.
-- Study *Lineman’s and Cableman’s Handbook* for linework, cablework, overhead and underground systems, equipment, tools, safety awareness, and field procedures.
-- Answer practice questions and review missed questions carefully.
-- Return to the correct reference after each missed question to understand the supporting material.
-- Practice identifying which reference applies to each type of electrical, safety, fire alarm, utility, or linework question.
-- Review current exam-day rules for approved references, tabs, highlighting, identification, and testing procedures.
-
-Students should treat C-2 preparation as both a technical trade review and a reference-navigation exercise. Electrical field experience is valuable, but the exam may require students to connect that experience to written code language, fire alarm standards, safety rules, linework references, calculations, tables, and approved reference organization. Practice questions help students build confidence with that connection.
-
-## State Requirements
-
-Nevada contractor requirements may vary by classification, scope of work, business structure, qualifying party status, application path, and financial responsibility requirements. Students preparing for the Nevada Electrical Contractor (C-2) exam should make sure they are following the correct licensing path and using the correct references for their exam preparation.
-
-The online practice question product supports exam preparation by helping students review the listed C-2 reference materials. It does not replace official applications, eligibility requirements, business requirements, testing rules, or licensing approvals. Students should complete all required steps connected to their Nevada contractor licensing process.
-
-Students should also make sure they understand the relationship between exam preparation and licensing. Passing an exam may be one part of the process, but additional steps may apply depending on the license classification, business structure, qualifying party requirements, financial requirements, and current state instructions.
 
 ## Reference Books
 
@@ -133,42 +79,6 @@ A construction safety reference used to study OSHA standards for construction wo
 An electrical safety reference used to study safety practices and requirements connected to electric supply and communication lines, utility-related systems, clearances, overhead and underground work, and electrical safety responsibilities.
 - **Lineman’s and Cableman’s Handbook**
 A linework and cablework reference used to study overhead and underground electrical systems, conductor and cable handling, tools, equipment, safety awareness, utility work concepts, installation practices, maintenance topics, and field procedures.
-
-## Test Information and Study Materials
-
-Students preparing for the Nevada Electrical Contractor (C-2) exam should study the listed references and use online practice questions to reinforce the material. The exam preparation process should include electrical code review, fire alarm review, calculation practice, OSHA safety review, NESC safety review, linework and cablework review, conductor and raceway review, grounding and bonding review, and repeated reference-navigation practice.
-
-The *National Electrical Code or National Electrical Code Handbook, 2017* should be used as a primary electrical code reference. Students should review definitions, wiring methods, conductors, raceways, boxes, grounding and bonding, services, feeders, branch circuits, overcurrent protection, motors, transformers, panelboards, disconnects, equipment installation, special equipment, and tables. Many electrical exam questions require careful reading because code language can turn on specific terms, conditions, exceptions, or table notes.
-
-*NFPA 72 - Standard for National Fire Alarm Code, 2013* should be used for fire alarm and signaling system topics. Students should review fire alarm terminology, device requirements, initiating devices, notification appliances, circuits, installation concepts, system organization, and inspection or testing awareness as covered in the reference. Fire alarm questions may require students to distinguish between electrical installation requirements and fire alarm system requirements.
-
-*Ugly's Electrical References* should be used for practical electrical data. Students should review formulas, conversions, symbols, conductor information, common electrical calculations, reference tables, and quick electrical facts. This reference can be useful for strengthening calculation comfort and reviewing information that supports field-based electrical problem solving.
-
-*Code of Federal Regulations - 29 CFR Part 1926 (OSHA)* should be used for construction safety topics. Students should review personal protective equipment, electrical hazard awareness, fall protection, ladders, scaffolding, tools, equipment, excavation safety, material handling, hazard communication, and jobsite safety responsibilities. Electrical contractors work around energized systems, tools, ladders, equipment, trenches, and jobsite hazards, so safety review should be part of the study routine.
-
-*National Electrical Safety Code 2012* should be used for utility-related electrical safety topics. Students should review safety concepts connected to supply lines, communication lines, clearances, overhead work, underground work, work practices, and system safety responsibilities. This reference supports preparation for questions that move beyond interior wiring and into electric supply or communication system safety topics.
-
-## More on test Information and Study Materials
-
-*Lineman’s and Cableman’s Handbook* should be used for linework and cablework topics. Students should review conductor handling, cable installation, overhead and underground systems, tools, equipment, safety practices, utility field procedures, and work methods. This reference can help students connect practical line and cable work to exam-style questions.
-
-Online practice questions help students turn reading into active review. After answering questions, students should check missed items and return to the correct reference. This helps students identify why the answer applies and how the subject may appear in another form. Practice questions also help students recognize whether they need more review in NEC code navigation, fire alarm systems, Ugly’s formulas and tables, OSHA safety, NESC safety, linework, cablework, grounding, bonding, raceways, conductor sizing, or electrical calculations.
-
-A strong study routine should include repeated practice. Students can begin by reviewing one reference at a time, then answer topic-based practice questions. After that, students can mix question types to practice switching between the NEC or NEC Handbook, NFPA 72, Ugly’s, OSHA, NESC, and the Lineman’s and Cableman’s Handbook. This method helps improve both electrical understanding and open book reference navigation.
-
-Students should also practice reading each question carefully. Electrical exam questions may include details about voltage, conductor type, raceway, equipment, location, grounding path, overcurrent device, fire alarm component, safety condition, overhead line, underground cable, or calculation method. Careful reading helps students avoid selecting an answer based only on habit. When a question points to code or reference language, students should return to the correct source and confirm the answer during study.
-
-For the best use of the 3 months access period, students should build a weekly study plan. One session can focus on NEC organization, another on grounding and bonding, another on conductor and raceway calculations, another on fire alarm systems, another on OSHA and NESC safety, another on linework and cablework, and another on missed-question review. This type of routine creates steady progress and helps students avoid last-minute cramming.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam helps students prepare for the Nevada Electrical Contractor (C-2) exam through organized online practice questions, trade-focused review, reference-based preparation, and confidence-building study structure. This product is designed to help students actively review the material instead of only reading the references without testing their understanding.
-
-The online practice questions help students identify what they know, what they need to review, and which references deserve more attention. Students can use the questions to practice topic recognition, reinforce electrical code concepts, review fire alarm requirements, strengthen OSHA and NESC safety awareness, practice electrical calculations, and become more comfortable with open book preparation.
-
-For students with electrical installation, service work, commercial electrical work, residential electrical work, fire alarm work, linework, cablework, utility-related experience, estimating, supervision, or project management experience, this product helps connect practical field knowledge to reference-based exam preparation. For students newer to the Nevada C-2 subject area, the practice questions help break the study process into smaller, more manageable review sessions.
-
-Pass Your Nevada Contractor Exam supports students through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, electrical code review, NFPA 72 review, OSHA safety review, NESC safety review, Ugly’s reference review, linework review, cablework review, calculation practice, and confidence-building study structure. This product does not guarantee a passing score, licensing approval, employment, business approval, or any specific exam outcome, but it gives students a more organized way to prepare for the Nevada Electrical Contractor (C-2) exam.
 
 ## FAQ Section
 
@@ -221,15 +131,6 @@ Students should answer practice questions, review missed items, return to the co
 ### Does this product guarantee that I will pass the exam?
 
 No. This product supports preparation through online practice questions, reference-based review, and organized study structure, but it does not guarantee a passing score, licensing approval, employment, business approval, or any specific exam outcome.
-
-## How does the Electrical Contractor (C-2) exam work?
-
-The Electrical Contractor (C-2) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Electrical Contractor (C-2) options
 

@@ -58,81 +58,6 @@ Targeted electrical math practice to improve setup, accuracy, and speed—especi
 - **2023 Journeyman Electrician Flash Cards**
 Fast daily review for key concepts, definitions, common NEC themes, and calculation reminders to keep your prep consistent.
 
-## Exam Details
-
-Nevada uses multiple pathways and programs connected to electrician credentials, depending on the jurisdiction and the specific credential you’re pursuing. One widely referenced pathway is the **Nevada Electrical Qualifications Card Program**, which publishes updates and application information through Electrical Safety Professionals. This program has announced that the **International Code Council (ICC)** offers National Electrician exams used to obtain Nevada Journeyman/Master electrical cards, with testing available through **Pearson VUE** testing centers and ICC’s online testing platform.
-
-In an Electrical Industry Announcement for the program, the listed electrician exams include:
-
-- **2017 NEC electrical exams** (including G17 Journeyman Electrician)
-- **2020 NEC exams** (including T17 Journeyman Electrician)
-- **2023 NEC electrical exam testing availability** announced as available starting **November 2024**
-
-For candidates taking the ICC National Standard Journeyman Electrician exam (commonly referenced as W17/F17/G17 in the ICC outline), the ICC exam outline describes a format of:
-
-- **80 multiple-choice questions**
-- **4-hour time limit**
-- **Open-book testing**
-- **Content areas** spanning general knowledge, services and service equipment, feeders, branch circuits and conductors, wiring methods and materials, equipment and devices, control devices, motors and generators, and special occupancies/equipment/conditions
-
-Even when your exam path or jurisdiction differs, the core performance skills are the same: accurate code interpretation, fast reference navigation, and confident calculations. This Super Combo is built to train those skills with structure.
-
-## Open Book Test
-
-For ICC’s National Standard Journeyman Electrician exam, the ICC outline lists the exam as **open book**. That means your results are often decided by how well you can do three things under time pressure:
-
-- **Recognize the topic** the question is testing (services, wiring methods, branch circuits, special occupancies, motors, etc.)
-- **Find the exact rule**—including exceptions and table notes—without wandering
-- **Apply the rule correctly** to the scenario in the question
-
-That’s why this bundle includes the **National Electrical Code 2023 paperback with tabs**. Tabs aren’t just about convenience—they support better practice. When you reduce the time it takes to locate the right chapter or article, you can spend your study time doing what matters: reading the code language carefully, verifying the exception, and building a repeatable lookup routine.
-
-Use your tabbed NEC during practice sets to develop habits that hold up on exam day:
-
-- **Start with the index only when needed**—then confirm the article quickly using tabs.
-- **Read headings and scope language** so you don’t land in the wrong section.
-- **Check exceptions every time**—especially when questions feel “too easy.”
-- **Verify tables and notes** before finalizing an answer on sizing, ratings, or conductor rules.
-
-Open book doesn’t remove the difficulty—it shifts the skill. This combo helps you train the skill that matters most: **speed with accuracy**.
-
-## Licensing Steps
-
-Journeyman-level credentials in Nevada can vary by program and jurisdiction. A commonly referenced journeyman pathway is through the Nevada Electrical Qualifications Card Program, which points candidates to ICC electrician exams and provides application and renewal processes through Electrical Safety Professionals.
-
-While details vary based on your classification and local requirements, a practical journeyman preparation path often looks like this:
-
-1. **Confirm the credential you need for the work you plan to perform**
-Some jurisdictions and job types require a specific card or credential. Start by identifying your required classification (journeyman vs. residential, low voltage, etc.).
-2. **Build qualifying field experience**
-Journeyman testing and credentialing typically assumes you’ve developed real jobsite knowledge across wiring methods, services, branch circuits, equipment, and safe work practices.
-3. **Apply through the correct Nevada program or jurisdiction**
-Follow the application process for the credential you need, including any program-specific forms and documentation.
-4. **Schedule your exam through the listed testing provider**
-The Nevada Electrical Qualifications Card Program references ICC electrician exams with testing available through Pearson VUE and ICC online testing options.
-5. **Prepare for code navigation and calculations performance**
-Use structured study tools so your practice is consistent and measurable.
-6. **Maintain your credential with renewals and continuing education**
-Renewal and CE requirements depend on the credential, but the program publishes CEU expectations for renewals.
-
-## State Requirements
-
-Nevada’s electrical landscape includes both credentialing and code adoption realities that can differ by jurisdiction. On the continuing education side, the Nevada Electrical Qualifications Card renewal requirements published through Electrical Safety Professionals state that to renew an Electrical Qualifications Card, journeyman-level cardholders must obtain **1.8 CEUs (18 hours of instruction) every three years** related to electrical code and safety-related topics (with higher CEU totals listed for master-level renewals).
-
-On the code side, building code adoption can vary by Nevada jurisdiction. Nevada Building Officials publishes a “Current Adopted Codes” listing showing that several jurisdictions have been moving from the **2017 NEC** toward the **2023 NEC**, and some jurisdictions list the **2023 NEC** as currently adopted or in progress, with local amendments noted in certain areas.
-
-The Super Combo is designed to support candidates preparing with the **2023 NEC** and to help build the skills that remain valuable regardless of local amendment details: knowing how to locate rules, interpret code language carefully, and apply it accurately to real installation scenarios.
-
-### Reference Books
-
-- **National Electrical Code (NFPA 70), 2023 EditionIncluded Book:** This combo includes the NEC 2023 paperback with tabs so you can practice fast navigation and build a reliable lookup routine.
-- **Ugly’s Electrical References (any edition)**
-The ICC National Standard Journeyman Electrician exam outline lists Ugly’s Electrical References as an allowed reference (allowed, not required) along with the National Electrical Code.
-
-## Test Information and Study Materials
-
-The Super Combo is most effective when you use it as a complete system: practice questions for coverage, calculations drills for accuracy and speed, flash cards for daily retention, and the tabbed NEC for navigation training. Here’s a practical way to structure your prep.
-
 ## 1) Use the tabbed NEC to build navigation speed
 
 Your code book is only helpful if you can use it efficiently. During study sessions, train the same way you’ll perform during a timed exam:
@@ -176,20 +101,6 @@ Flash cards are ideal for electricians with demanding schedules because they tur
 
 The secret is consistency. Ten minutes a day can keep your momentum strong—especially when you’re balancing work and study.
 
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports electricians with practical, performance-focused study tools that help you prepare with structure. Instead of relying on scattered notes or random practice, you get an organized system that reinforces the three things journeyman candidates need most: code navigation, accurate application of NEC rules, and steady improvement on calculations.
-
-The Super Combo helps you prepare by giving you:
-
-- **Organized study guidance** so your prep time stays focused and productive
-- **Trade-focused review** that connects Code concepts to real installation decisions
-- **Practice-oriented preparation** that builds pacing, accuracy, and consistency
-- **Reference navigation support** with a tabbed NEC to strengthen your lookup routine
-- **Confidence-building study structure** through repetition with flash cards and calculation drills
-
-No study tool can replace hands-on experience—but the right system can help you use what you already know more efficiently, reduce hesitation, and walk into your exam better prepared to perform.
-
 ## FAQ
 
 ### What’s included in the Nevada Super Combo?
@@ -219,17 +130,6 @@ Use flash cards daily for quick recall, schedule two or three timed practice ses
 ### Does Nevada have continuing education requirements for electrical card renewals?
 
 The Nevada Electrical Qualifications Card renewal information published through Electrical Safety Professionals states that journeyman-level renewals require 1.8 CEUs (18 hours of instruction) every three years in electrical code and safety-related topics.
-
-## How does the Journeyman Electrician (ICC G17) exam work?
-
-The Journeyman Electrician (ICC G17) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- The ICC G17 Journeyman Electrician exam has 80 questions in 4 hours and is open book with the NEC.
-- The ID card is valid for 3 years and renews with continuing education from an approved provider.
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Journeyman Electrician (ICC G17) options
 

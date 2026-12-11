@@ -18,6 +18,7 @@ def words(t): return len(re.findall(r"[A-Za-z0-9$][\w$.,'%-]*", t))
 
 def grade(path, url):
     raw = open(path, encoding="utf-8").read()
+    if 'class="edition-note"' in raw: return "canonicalized", 0, []  # canonical points to the current listing (tools/site_integrity.py); not graded
     soup = BeautifulSoup(raw, "html.parser")
     issues = []
     def fail(rule, detail=""): issues.append((rule, detail))

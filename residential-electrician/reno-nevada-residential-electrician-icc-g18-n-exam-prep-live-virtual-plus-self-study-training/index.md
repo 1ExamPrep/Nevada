@@ -55,82 +55,6 @@ Residential electrician preparation should connect practical electrical knowledg
 
 The live training schedule is organized around the books and technical references used on the exam. [**Click Here to View the Current Live Class Schedule**](https://1examprep.com/pages/live-classes).
 
-## Exam Details
-
-The ICC G18 Residential Electrician examination is a National Contractor/Trades examination administered through Pearson VUE for the International Code Council.
-
-- **Exam:** ICC G18 Residential Electrician
-- **Number of Questions:** 60 multiple-choice questions
-- **Time Allowed:** 3 hours
-- **Exam Format:** Multiple choice
-- **Testing Administrator:** Pearson VUE for ICC
-
-The examination content is organized into seven major residential electrical categories:
-
-- **General Knowledge:** 12%
-- **Services and Service Equipment:** 22%
-- **Feeders:** 13%
-- **Branch Circuits and Conductors:** 25%
-- **Wiring Methods and Materials:** 13%
-- **Equipment and Devices:** 8%
-- **Special Occupancies, Equipment, and Conditions:** 7%
-
-**Branch Circuits and Conductors** is the largest individual content area at 25%. Candidates should make this one of their highest priorities during preparation. Important topics include branch-circuit calculations, required outlets, GFCI and AFCI protection, overcurrent protection, equipment grounding, and conductor requirements.
-
-**Services and Service Equipment** represents 22% of the examination. Study should include service load calculations, service equipment, service conductors, system grounding, and bonding. Candidates should become comfortable working with both residential service concepts and the applicable NEC provisions.
-
-**Feeders** represents 13% of the examination. Candidates should review feeder load calculations and equipment grounding. Understanding the relationship among services, feeders, and branch circuits can help connect several major sections of the exam.
-
-**Wiring Methods and Materials** also represents 13%. Preparation should include raceway installations, boxes and enclosures, flexible cords, cables, conductor installation, and other wiring-method requirements found throughout the National Electrical Code.
-
-**General Knowledge** represents 12%. This section includes electrical theory, general electrical load calculations, code definitions, and terminology. Ugly's Electrical References can be particularly useful during preparation for formulas and common electrical relationships, while the NEC should be used to reinforce code terminology and definitions.
-
-**Equipment and Devices** represents 8% and includes luminaires, receptacles, switches, appliances, and other electrical equipment. Candidates should understand both practical installation concepts and applicable code rules.
-
-**Special Occupancies, Equipment, and Conditions** represents 7%. Topics include swimming pools and similar installations, low-voltage circuits, alarm systems, and similar special conditions. Although this is the smallest percentage of the exam, it remains part of the overall score and should not be ignored.
-
-## Open Book Test
-
-The ICC G18 Residential Electrician examination is an **open-book test**. The approved references used for this preparation are:
-
-- **NFPA 70 - National Electrical Code, 2017 Edition**
-- **Ugly's Electrical References**
-
-The National Electrical Code is the primary code reference for the examination. Candidates should practice locating residential electrical requirements involving services, feeders, branch circuits, conductors, grounding and bonding, receptacles, GFCI and AFCI protection, raceways, boxes, wiring methods, luminaires, appliances, and special installations.
-
-Efficient NEC navigation requires more than knowing how to use the index. Candidates should develop familiarity with Article organization, definitions, tables, notes, exceptions, cross-references, and the relationship between general electrical rules and more specific requirements.
-
-Ugly's Electrical References supports preparation involving electrical theory, formulas, load calculations, conductor information, and common electrical relationships. Candidates should become familiar with where useful formulas and reference material are located so they can use the book efficiently when appropriate.
-
-With 60 questions and three hours available, candidates have an average of three minutes per question. That time must include reading the question, determining what it is asking, locating a reference when necessary, completing calculations, and selecting an answer. Spending excessive time on individual code searches can make pacing difficult.
-
-A strong open-book strategy combines knowledge and navigation. Candidates should answer familiar questions directly when they know the requirement and use the references when a precise code provision, table, or calculation needs confirmation.
-
-## Licensing Steps
-
-The ICC examination itself is a competency examination and is separate from any local authorization, registration, certificate, or employment requirement established by the jurisdiction where electrical work will be performed. Candidates pursuing residential electrical work in Reno should treat testing and local qualification as related but separate steps.
-
-1. **Identify the required electrical examination.** Confirm that the ICC Residential Electrician examination matches the residential electrical qualification being pursued.
-2. **Review local electrical requirements.** Determine which local qualification, certificate, registration, employment, or experience requirements apply to the work you intend to perform.
-3. **Prepare for the ICC G18 examination.** Study the 2017 National Electrical Code, Ugly's Electrical References, residential calculations, services, feeders, branch circuits, wiring methods, grounding, equipment, and special installations.
-4. **Use Live Virtual training.** Attend scheduled instructor-led sessions covering the major electrical subjects and exam references.
-5. **Complete Self Study preparation.** Reinforce live instruction through code navigation, calculations, technical review, and practice-oriented preparation.
-6. **Schedule the ICC examination.** ICC Contractor/Trades examinations are administered through Pearson VUE.
-7. **Take the Residential Electrician examination.** Apply the code-navigation, calculation, electrical theory, and time-management skills developed during preparation.
-8. **Complete applicable local requirements.** After satisfying the exam requirement, complete any additional steps required by the applicable local authority before performing regulated electrical work.
-
-Passing an ICC examination does not independently grant permission to perform regulated electrical work. Candidates should complete all applicable local requirements associated with the jurisdiction in which they intend to work.
-
-## State Requirements
-
-The Residential Electrician examination is part of the ICC National Contractor/Trades examination program. ICC provides the testing program, while electrical work authorization is determined by the applicable licensing or regulatory jurisdiction.
-
-The City of Reno requires qualifying electrical work performed within the city to comply with its electrical certification and supervision requirements. Candidates should understand that an ICC examination result and local authority to perform electrical work are distinct parts of the qualification process.
-
-Residential electrical candidates should also distinguish this examination from Nevada contractor licensing. A residential electrician examination addresses individual trade competency, while operating a contracting business may involve separate contractor licensing requirements depending on the work performed and the business arrangement.
-
-Because electrical qualification requirements can depend on the type of work, employer, jurisdiction, and role of the individual, candidates should make sure the G18 Residential Electrician examination corresponds to the credential or work authorization they are pursuing.
-
 ## Reference Books
 
 - **NFPA 70 - National Electrical Code, 2017 Edition**
@@ -141,46 +65,6 @@ The approved examination reference supports electrical theory, common formulas, 
 The National Electrical Code should be used continuously throughout preparation. Rather than reading the code from beginning to end, candidates can study by topic and practice locating relevant requirements repeatedly. For example, a branch-circuit study session can combine circuit calculations, conductor rules, receptacle requirements, GFCI and AFCI protection, and overcurrent protection.
 
 Ugly's Electrical References should be integrated into calculation practice. Candidates should become comfortable with formulas and electrical relationships, but they should also practice solving problems without excessive dependence on reference searches.
-
-## Test Information and Study Materials
-
-A productive study plan should reflect the weighting of the ICC G18 Residential Electrician examination. Branch Circuits and Conductors and Services and Service Equipment together make up nearly half of the exam content, making them high-priority areas.
-
-**Prioritize Branch Circuits and Conductors.** Review branch-circuit calculations, required outlets, GFCI and AFCI protection, overcurrent protection, equipment grounding, and conductor requirements.
-
-**Study Services and Service Equipment.** Practice residential service load calculations, service conductor requirements, service equipment provisions, grounding, and bonding.
-
-**Review Feeders.** Study feeder load calculations and equipment-grounding requirements while understanding how feeders relate to services and downstream branch circuits.
-
-**Practice Wiring Methods and Materials.** Review raceways, boxes, enclosures, flexible cords, cables, and other residential wiring methods. Practice finding these requirements efficiently in the NEC.
-
-**Strengthen General Knowledge.** Review electrical theory, definitions, terminology, and general load calculations. Use Ugly's Electrical References to support formula and calculation review.
-
-**Review Equipment and Devices.** Study luminaires, receptacles, switches, appliances, and other residential electrical equipment.
-
-**Prepare for Special Conditions.** Review swimming pools and similar installations, low-voltage circuits, alarms, and other special systems represented on the examination.
-
-**Practice under timed conditions.** Work through residential electrical questions while limiting the time spent on individual code searches. Timed practice can help develop the judgment needed to decide when a reference lookup is useful.
-
-**Combine Live Virtual and Self Study.** Use live instruction to establish structure and clarify important concepts, then reinforce the same material through independent code navigation, calculations, and practice-oriented review.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Residential Electrician candidates through organized study guidance, electrical trade-focused review, live virtual instruction, self-study preparation, practice-oriented learning, NEC navigation, electrical calculation review, and confidence-building study structure.
-
-Live Virtual training provides an instructor-led environment for working through important Residential Electrician subjects. Candidates can follow an organized training schedule instead of trying to determine independently which areas deserve the most preparation time.
-
-Self Study provides the repetition needed to turn instruction into usable exam knowledge. Candidates can revisit services, feeders, branch circuits, wiring methods, grounding, calculations, electrical theory, equipment, and special installations as often as needed.
-
-Reference-navigation preparation emphasizes practical use of the 2017 National Electrical Code. Candidates can develop familiarity with code organization while practicing targeted searches involving residential electrical requirements.
-
-Calculation preparation helps reinforce electrical theory and common residential load calculations. Ugly's Electrical References can support formula review while practice-oriented study helps candidates become more comfortable applying those formulas to exam questions.
-
-The combination of live training and independent preparation also makes it easier to identify weak subjects. A candidate who is comfortable with wiring methods but struggles with service calculations can devote more self-study time to calculations, while another candidate may concentrate on code navigation or grounding and bonding.
-
-Practice-oriented preparation helps candidates apply knowledge rather than simply read about electrical work. Missed questions can be reviewed by category so additional study is directed toward the subjects that need the most attention.
-
-By combining Live Virtual instruction, Self Study training, NEC navigation, electrical calculation review, residential trade preparation, and structured practice, Pass Your Nevada Contractor Exam provides a focused preparation path for candidates pursuing the Reno-area ICC Residential Electrician examination.
 
 ## Frequently Asked Questions
 
@@ -245,16 +129,6 @@ Combine electrical knowledge with efficient reference navigation. Practice servi
 ## More on frequently Asked Questions
 
 Use the Live Class Schedule link above to see the current Pass Your Nevada Contractor Exam live training schedule.
-
-## How does the Residential Electrician (ICC G18) exam work?
-
-The Residential Electrician (ICC G18) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- In Reno, the G17 and G18 exams need no pre-approval: you book them through ICC and send the score report to ESP.
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Residential Electrician (ICC G18) options
 

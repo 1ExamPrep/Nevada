@@ -95,16 +95,6 @@ Some states do require contractors to pass a separate “Business and Law Exam�
 
 *All products and company names are trademarksTM or registered ® trademarks and/or copyrights of their respective holders. Use of them does not imply any affiliation with or endorsement by the respective holders.*
 
-## How does the NASCLA Commercial General Building Contractor exam work?
-
-The NASCLA Commercial General Building Contractor license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Nevada accepts a passing NASCLA Commercial General Building score in place of the B trade exam; the CMS is still required.
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- Nevada accepts a passing NASCLA Commercial General Building exam in place of the B trade exam, and since March 2026 issues a B-7 Restricted License for jobs up to $7,000.
-
 ## Other NASCLA Commercial General Building Contractor options
 
 [**Online Exam Prep Course** Nevada NASCLA Commercial General Building Contractor - Onlin… $395](https://passyournevadacontractorexam.com/nascla-commercial-general-building/nevada-nascla-commercial-general-building-contractor-online-exam-prep-course/) · [**Book Package** Nevada NASCLA Examination for Commercial General Building Co… $2,199](https://passyournevadacontractorexam.com/nascla-commercial-general-building/nevada-nascla-examination-for-commercial-general-building-contractors-complete-book-set/) · [**Highlighted and Tabbed Books** Nevada NASCLA Commercial General Building Contractor Exam Co… $2,849](https://passyournevadacontractorexam.com/nascla-commercial-general-building/nevada-nascla-commercial-general-building-contractor-exam-complete-book-set-highlighted-and-tabbed/) · [**Books and Courses Rental** Nevada NASCLA Commercial General Building Contractor Exam Bo… $3,299](https://passyournevadacontractorexam.com/nascla-commercial-general-building/nevada-nascla-commercial-general-building-contractor-exam-book-rental/) · [**Ultimate Rental Package** Nevada NASCLA Commercial General Building Contractor Ultimat… $3,695](https://passyournevadacontractorexam.com/nascla-commercial-general-building/nevada-nascla-commercial-general-building-contractor-ultimate-exam-prep-rental-package/) [Compare every NASCLA Commercial General Building Contractor package →](https://passyournevadacontractorexam.com/nascla-commercial-general-building/) [Choose a different license →](https://passyournevadacontractorexam.com/)

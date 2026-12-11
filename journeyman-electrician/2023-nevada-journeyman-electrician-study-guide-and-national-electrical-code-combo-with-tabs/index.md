@@ -61,122 +61,10 @@ Whether you’re pursuing a Nevada journeyman qualification card through a local
 - **National Electrical Code (NEC) 2023 Paperback**
 - **NEC Tabs** to support faster lookups and better organization while you study
 
-## Exam Details
-
-Electrical licensing and journeyman credentialing in Nevada can be handled in different ways depending on what you’re trying to do and where you plan to work. Nevada also has local jurisdictions that require a journeyman credential for work performed within city limits. In many cases, Nevada journeyman-level testing and qualification is tied to a national exam format used to measure real-world code knowledge and installation judgment.
-
-One commonly used exam format for journeyman electrician testing is a code-heavy, computer-based multiple-choice exam designed around the NEC. A widely used national journeyman outline includes:
-
-- **80 multiple-choice questions**
-- **4-hour time limit**
-- **Code-centered content areas** such as services, feeders, branch circuits, wiring methods, equipment, motors, and special occupancies
-
-The structure tells you something important about how to study: you don’t win by reading the NEC passively. You win by practicing like the exam—working questions, locating the supporting code reference, and building speed through repetition.
-
-The combo is designed for that style of preparation. The study guide gives you practice-driven structure. The NEC 2023 book gives you the exact language and tables you need. The tabs make the book feel usable under time pressure, which is a major difference-maker when the clock is running.
-
-## Open Book Test
-
-Many journeyman electrician exams used for Nevada jurisdictions and national testing programs are **open book**. Open book does not mean easy—it means the exam rewards the candidate who can navigate efficiently.
-
-An open-book exam rewards three habits:
-
-- **Go to the right destination quickly** (chapter → article → section → exception/table)
-- **Confirm details accurately** (especially exceptions, table notes, and conditions of use)
-- **Keep moving** so you don’t get stuck and lose time for the rest of the test
-
-This is exactly why the **NEC tabs** are included. Tabs help you create consistent “routes” to the places you visit repeatedly while studying—services, grounding and bonding, branch circuits, wiring methods, motors, special occupancies, and more. The more consistent your routes become, the less mental energy you waste searching, and the more focus you have for solving the problem correctly.
-
-Use your tabbed NEC like you’ll use it on exam day:
-
-1. **Identify the keywords** in the question (service, feeder, branch circuit, raceway, conductor, bonding, motor, etc.).
-2. **Pick the code path** before opening the book (don’t “hunt” your way to an answer).
-3. **Check exceptions and tables** every time the question smells like an exception trap.
-4. **Verify the final step** (table column, ambient temperature, conductor type, correction factors, or required protection).
-5. **Answer and move**—flag anything time-consuming and come back later.
-
-## Licensing Steps
-
-Nevada electricians often follow a journeyman pathway that includes documented experience and passing a recognized exam used by their jurisdiction. Your exact steps can vary depending on where you’re working, but the overall progression is typically consistent:
-
-1. **Choose your jurisdiction path.** Determine whether you need a local journeyman card, a Nevada qualifications card, or another credential required by your employer or municipality.
-2. **Build qualifying experience.** Accumulate supervised work hours in electrical installation, alteration, repair, and code-compliant practices.
-3. **Prepare documentation.** Many programs require proof of training and work history before issuing a credential.
-4. **Schedule and take the exam.** Many Nevada-related journeyman exams are computer-based and administered through a testing provider.
-5. **Submit passing results and complete the credential step.** Depending on your jurisdiction, this may include an application, fee, and card issuance process.
-6. **Maintain your credential.** Some programs include renewal and continuing education expectations.
-
-The combo supports the step that usually determines the outcome: passing the exam by building NEC navigation speed, calculation consistency, and test-day pacing.
-
-## State Requirements
-
-Nevada’s electrical credentialing can be split between state-level contractor licensing and local or jurisdiction-based journeyman requirements. For example, some municipalities require a journeyman credential to perform certain electrical work within city limits, and Nevada also has an electrical qualifications card program used by jurisdictions and employers for competent jobsite supervision.
-
-Because these requirements vary by location and role, the smartest preparation focuses on the part that stays consistent across Nevada: **NEC application**. When you can confidently navigate the Code, you’re better prepared for:
-
-- Journeyman-level exam questions based on NEC rules and tables
-- Inspection-driven installation decisions
-- Troubleshooting and correction work tied to code compliance
-- Supervisory responsibilities where accurate code calls matter
-
-The product is built around the **2023 NEC**, which supports modern code expectations and the kind of up-to-date reference skills electricians need on today’s jobsites.
-
 ## Reference Books
 
 - **Included Book:** National Electrical Code (NEC) 2023 Paperback with Tabs
 The NEC is the backbone of code-based electrical testing and day-to-day code compliance. Tabs help you organize key chapters and articles so you can find rules, exceptions, and tables faster during practice and exam-style questions.
-
-## Test Information and Study Materials
-
-The combo is built to help you improve in the two areas that matter most on code-based journeyman exams:
-
-- **Accuracy:** selecting the correct NEC rule (not a close one)
-- **Speed:** locating that rule quickly and confirming the details
-
-**What the study guide helps you train:**
-
-- **NEC interpretation** (how exam questions point you toward the correct article, section, or exception)
-- **Calculation setup** (so the steps are clean and the answer is defensible)
-- **Trade judgment** (how code rules apply to real installation scenarios)
-- **Time management** (learning when to confirm, when to move on, and how to finish strong)
-
-**What the tabbed NEC helps you train:**
-
-- **Faster lookups** so you stop wasting minutes searching for where content lives
-- **Repeatable navigation routes** so every practice session builds the same skill
-- **Better consistency** when checking exceptions, fine print, and table notes
-
-**Topics commonly emphasized in journeyman-style testing:**
-
-- **General knowledge** and common code definitions
-- **Services and service equipment** including grounding and bonding fundamentals
-- **Feeders, branch circuits, and conductors** including required protection and sizing concepts
-- **Wiring methods and materials** such as raceways, boxes, and installation rules
-- **Equipment and devices** including utilization equipment and controls
-- **Motors and generators** and common NEC navigation for motor-related requirements
-- **Special occupancies, equipment, and conditions** where exceptions and special rules matter
-
-You don’t need a complicated plan to improve. You need a plan you’ll actually follow—especially if you’re working full-time. Here’s a realistic routine many candidates use with this combo:
-
-1. **Warm up with a short mixed set.** Do 10–20 questions to get focused and identify slow areas.
-2. **Verify every answer in the NEC.** Even correct answers should be confirmed; that’s how lookup speed is built.
-3. **Track your slow zones.** Write down where you lose time (tables, exceptions, grounding, conductor sizing, reading speed).
-4. **Turn slow zones into drills.** Do short topic-focused sets until the lookup becomes automatic.
-5. **Add timed sessions weekly.** Timed practice builds pacing and reduces test-day stress.
-
-Over time, the NEC stops feeling like a giant book and starts feeling like a familiar tool—one you can use confidently when it counts.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports electrician candidates with a preparation style that stays practical: organized guidance, trade-focused review, and practice that trains performance—not just memory. The goal is to help you show up ready to work the Code efficiently.
-
-- **Organized study guidance:** A clear structure that keeps your prep focused and consistent.
-- **Trade-focused review:** Reinforces NEC use and real installation decision-making.
-- **Practice-oriented preparation:** Builds accuracy and confidence through repetition and exam-style questions.
-- **Reference navigation support:** Helps you develop faster lookup routes using a tabbed NEC.
-- **Confidence-building structure:** Timed practice and consistent verification reduce second-guessing under pressure.
-
-The combo is built for real schedules and real outcomes: better code navigation, stronger accuracy, and a steadier exam pace.
 
 ## FAQ
 
@@ -211,17 +99,6 @@ No. Results depend on your experience, preparation, and the specific rules of yo
 ### How should I study if I’m short on time?
 
 Use shorter daily practice sessions, verify every answer in the NEC, and add timed sets each week. Focus on the areas that slow you down most—tables, exceptions, grounding/bonding, conductor sizing, and wiring methods.
-
-## How does the Journeyman Electrician (ICC G17) exam work?
-
-The Journeyman Electrician (ICC G17) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- The ICC G17 Journeyman Electrician exam has 80 questions in 4 hours and is open book with the NEC.
-- The ID card is valid for 3 years and renews with continuing education from an approved provider.
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Journeyman Electrician (ICC G17) options
 

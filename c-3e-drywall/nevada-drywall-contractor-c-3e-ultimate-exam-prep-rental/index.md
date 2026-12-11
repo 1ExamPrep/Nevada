@@ -61,78 +61,6 @@ The Ultimate package includes **1 year of course access**, allowing candidates t
 - **Application Service:** Included with this package.
 - **Package Price:** $1,410 plus a refundable $300 book deposit, for a total initial payment of $1,710.
 
-## Exam Details
-
-The Nevada C-3E Drywall trade examination is administered through the Nevada contractor licensing examination process after an applicant has met the applicable eligibility requirements established by the Nevada State Contractors Board.
-
-Candidates should prepare for technical subjects involving drywall installation, finishing, materials, gypsum wallboard systems, sheathing, acoustical tile, nonstructural metal framing, ceilings, and applicable building-code provisions.
-
-Drywall installation preparation should include wallboard layout, cutting, fastening, attachment methods, walls, ceilings, openings, panel placement, sheathing, and coordination with supporting framing systems. Candidates should understand both how materials are installed and why particular installation methods are used.
-
-Taping and finishing preparation should include joint treatment, tapes, compounds, corner treatment, finishing sequences, surface preparation, and procedures used to create completed gypsum wallboard surfaces.
-
-The C-3E scope also includes acoustical tile and sheet-metal studs used for ceilings and nonstructural partitioning. Candidates should therefore review ceiling systems, nonstructural metal framing, related accessories, and the relationship between framing and gypsum assemblies.
-
-The International Building Code, 2018 supports the code-based portion of C-3E preparation. Candidates should develop familiarity with the organization of the code, including the index, numbered sections, definitions, tables, exceptions, and cross-references.
-
-Nevada contractor applicants generally must also satisfy the Contractor Management Survey Business and Law requirement unless an applicable waiver applies. The included Construction Business and Law Manual for Nevada supports preparation for contractor management subjects separately from the drywall trade material.
-
-## Open Book Test
-
-The Nevada C-3E Drywall trade examination permits specific approved code references in the examination room. The International Building Code, 2018 is the exam-room-approved technical reference included with this package.
-
-The approved technical reference included for exam-room use is:
-
-- **International Building Code, 2018**
-
-The International Building Code should be used throughout preparation rather than introduced immediately before test day. Candidates should practice locating provisions involving gypsum board, interior construction, fire-resistance-related assemblies, materials, and other requirements that can apply to drywall systems.
-
-Efficient navigation is an important open-book testing skill. Candidates should become familiar with the structure of the IBC so they can identify a likely section or chapter before beginning a detailed search.
-
-The following included books are study references and are **not allowed into the C-3E trade examination:**
-
-- **Carpentry and Building Construction, 2016**
-- **Gypsum Construction Handbook, 7th Edition**
-
-The books should be used during preparation to strengthen practical drywall knowledge. Candidates can use them to study construction fundamentals, framing relationships, gypsum products, installation methods, fastening, finishing, ceilings, assemblies, accessories, and related technical concepts.
-
-Because these books are not available during the trade exam, candidates should work toward understanding the material rather than relying on the ability to look up every answer. A productive study plan combines strong trade knowledge with efficient navigation of the approved International Building Code.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the C-3E Drywall classification. Applicants must complete the applicable experience, application, examination, financial, background, and final licensing requirements before a contractor license can be issued.
-
-1. **Confirm the C-3E classification.** Make sure the Nevada Drywall subclassification matches the type of work the business intends to perform.
-2. **Identify the qualifying individual.** Designate the person who will satisfy the applicable C-3E trade qualification requirements.
-3. **Document qualifying experience.** Prepare acceptable records showing drywall-related work experience in the requested classification.
-4. **Prepare the contractor license application.** Gather the required business, qualifying-party, experience, financial, and supporting information.
-5. **Submit the Nevada contractor application.** Provide the required materials to the Nevada State Contractors Board for review.
-6. **Complete applicable background requirements.** Follow the fingerprint and background procedures required during the Nevada contractor licensing process.
-7. **Provide applicable financial information.** Nevada evaluates financial responsibility as part of the licensing process.
-8. **Receive examination eligibility.** Qualified applicants may proceed with required examinations after the Board completes the applicable review.
-9. **Prepare for the C-3E trade examination.** Review drywall installation, finishing, gypsum systems, acoustical tile, ceilings, nonstructural framing, and IBC navigation.
-10. **Prepare for Business and Law.** Use the Construction Business and Law Manual for Nevada for contractor management preparation.
-11. **Complete required examinations.** Satisfy the applicable trade and management qualification requirements unless an approved waiver applies.
-12. **Complete final licensing requirements.** Address applicable bonding, financial, and remaining Board requirements before license issuance.
-
-Application Service is included with this Ultimate package to support candidates with organizing the Nevada contractor licensing application while they focus on trade and Business and Law preparation.
-
-## State Requirements
-
-The Nevada C-3E Drywall subclassification covers installation, taping, and finishing of drywall, panels, and assemblies of gypsum wallboard and sheathing. It also includes acoustical tile and sheet-metal studs used for ceilings and nonstructural partitioning.
-
-The C-3E classification is limited to the authorized drywall scope. Candidates should understand the classification boundaries and should not treat the license as unrestricted authority for structural work or unrelated specialty trades.
-
-For the standard Nevada contractor licensing pathway, the trade qualifying individual generally must demonstrate at least four years of qualifying experience as a journeyman, foreman, supervising employee, or contractor in the specific classification requested.
-
-The qualifying experience generally must have been obtained within the 15 years preceding the application. Experience documentation should clearly describe the work performed and demonstrate that it relates to the C-3E Drywall classification.
-
-Nevada contractor licensing also includes financial responsibility, background requirements, applicable contractor bonding, and other licensing conditions that are separate from passing the trade examination.
-
-Applicants generally must satisfy both a trade qualification and a management qualification unless an applicable waiver applies. One individual may serve as both the Management Qualified Individual and Trade Qualified Individual when qualified, or separate individuals may fill the two roles.
-
-The Ultimate package supports the exam and licensing side of this process with 1 year of course access, Application Service, highlighted and tabbed rental books, and Nevada Business and Law preparation.
-
 ## Reference Books
 
 - **International Building Code, 2018Included Book:** Highlighted and tabbed rental code reference supporting preparation involving gypsum board, interior construction, materials, assemblies, fire-resistance-related provisions, and other building-code requirements relevant to drywall work. This is the exam-room-approved technical reference included with the package.
@@ -150,50 +78,6 @@ International Building Code, 2018 is the technical reference included with the U
 **Carpentry and Building Construction, 2016** and the **Gypsum Construction Handbook, 7th Edition** are included study references but are not allowed into the C-3E trade examination.
 
 **Please allow up to 15 business days for Ultimate book package orders.**
-
-## Test Information and Study Materials
-
-The Ultimate package includes **1 year of course access**, giving candidates time to work through drywall trade preparation, International Building Code navigation, practice-oriented review, and Nevada contractor Business and Law subjects.
-
-**Start with drywall installation.** Review board handling, layout, cutting, fastening, attachment, walls, ceilings, openings, and sheathing. Understand the relationship between gypsum products and supporting construction.
-
-**Study taping and finishing.** Review tapes, joint compounds, corner treatments, surface preparation, finishing sequences, and procedures used to produce a completed drywall surface.
-
-**Review gypsum materials and assemblies.** Become familiar with different gypsum panel products, sheathing, accessories, ceilings, and assemblies used in drywall construction.
-
-**Study acoustical tile and nonstructural metal framing.** The subjects are part of the C-3E scope and should be included in a complete preparation plan.
-
-**Practice International Building Code navigation.** Use the IBC regularly during study sessions so chapter locations, definitions, tables, sections, and cross-references become more familiar.
-
-**Use Carpentry and Building Construction for construction context.** Review framing, walls, ceilings, layout, and general building relationships that influence drywall work.
-
-**Use the Gypsum Construction Handbook for focused trade study.** Review gypsum systems, materials, attachment, installation, finishing, ceilings, assemblies, and accessories. Because the book is not allowed into the examination, use repeated study to strengthen recall.
-
-**Prepare for Business and Law separately.** Use the Construction Business and Law Manual for Nevada to study contractor management subjects independently from technical drywall material.
-
-**Review missed questions by category.** Practice-oriented preparation is most useful when incorrect answers lead to focused review. If several missed questions involve finishing, materials, or code navigation, devote additional study time to that subject.
-
-**Develop a consistent study routine.** One year of course access allows candidates to revisit difficult topics and build familiarity over time rather than relying on last-minute preparation.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada C-3E Drywall Contractor candidates through organized study guidance, drywall-focused trade review, practice-oriented preparation, approved reference navigation, Nevada Business and Law study, and Application Service.
-
-The highlighted and tabbed rental books provide an organized technical and business study library. Candidates can work through the International Building Code, construction fundamentals, gypsum-specific material, and Nevada contractor management content throughout their preparation.
-
-With 1 year of course access, candidates can revisit difficult subjects, repeat practice-oriented review, improve code-navigation skills, and build a study schedule around their individual strengths and weaker areas.
-
-Trade-focused preparation organizes the drywall material into practical categories such as installation, taping and finishing, materials, assemblies, sheathing, ceilings, acoustical tile, and nonstructural metal framing.
-
-Reference-navigation preparation focuses on the International Building Code because it is the exam-room-approved technical reference included with the package. Becoming familiar with the book before testing can help candidates approach code questions with a more organized search strategy.
-
-Carpentry and Building Construction helps reinforce broader construction relationships, while the Gypsum Construction Handbook provides focused drywall and gypsum study. Because these references are not allowed into the examination, they are used to strengthen knowledge that must be understood before test day.
-
-The Construction Business and Law Manual for Nevada supports preparation for contractor management subjects and helps candidates keep Business and Law review separate from technical drywall study.
-
-Application Service is included to support organization of the Nevada contractor licensing application process while candidates prepare for the C-3E trade and management requirements.
-
-By combining highlighted and tabbed rental books, 1 year of course access, Application Service, drywall-focused technical preparation, practice-oriented study, International Building Code navigation, and Nevada Business and Law review, Pass Your Nevada Contractor Exam provides a comprehensive preparation structure for professionals pursuing the Nevada C-3E Drywall Contractor license.
 
 ## FAQ Section
 
@@ -258,15 +142,6 @@ The International Building Code is the exam-room-approved technical reference in
 ### Does passing the C-3E exam automatically issue a Nevada contractor license?
 
 No. Examination completion is one part of the Nevada contractor licensing process. Applicants must also satisfy the applicable experience, application, financial, background, bonding, and other licensing requirements.
-
-## How does the Drywall Contractor (C-3E) exam work?
-
-The Drywall Contractor (C-3E) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Drywall Contractor (C-3E) options
 

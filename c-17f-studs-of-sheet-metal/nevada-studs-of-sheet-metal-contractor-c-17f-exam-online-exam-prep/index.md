@@ -56,88 +56,6 @@ The **Construction Business and Law Manual for Nevada** is included to support p
 
 Online exam prep gives candidates a structured way to separate the technical material into manageable areas. Because Metal Framing Installation represents most of the examination, candidates can devote the majority of their preparation to framing while continuing to practice code navigation and Nevada Business and Law material.
 
-## Exam Details
-
-The Nevada C-17F Studs of Sheet Metal trade examination is administered through PSI for eligible candidates pursuing the classification through the Nevada State Contractors Board.
-
-- **Exam:** Nevada C-17F Studs of Sheet Metal
-- **Number of Questions:** 20
-- **Time Allowed:** 1 hour
-- **Minimum Passing Score:** 14 correct answers
-- **Testing Provider:** PSI
-
-The examination is divided into two primary content areas:
-
-- **Code Requirements:** 4 questions
-- **Metal Framing Installation:** 16 questions
-
-**Metal Framing Installation** is the dominant portion of the C-17F examination, accounting for 16 of the 20 questions. Candidates should devote most of their technical study time to understanding metal framing systems and practical installation methods.
-
-Preparation should include identifying studs and tracks, understanding framing layouts, coordinating framing around openings, maintaining alignment, working with ceiling framing and nonstructural partitions, and recognizing how framing interacts with gypsum products and other building components.
-
-Candidates should also develop familiarity with general construction terminology. Questions may require more than simple recall of component names. Understanding how framing members work together as part of a complete assembly can make it easier to interpret practical trade questions.
-
-**Code Requirements** account for four questions. Although this is the smaller exam category, these questions should not be overlooked. The International Building Code, 2018 is the approved exam-room reference, so candidates should practice locating relevant provisions before test day.
-
-The examination allows one hour for 20 questions, giving candidates an average of approximately three minutes per question. A productive test strategy combines direct trade knowledge with selective code lookups. Candidates who try to search for every answer can quickly lose valuable time.
-
-## Open Book Test
-
-The Nevada C-17F Studs of Sheet Metal examination is an **open-book test**. The approved exam-room reference used for this preparation is:
-
-- **International Building Code, 2018**
-
-Candidates should use the IBC regularly throughout preparation. The goal is not to memorize the entire code but to understand its organization well enough to locate relevant requirements when needed.
-
-Effective reference navigation begins with recognizing what a question is asking. Candidates should identify the general subject, determine where that subject is likely to appear in the IBC, and locate the applicable provision without unnecessary searching.
-
-The open-book format does not eliminate the need for technical knowledge. Metal Framing Installation represents most of the examination, so candidates should be ready to answer many questions from their understanding of the trade rather than relying entirely on the code book.
-
-The following technical study references are **not allowed into the C-17F trade examination:**
-
-- **Carpentry and Building Construction, 2016**
-- **Gypsum Construction Handbook, 7th edition**
-
-The books should be used before test day to strengthen framing knowledge and understanding of complete building assemblies. Because they cannot be taken into the examination, important concepts should be learned for recall.
-
-Carpentry and Building Construction supports broader preparation involving layouts, measurements, construction sequencing, building components, framing relationships, and general construction principles.
-
-The Gypsum Construction Handbook supports preparation involving gypsum wall systems, ceilings, partitions, framing relationships, and the way metal studs function within completed assemblies.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the C-17F Studs of Sheet Metal subclassification. Passing the trade examination is one part of the overall Nevada contractor licensing process.
-
-1. **Confirm the C-17F classification.** Determine that Studs of Sheet Metal matches the contracting work the business intends to perform.
-2. **Identify the Trade Qualified Individual.** Designate the person who will establish the applicable experience and technical qualification.
-3. **Document qualifying experience.** Prepare records demonstrating relevant experience in sheet metal stud framing and related work.
-4. **Prepare the Nevada contractor license application.** Organize the required business information, qualifier information, experience documentation, and supporting materials.
-5. **Submit the application.** The Nevada State Contractors Board reviews the applicant's qualifications before examination eligibility is established.
-6. **Complete applicable background requirements.** Follow required fingerprint and background procedures associated with Nevada contractor licensing.
-7. **Address financial responsibility.** Provide applicable financial information required during the licensing process.
-8. **Receive examination eligibility.** Eligible candidates can proceed with required testing after authorization.
-9. **Schedule the C-17F examination through PSI.** Arrange the Studs of Sheet Metal trade examination after eligibility is established.
-10. **Prepare for the technical examination.** Study metal framing installation, code requirements, framing fundamentals, gypsum construction, and IBC navigation.
-11. **Prepare for Nevada Business and Law.** Use the included Construction Business and Law Manual for Nevada to prepare for the applicable Contractor Management Survey requirement.
-12. **Complete applicable examinations.** Meet the required trade and management examination requirements unless an applicable waiver is approved.
-13. **Complete remaining licensing requirements.** Address applicable financial responsibility, contractor bonding, background procedures, and other Nevada State Contractors Board requirements.
-
-## State Requirements
-
-The Nevada C-17F Studs of Sheet Metal subclassification authorizes the erection and installation of studs made of sheet metal for framing ceilings and nonstructural partitioning walls.
-
-The classification is specific to sheet metal stud framing used for these applications. Candidates should understand the classification scope when preparing for licensing and when determining whether C-17F corresponds with the work their contracting business intends to perform.
-
-For the standard Nevada contractor licensing pathway, the Trade Qualified Individual generally must have at least four years of qualifying experience within the 15 years immediately preceding the filing of the application.
-
-Qualifying experience should relate to the classification requested and demonstrate practical involvement in the trade. Applicants should maintain organized records describing the work performed, responsibilities held, and the period during which the experience was obtained.
-
-Nevada contractor licensing also includes management qualification. Applicants generally must satisfy the applicable Contractor Management Survey and Business and Law requirements unless an authorized waiver applies.
-
-The Construction Business and Law Manual for Nevada supports preparation for the management side of contractor licensing and should be studied separately from the technical C-17F trade material.
-
-Financial responsibility review, contractor bonding, background procedures, and other licensing conditions are separate from the trade examination. Passing the C-17F exam alone does not complete the Nevada contractor licensing process.
-
 ## Reference Books
 
 - **International Building Code, 2018**
@@ -148,52 +66,6 @@ The study reference supports framing principles, construction layouts, measureme
 The study reference supports gypsum wall systems, ceilings, partitions, metal framing relationships, installation practices, and related assemblies. This book is not allowed into the C-17F trade examination.
 - **Construction Business and Law Manual for Nevada**
 The included business reference supports preparation for Nevada Contractor Management Survey and Business and Law requirements associated with contractor licensing.
-
-## Test Information and Study Materials
-
-A productive Nevada C-17F study plan should reflect the weighting of the examination. With 16 of the 20 questions devoted to Metal Framing Installation, most technical study time should be directed toward framing knowledge.
-
-**Prioritize metal framing installation.** Review sheet metal studs, tracks, layouts, alignment, connections, openings, ceiling framing, partition walls, and practical installation methods.
-
-**Understand the C-17F scope.** The classification focuses on sheet metal studs used to frame ceilings and nonstructural partitioning walls. Connecting exam preparation directly to this scope can help candidates stay focused on relevant trade concepts.
-
-**Understand complete assemblies.** Metal framing is part of larger systems. Study how studs and tracks interact with gypsum products, openings, ceiling systems, partitions, and adjoining construction.
-
-**Strengthen general framing knowledge.** Carpentry and Building Construction can reinforce measurements, layouts, framing terminology, construction sequencing, and general building relationships that support C-17F preparation.
-
-**Study gypsum construction.** The Gypsum Construction Handbook can help candidates understand wall assemblies, ceilings, partitions, and the relationship between gypsum materials and metal framing.
-
-**Practice IBC navigation.** Code Requirements represent four examination questions. Candidates should practice finding applicable provisions in the International Building Code under timed conditions.
-
-**Study non-approved references for recall.** Carpentry and Building Construction and the Gypsum Construction Handbook cannot be used in the trade examination. Important information from these references should be understood before test day.
-
-**Use timed practice.** The exam allows one hour for 20 questions. Timed exercises can help candidates build a comfortable pace and decide when a code lookup is necessary.
-
-**Review missed questions by topic.** If mistakes involve framing installation, focus additional study on components, layouts, or installation methods. If mistakes involve code-related material, spend more time practicing IBC navigation.
-
-**Connect preparation to field experience.** Candidates with hands-on framing experience can reinforce study by relating questions to actual layouts, wall assemblies, ceiling framing, openings, measurements, and installation sequences encountered in the field.
-
-**Prepare for Business and Law separately.** The Construction Business and Law Manual for Nevada supports management exam preparation and should be studied alongside, but separately from, the C-17F technical exam material.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada C-17F Studs of Sheet Metal Contractor candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, construction review, Nevada Business and Law preparation, and confidence-building study structure.
-
-The online format helps candidates divide the C-17F exam into its major subject areas and direct study time where it matters most. Because Metal Framing Installation represents most of the examination, candidates can emphasize framing while continuing to review code requirements.
-
-Trade-focused preparation helps connect construction terminology with practical installation. Understanding how studs, tracks, openings, ceilings, partitions, and gypsum assemblies work together provides a stronger foundation than memorizing isolated answers.
-
-Practice-oriented preparation can help identify weak areas before test day. A candidate may have strong hands-on framing experience but need more code-navigation practice, while another may need additional review of gypsum systems, layouts, measurements, or construction terminology.
-
-Reference-navigation preparation centers on the International Building Code because it is the approved exam-room reference for the C-17F examination. Repeated navigation practice can help candidates become more comfortable locating specific code requirements within the time available.
-
-The study-only references provide additional technical context. Carpentry and Building Construction reinforces broad framing and construction fundamentals, while the Gypsum Construction Handbook helps candidates understand how metal framing works within wall, ceiling, and partition assemblies.
-
-The Construction Business and Law Manual for Nevada supports the management side of the contractor licensing process and complements technical trade preparation.
-
-Online preparation also allows candidates to revisit difficult subjects repeatedly. Someone comfortable with metal framing installation may spend more time on the IBC, while another candidate may need additional practice with layouts, component relationships, gypsum construction, or code requirements.
-
-By combining organized online study, metal framing review, IBC navigation, gypsum construction preparation, framing fundamentals, practice-oriented learning, and Nevada Business and Law study, Pass Your Nevada Contractor Exam provides a structured approach for professionals preparing for the Nevada C-17F Studs of Sheet Metal Contractor examination.
 
 ## Frequently Asked Questions
 
@@ -262,15 +134,6 @@ No. Passing the trade exam is one part of the licensing process. Applicants must
 ### How does online exam prep help with the Nevada C-17F exam?
 
 Online exam prep helps candidates organize preparation around metal framing installation and code requirements, practice IBC navigation, review gypsum and construction concepts, identify weak areas, and develop a more structured study routine.
-
-## How does the Studs of Sheet Metal Contractor (C-17F) exam work?
-
-The Studs of Sheet Metal Contractor (C-17F) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Studs of Sheet Metal Contractor (C-17F) options
 

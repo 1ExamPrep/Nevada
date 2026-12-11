@@ -65,56 +65,6 @@ Whether you’re an experienced apprentice stepping into journeyman testing for 
 
 This is a “complete prep” setup because it covers the major ways electricians are tested: NEC lookups, timed practice exams, calculations-focused work, and simulated exam practice that builds your comfort with exam flow.
 
-## Exam Details
-
-Journeyman electrician exams commonly mix two testing styles:
-
-- **Open-book (code book) questions:** questions where you’re expected to locate the correct NEC rule, table, definition, or exception and apply it to the scenario.
-- **No-book questions:** questions that test your working knowledge without relying on a code lookup in the moment (often focused on fundamentals, safety awareness, theory, practical installation knowledge, and common calculations).
-
-Your **2023 Journeyman Electrician Study Guide** is designed to prepare you for both styles. It includes **12 open book tests** and **2 final closed (“no book”) exams**, plus an introduction dedicated to your state exam. The goal is to build both sides of readiness: the ability to navigate the NEC quickly and the ability to answer confidently when the question isn’t solved by flipping pages.
-
-The package also supports popular exam constraints such as timed testing and multiple-question formats by emphasizing practice sets that force you to locate answers within a time limit. That is one of the most effective ways to study the NEC for real test conditions—because it trains you to identify the topic quickly, find the right code location, and confirm the exact requirement without getting trapped in long searches.
-
-## Open Book Test
-
-You indicated your Georgia journeyman electrician exam is **open book**. In an open-book electrical exam environment, the NEC is not just a reference—it’s a tool you must use efficiently. Open book does not mean “easy.” It means you’re expected to:
-
-- **Recognize the code topic fast:** wiring methods, conductor sizing, overcurrent protection, grounding and bonding, box fill, raceways, motors, service calculations, special occupancies, and more.
-- **Choose the fastest path to the answer:** sometimes that’s the index, sometimes it’s a chapter/article you already recognize, and sometimes it’s a table or definition.
-- **Read precisely:** many missed questions happen because the test-taker stops reading before exceptions, notes, table footnotes, or specific conditions that change the correct answer.
-
-This is where your **National Electrical Code 2023 Paperback with Tabs** becomes a major advantage. Tabs reduce friction and help you jump to the right NEC “neighborhood” quickly. They don’t replace the index—and they don’t replace understanding—but they can save valuable minutes by shortening the time it takes to get to the correct article area during timed practice and on exam day.
-
-To get the most out of an open-book format, use this repeatable workflow while you study:
-
-- **Step 1: Identify the keyword.** Translate the question into a code-search term (example: “box fill,” “ampacity,” “conduit fill,” “GFCI,” “bonding jumper,” “service sizing”).
-- **Step 2: Find the location.** Use the index first if you’re unsure, or use tabs when you already recognize the article area.
-- **Step 3: Confirm the rule.** Read the full requirement and scan for exceptions or conditions.
-- **Step 4: Apply it to the scenario.** Make sure the situation in the question matches the conditions in the code section.
-- **Step 5: Move on.** Don’t overthink once you’ve confirmed the rule.
-
-The practice materials in this package are designed to train that process until it feels automatic.
-
-## Licensing Steps
-
-Journeyman electrician licensing and testing requirements can vary across Georgia depending on the local jurisdiction (city/county) and the authority administering the license. A typical journeyman pathway often follows these general steps:
-
-1. **Confirm your local requirements:** verify the journeyman classification, eligibility expectations, and exam pathway required where you intend to work.
-2. **Submit your application:** complete the required registration or application steps for testing.
-3. **Schedule the exam:** choose a testing date once you are eligible and ready.
-4. **Prepare with the correct code year:** align your final review to the NEC edition used for your exam.
-5. **Take the exam:** follow exam-day reference rules and testing procedures.
-6. **Complete any post-exam licensing steps:** follow instructions for license issuance after passing.
-
-The package supports the study and exam-readiness portion of that process by giving you a structured preparation plan, practice exams, and the NEC reference with tabs for faster navigation.
-
-## State Requirements
-
-Georgia electrician licensing rules can be jurisdiction-dependent, so the most important “state requirement” for your study plan is to ensure your exam is aligned to the correct code edition and exam format used by your licensing authority. This package is built around the **2023 NEC** and includes study materials that prepare you for both open-book (code-based) questions and no-book questions.
-
-If your local exam references the 2023 NEC, this package provides a strong, consistent foundation for code navigation, timed test practice, and calculation proficiency. The study guide’s state-focused introduction is designed to help you prepare with your local exam context in mind while keeping your study anchored to NEC-based reasoning and exam-style execution.
-
 ## Reference Books
 
 - **National Electrical Code 2023 Paperback with Tabs**
@@ -123,50 +73,6 @@ If your local exam references the 2023 NEC, this package provides a strong, cons
  A workbook-style study aid designed to prepare you for open-book code questions and no-book questions. Includes **12 open book tests** and **2 final closed (“no book”) exams**, plus an introduction dedicated to your state exam.
 - **Electrician's Practice Calculations Exams 2023ISBN:** 979-8377459255
  A calculations-focused self-study exam prep book based on the 2023 NEC with **10 practice calculations exams** (25 questions each) and a **final exam of 100 questions**.
-
-## Test Information and Study Materials
-
-The package is designed to help you prepare like a professional: read carefully, solve efficiently, and verify answers the same way you would on a real job—by using the NEC correctly and applying solid electrical reasoning.
-
-**How to use the four publications together:**
-
-- **Use the NEC with tabs as your daily reference tool.** Don’t save code navigation for the final week. The more often you practice locating information, the more confident you’ll become.
-- **Use the Study Guide for timed open-book practice.** The 12 open-book tests are designed to train you to locate answers inside the NEC under time pressure.
-- **Use the “no book” exams to identify weak fundamentals.** If a question can’t be solved by flipping to the code, it usually points to a fundamentals gap (theory, safety reasoning, practical installation concepts, or common calculations).
-- **Use the Calculations Exams book for repetition and accuracy.** Calculations improve with practice—especially under a timer. Repetition helps you avoid small errors that turn correct reasoning into the wrong answer.
-- **Use the Online Test Success Kit for simulated exam experience.** Simulated tests help you build pacing, reduce anxiety, and become familiar with what exam pressure feels like before test day.
-
-**Online Journeyman Electrician Test Success Kit includes:**
-
-- **12 Open Book Practice Exams with Answers**
-- **2 Complete Final Exams with Answers & Analysis**
-- **Helpful Tips to Pass the Test**
-- **Simulated Exams** to give you the experience you need to perform under time limits
-- **A downloadable copy** of all the material in the 2023 Journeyman Electrician Study Guide
-
-**Practical study routine that works:**
-
-- **Build your NEC “map.”** Spend time learning where key concepts live. The goal is to recognize the code neighborhood immediately when you read a question.
-- **Train the index.** Tabs help you jump fast, but the index is often the quickest path when a question uses trade language instead of NEC headings.
-- **Do timed practice early.** Timed practice is what turns knowledge into performance. Start short, then build up.
-- **Review missed questions with purpose.** When you miss a question, don’t just mark the right answer—locate the NEC section and write down why the rule applies.
-- **Keep calculations sharp.** Do calculation sets regularly so you stay comfortable with multi-step problems under time pressure.
-
-## More on test Information and Study Materials
-
-When you study this way, you’re not just learning electrical information—you’re learning how to take the exam.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports electrician candidates by providing organized, practice-driven preparation that matches how journeyman exams are actually taken. Instead of relying on scattered resources, you prepare with a structured system that emphasizes the skills that move the needle most: NEC navigation, timed performance, calculation accuracy, and confident decision-making.
-
-- **Organized study guidance:** A clear way to prepare without wasting time wondering what to study next.
-- **Trade-focused review:** Practice that keeps your learning grounded in real electrical decision-making and code application.
-- **Practice-oriented preparation:** Multiple practice exam sets (open-book and no-book) that train pacing and accuracy.
-- **Reference navigation support:** Tabs and code-based practice help you find answers faster in the NEC.
-- **Confidence-building structure:** Simulated exam experience and consistent repetition reduce anxiety and improve performance.
-
-The goal is not to overwhelm you with information. The goal is to give you a system you can follow—so you build skill steadily and walk into exam day prepared.
 
 ## FAQ
 
@@ -201,17 +107,6 @@ The package includes a state-focused introduction in the study guide and is posi
 ### How should I study with this package?
 
 Use the NEC daily for navigation practice, complete timed open-book tests from the study guide, drill calculations regularly, and run simulated exams through the online kit. After each practice set, review missed questions by finding the NEC section and confirming why the rule applies.
-
-## How does the Journeyman Electrician (ICC G17) exam work?
-
-The Journeyman Electrician (ICC G17) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- The ICC G17 Journeyman Electrician exam has 80 questions in 4 hours and is open book with the NEC.
-- The ID card is valid for 3 years and renews with continuing education from an approved provider.
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Journeyman Electrician (ICC G17) options
 

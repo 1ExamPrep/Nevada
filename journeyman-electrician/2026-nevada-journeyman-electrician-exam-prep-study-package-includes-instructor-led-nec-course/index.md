@@ -62,118 +62,9 @@ The package focuses on the technical knowledge traditionally expected at the jou
 - **Live Videos:** Instructor-led sessions that add guided NEC and electrical training to independent preparation.
 - **Recorded Videos:** Recorded instructional material that can be revisited throughout the study process.
 
-## Exam Details
-
-Nevada does not currently maintain a single statewide Journeyman Electrician examination for individual electrical workers. Because there is no universal Nevada journeyman exam, there is no single Nevada-specific question count, time limit, passing score, approved book list, or testing provider that applies to every journeyman electrician in the state.
-
-The **Nevada State Contractors Board** administers the state's contractor licensing program. Applicants for contractor classifications generally must meet Board qualification requirements and pass the applicable **Construction Management Survey examination** and the trade examination associated with the requested contractor classification unless an approved waiver applies.
-
-Electrical contracting falls within Nevada's contractor licensing system. The state's regulations include **C-2 Electrical Contracting** and electrical subclassifications addressing specific scopes of electrical work. These examinations and licenses apply to contractors and qualifying individuals and are not a statewide Journeyman Electrician licensing exam.
-
-Journeyman-level electricians who want a standardized examination benchmark may encounter the **ICC National Standard Journeyman Electrician examination**. The current ICC National Standard Journeyman Electrician exam contains **80 multiple-choice questions** and allows **four hours**.
-
-The current ICC content outline assigns approximately **6% to General Knowledge, 11% to Services and Service Equipment, 4% to Feeders, 19% to Branch Circuits and Conductors, 26% to Wiring Methods and Materials, 13% to Equipment and Devices, 4% to Control Devices, 6% to Motors and Generators, and 11% to Special Occupancies, Equipment, and Conditions.**
-
-The national-standard examination is useful as a model for journeyman-level electrical preparation, but it should not be presented as a Nevada statewide licensing requirement. Candidates should determine exactly which examination or qualification is required for their employment, apprenticeship completion, local credential, or future contractor licensing goal.
-
-## Open Book Test
-
-The **ICC National Standard Journeyman Electrician examination is an open-book test**. The current examination allows four hours for 80 multiple-choice questions and is built around National Electrical Code knowledge and practical electrical trade subjects.
-
-The open-book format makes NEC navigation an important study skill. Having access to a code book does not eliminate the need to understand electrical principles or recognize where requirements are located. Candidates who attempt to research every question from the beginning can spend too much time moving through unrelated code sections.
-
-The NEC tabs included with this package help organize your personal **2026 NEC**. Use them during preparation to develop familiarity with services, feeders, branch circuits, wiring methods, grounding and bonding, motors, equipment, and specialized installations.
-
-The NEC overview included with the online course adds another layer of preparation by teaching how the code is structured. Understanding chapters, articles, definitions, tables, and the index can make code research more efficient.
-
-Nevada State Contractors Board trade examinations are also administered according to their own approved reference and testing rules. Electricians moving from journeyman-level work toward contractor licensing should prepare specifically for the Nevada contractor classification they intend to obtain rather than assuming a journeyman study reference automatically matches the contractor examination.
-
-## Licensing Steps
-
-1. **Determine your electrical career objective.** Decide whether you are pursuing journeyman-level employment, completion of a registered apprenticeship, a national-standard electrical credential, or a Nevada electrical contractor license.
-2. **Complete qualifying electrical training and experience.** Many Nevada electricians develop journey-level skills through registered apprenticeship programs that combine supervised on-the-job experience with related classroom instruction.
-3. **Build journeyman-level NEC knowledge.** Study electrical theory, calculations, branch circuits, feeders, services, grounding and bonding, wiring methods, motors, equipment, and special installations.
-4. **Identify any examination required for your specific pathway.** There is no single statewide Nevada Journeyman Electrician examination, so the applicable test depends on the credential, employer, apprenticeship program, or licensing objective.
-5. **Identify the applicable NEC edition.** Use the code edition required by the examination or authority involved in your specific pathway.
-6. **Prepare through repeated NEC navigation.** Use the 2026 NEC, included tabs, NEC overview, Master Study Guide, Calculations Study Guide, flash cards, videos, and simulated practice exams.
-7. **Complete the applicable examination when required.** Follow the registration and testing procedures established for that particular credential or program.
-8. **Complete apprenticeship or employment requirements when applicable.** Journey-level status may be connected to completion of qualifying apprenticeship training and work experience rather than issuance of a statewide individual Nevada license.
-9. **Pursue Nevada contractor licensing separately when applicable.** Electricians who intend to contract directly for electrical work must satisfy the Nevada State Contractors Board requirements for the appropriate contractor classification.
-10. **Work within the scope of your qualification.** Follow Nevada contractor law, applicable apprenticeship requirements, adopted electrical codes, and the rules governing the work being performed.
-
-## State Requirements
-
-Nevada's primary statewide construction licensing authority is the **Nevada State Contractors Board**. The Board determines the qualifications of contractor license applicants and regulates contractor classifications, examinations, financial requirements, license limits, and professional conduct.
-
-Electrical contractor applicants seeking statewide contracting authority must apply for the appropriate Nevada electrical contractor classification. The Nevada Administrative Code includes **C-2 Electrical Contracting** and electrical subclassifications such as electrical wiring and other specialized electrical work.
-
-A contractor applicant's qualifying individual must demonstrate the experience required for the classification. After the application is filed and experience is verified, the Nevada State Contractors Board provides eligible candidates with examination information for the required tests.
-
-Nevada contractor licensing typically requires both a trade examination and the Construction Management Survey examination unless an applicant qualifies for an approved examination waiver or licensure-by-endorsement pathway.
-
-Nevada also maintains a formal registered apprenticeship system through the state's Office of the Labor Commissioner and State Apprenticeship Council. Electrical apprenticeship programs provide structured pathways for workers to gain the supervised on-the-job and classroom experience associated with becoming journey-level electricians.
-
-For example, Nevada's registered apprenticeship system includes inside-wireman programs built around extensive supervised electrical work. Completing a recognized apprenticeship can establish journey-level trade proficiency even though Nevada does not issue one universal statewide individual Journeyman Electrician license.
-
-The distinction between **journey-level worker status and contractor licensing** matters. A skilled journey-level electrician may be qualified to perform electrical installations while working for a properly licensed electrical contractor, but independently contracting for electrical construction is governed by Nevada contractor licensing law.
-
-The package is designed for electrical education and preparation. It does not replace registered apprenticeship requirements, employer qualification requirements, contractor licensing, experience verification, contractor examinations, or other requirements applicable to a specific Nevada electrical career path.
-
 ## Reference Books
 
 - **NFPA 70, National Electrical Code, 2026 EditionIncluded Book:** The 2026 NEC is included with this package and serves as the primary National Electrical Code reference for the instructor-led NEC course, NEC overview, navigation practice, Master Study Guide, Calculations Study Guide, and simulated practice exams.
-
-## Test Information and Study Materials
-
-A strong Nevada journeyman-level electrical study plan should focus on technical subjects that transfer across electrical examinations, apprenticeship completion requirements, and future advancement toward contractor licensing.
-
-**Begin with the NEC overview.** Learn how the National Electrical Code is organized before attempting to memorize individual rules. Become familiar with chapters, articles, definitions, tables, informational notes, and the index.
-
-**Prioritize Wiring Methods and Materials.** Prioritize Wiring Methods and Materials is the largest category on the current ICC National Standard Journeyman Electrician content outline. Study conductors, raceways, cables, boxes, fittings, enclosures, supports, and installation requirements.
-
-**Study Branch Circuits and Conductors.** Review conductor sizing, ampacity, overcurrent protection, required branch circuits, receptacles, lighting outlets, and other common installation requirements.
-
-**Review Services and Service Equipment.** Learn how service conductors, disconnecting means, service equipment, grounding, bonding, and load calculations relate to one another.
-
-**Practice feeder requirements.** Feeders connect many parts of an electrical distribution system. Study conductor sizing, calculated loads, overcurrent protection, grounding, bonding, and feeder installation requirements.
-
-**Spend time on grounding and bonding.** Grounding electrode systems, equipment grounding conductors, bonding jumpers, conductor sizing, and related Article 250 requirements are important areas of journeyman-level electrical knowledge.
-
-**Study motors and generators.** Motor circuits can combine electrical calculations with multiple NEC requirements involving conductor sizing, overload protection, short-circuit and ground-fault protection, disconnecting means, and controls.
-
-**Review equipment and devices.** Become familiar with requirements applying to electrical equipment commonly encountered in residential, commercial, and industrial work.
-
-**Include control devices.** Controls are a smaller portion of many examination outlines but remain important to practical electrical work and motor installations.
-
-**Study special occupancies, equipment, and conditions.** Develop familiarity with the later NEC chapters so specialized installations are easier to navigate when they appear in practice questions.
-
-**Practice electrical calculations actively.** Use the included Calculations Study Guide to solve problems step by step. Work through load calculations, conductor calculations, box fill, raceway fill, motors, and other electrical mathematics instead of simply reading completed examples.
-
-**Use the NEC tabs consistently.** Tabs can help you learn where major code topics are located. Over time, work toward understanding the organization well enough that you can identify the likely article before reaching for a tab.
-
-## More on test Information and Study Materials
-
-**Use the Master Study Guide for structure.** Organize preparation by subject and track weaker areas rather than studying randomly. Return to difficult subjects regularly.
-
-**Use flash cards between longer sessions.** Electrical flash cards provide a convenient way to reinforce terminology, formulas, theory, and NEC concepts when you do not have time for a full practice exam.
-
-**Watch live and recorded instructor-led videos.** Guided instruction adds another way to understand electrical code concepts and calculation methods. Recorded lessons can be revisited whenever a practice exam identifies a topic requiring additional review.
-
-**Complete simulated practice exams throughout preparation.** Practice exams help move studying from passive reading to active application. Review missed questions carefully and determine whether the problem resulted from electrical theory, calculations, NEC navigation, or misunderstanding the question.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam gives Nevada electricians an organized way to develop journeyman-level electrical knowledge while studying the **2026 National Electrical Code**. The package combines code study, electrical calculations, trade-focused review, flash cards, simulated testing, and instructor-led training.
-
-The included 2026 NEC provides the primary code foundation for the course. NEC tabs support repeated navigation exercises, while the NEC overview helps students understand how major electrical subjects are organized throughout the code.
-
-The Master Study Guide provides structure so preparation does not become random. The Calculations Study Guide adds dedicated electrical mathematics and problem-solving practice for topics where code knowledge and calculations work together.
-
-Live and recorded videos add instructor-led guidance to independent study. Students can return to recorded material after a simulated practice exam identifies a difficult topic and combine that instruction with additional NEC navigation or calculations practice.
-
-Simulated practice exams help connect the different parts of the package. Instead of simply counting correct answers, use the results to determine which electrical subjects deserve more attention during the next study session.
-
-Pass Your Nevada Contractor Exam focuses on organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, electrical calculations, and confidence-building repetition. The goal is to provide a strong technical study structure for Nevada electricians pursuing journey-level knowledge and continued advancement in the electrical trade.
 
 ## FAQ Section
 
@@ -242,17 +133,6 @@ No. Nevada electrical contractor licensing is administered separately through th
 ### Does this package guarantee that I will pass an electrical examination?
 
 No exam-preparation program can guarantee a passing result. This package provides organized study guidance, 2026 NEC instruction, electrical calculations practice, code-navigation review, flash cards, study guides, simulated exams, and instructor-led training to support your preparation.
-
-## How does the Journeyman Electrician (ICC G17) exam work?
-
-The Journeyman Electrician (ICC G17) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- The ICC G17 Journeyman Electrician exam has 80 questions in 4 hours and is open book with the NEC.
-- The ID card is valid for 3 years and renews with continuing education from an approved provider.
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
 
 ## Other Journeyman Electrician (ICC G17) options
 

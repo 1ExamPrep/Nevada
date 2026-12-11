@@ -67,40 +67,6 @@ The Ultimate package includes **1 year of course access**, giving candidates tim
 - **Application Service:** Included with this package.
 - **Package Price:** $1,410 plus a refundable $250 book deposit, for a total due today of $1,660.
 
-## Exam Details
-
-The Nevada C-4 Painting and Decorating Contractor trade examination is administered through PSI for candidates who receive examination eligibility through the Nevada State Contractors Board.
-
-- **Exam:** Nevada C-4 Painting and Decorating Contractor
-- **Number of Questions:** 55
-- **Time Allowed:** 2 hours
-- **Minimum Passing Score:** 39 correct answers
-- **Testing Provider:** PSI
-
-The C-4 examination content is divided into nine technical categories:
-
-- **Materials:** 8 questions
-- **Surface Preparation:** 12 questions
-- **Application:** 7 questions
-- **Tools:** 6 questions
-- **Problems and Prevention:** 4 questions
-- **Safety:** 5 questions
-- **Drywall:** 5 questions
-- **Color:** 3 questions
-- **Sheet Metal:** 5 questions
-
-Surface Preparation is the largest individual exam category with 12 questions. Candidates should devote substantial study time to cleaning, scraping, sanding, patching, priming, repairing surfaces, treating existing coatings, preparing wallcovering surfaces, and recognizing conditions that can affect adhesion and finish quality.
-
-Materials contains eight questions and should include review of paints, primers, stains, varnishes, shellacs, protective coatings, waxes, wallcovering materials, adhesives, gypsum products, and other materials relevant to painting and decorating work.
-
-Application contains seven questions. Candidates should understand brushing, rolling, spraying, wallcovering installation, coating sequence, coverage, finishing procedures, and the relationship between application methods and material selection.
-
-Tools contains six questions. Study should include brushes, rollers, spray equipment, scrapers, sanding equipment, ladders, drywall tools, surface-preparation equipment, and other tools used in painting, decorating, and gypsum-related work.
-
-Safety, Drywall, and Sheet Metal each contain five questions. These areas are important because the C-4 classification extends beyond conventional painting. Candidates should review OSHA construction safety, gypsum construction, drywall installation, finishing, metal framing, and related construction procedures.
-
-Problems and Prevention contains four questions, while Color contains three. Candidates should understand common coating failures, causes of surface or finish problems, prevention methods, and basic color principles used in painting and decorating work.
-
 ## Closed Book Test
 
 The Nevada C-4 Painting and Decorating Contractor examination is a **closed-book test**. The technical books included with this package are used for preparation but are not allowed into the trade examination.
@@ -123,44 +89,6 @@ OSHA material should be studied for recall because the regulation book cannot be
 
 Practice-oriented review can help candidates prepare for closed-book testing. When a question is missed, the best next step is to review the underlying concept and understand why the correct answer applies.
 
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the C-4 Painting and Decorating Contractor classification. Passing the trade examination is one part of the complete Nevada contractor licensing process.
-
-1. **Confirm the C-4 classification.** Determine that Painting and Decorating matches the type of contracting work the business intends to perform.
-2. **Identify the Trade Qualified Individual.** Designate the person who will establish the applicable trade experience and qualification.
-3. **Document qualifying experience.** Prepare records showing relevant work within the C-4 scope.
-4. **Prepare the Nevada contractor application.** Organize required business, qualifier, experience, financial, and supporting information.
-5. **Submit the application.** The Nevada State Contractors Board reviews the application before examination eligibility is issued.
-6. **Complete applicable background requirements.** Follow required fingerprint and background procedures.
-7. **Provide applicable financial information.** Nevada evaluates financial responsibility as part of contractor licensing.
-8. **Receive examination eligibility.** Eligible candidates may proceed with testing after the applicable qualifications are reviewed.
-9. **Schedule the C-4 trade examination through PSI.** Arrange testing after receiving authorization.
-10. **Prepare for the closed-book trade exam.** Review Materials, Surface Preparation, Application, Tools, Problems and Prevention, Safety, Drywall, Color, and Sheet Metal.
-11. **Prepare for Nevada Business and Law.** Use the included Construction Business and Law Manual for Nevada for Contractor Management Survey preparation.
-12. **Complete applicable examinations.** Meet the trade and management qualification requirements unless an applicable waiver is approved.
-13. **Complete remaining licensing requirements.** Address applicable financial responsibility, bonding, and other Nevada State Contractors Board requirements before license issuance.
-
-Application Service is included with the Ultimate package to support organization of the Nevada contractor licensing application process while candidates focus on C-4 trade study and Nevada Business and Law preparation.
-
-## State Requirements
-
-The Nevada C-4 Painting and Decorating classification includes more than conventional painting. The authorized scope includes qualifying painting, coating, decorating, wallcovering, drywall, metal-stud, and acoustical-related work associated with the classification.
-
-The scope includes application of paint, varnish, shellac, stain, protective coatings, and wax. It also includes attaching papers, fabrics, and plastics to building surfaces, examining and preparing surfaces for painting and wallcovering, and installing drywall, metal studs, and acoustical tile.
-
-The broader scope is reflected in the trade examination. Candidates should prepare for Drywall and Sheet Metal in addition to Surface Preparation, Materials, Application, Tools, Safety, Problems and Prevention, and Color.
-
-For the standard Nevada contractor licensing pathway, the Trade Qualified Individual generally must have at least four years of qualifying experience as a journeyman, supervising employee, or contractor in the requested classification.
-
-The qualifying experience generally must have been obtained within the 15 years immediately preceding the filing of the contractor application. Applicants should maintain organized documentation describing the type of C-4 work performed and the period during which the experience was gained.
-
-Nevada contractor licensing distinguishes between management and trade qualification. One person may fulfill both roles when the applicable requirements are satisfied, or separate qualified individuals may be used.
-
-The Trade Qualified Individual establishes the applicable experience and trade qualification for C-4. The Management Qualified Individual generally satisfies the Nevada Business and Law requirement unless an applicable waiver is approved.
-
-Financial responsibility, background requirements, contractor bonding, and other licensing conditions are handled separately from the technical trade examination. Passing the C-4 examination alone does not complete the Nevada contractor licensing process.
-
 ## Reference Books
 
 - **Painting & Decorating Craftsman's Manual and Textbook, Eighth Edition, 1995Included Book:** Highlighted and tabbed rental study reference supporting painting and decorating materials, surface preparation, application methods, tools, coating problems, prevention, wallcoverings, color, and practical trade knowledge. This book is used for preparation and is not allowed into the closed-book C-4 trade examination.
@@ -171,50 +99,6 @@ Financial responsibility, background requirements, contractor bonding, and other
 All included technical and Business and Law rental books are highlighted and tabbed. For a closed-book trade exam, the highlighting and tabs are designed to support preparation before testing by making key material easier to organize, locate, and review.
 
 **Please allow up to 15 business days for Ultimate book package orders.**
-
-## Test Information and Study Materials
-
-A productive Nevada C-4 study plan should reflect the weighting of the examination. Surface Preparation deserves the greatest emphasis, followed by Materials, Application, Tools, Safety, Drywall, Sheet Metal, Problems and Prevention, and Color.
-
-**Prioritize Surface Preparation.** Review cleaning, sanding, scraping, patching, priming, treatment of existing coatings, wallcovering preparation, and evaluation of different substrates.
-
-**Study Materials carefully.** Review paints, primers, varnishes, stains, shellacs, protective coatings, waxes, wallcovering products, adhesives, gypsum materials, and related construction products.
-
-**Review Application methods.** Study brushing, rolling, spraying, wallcovering application, coating sequence, coverage, handling, and workmanship considerations.
-
-**Know the Tools.** Become familiar with painting tools, surface-preparation equipment, spray systems, ladders, drywall tools, and equipment used within the broader C-4 scope.
-
-**Prepare OSHA Safety for recall.** Since the examination is closed book, candidates should understand ladder, scaffold, PPE, respiratory, fall-protection, tool, and material-handling concepts before test day.
-
-**Review Drywall and Sheet Metal.** Use the Gypsum Construction Handbook to strengthen preparation involving gypsum products, drywall installation, finishing, and metal framing.
-
-**Study Problems and Prevention.** Review common coating failures, surface problems, preparation errors, and application conditions that can affect finished results.
-
-**Review Color concepts.** Color represents a smaller section of the exam but should still be included in a complete preparation plan.
-
-**Use active recall.** After studying a topic, put the reference aside and explain the concept or answer practice questions from memory. This supports preparation for a closed-book examination.
-
-**Practice under timed conditions.** Candidates have two hours to answer 55 questions. Timed practice can help establish a steady pace and improve comfort answering without reference books.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada C-4 Painting and Decorating Contractor candidates through organized study guidance, trade-focused review, practice-oriented preparation, closed-book study strategies, Nevada Business and Law preparation, Application Service, and confidence-building study structure.
-
-The highlighted and tabbed rental books create an organized study library covering painting and decorating, construction safety, gypsum construction, drywall, metal framing, and Nevada contractor management preparation.
-
-With 1 year of course access, candidates have time to revisit difficult topics, repeat practice-oriented study, and concentrate additional preparation on weaker categories. A candidate with strong painting experience may need more work on drywall or sheet metal, while another may need additional review of safety or surface preparation.
-
-Trade-focused review helps candidates connect the subjects that appear across the examination. Surface preparation affects coating performance, material selection affects application, and gypsum construction knowledge supports drywall and metal-framing preparation.
-
-Practice-oriented preparation helps identify areas that need improvement. Missed questions can show whether additional study is needed in Surface Preparation, Materials, Application, Tools, Safety, Drywall, Sheet Metal, Problems and Prevention, or Color.
-
-The closed-book format makes repetition and recall particularly important. Pass Your Nevada Contractor Exam helps candidates organize study around understanding technical concepts well enough to apply them without relying on reference books during the trade examination.
-
-The included Construction Business and Law Manual for Nevada supports preparation for contractor management and Business and Law requirements. This allows candidates to keep trade examination study and contractor management preparation organized as related parts of the licensing process.
-
-Application Service is included with the Ultimate package to support organization of the Nevada contractor licensing application while candidates focus on technical and Business and Law study.
-
-By combining highlighted and tabbed rental books, 1 year of course access, Application Service, C-4 trade preparation, OSHA safety study, gypsum construction review, closed-book recall strategies, and Nevada Business and Law preparation, Pass Your Nevada Contractor Exam provides a comprehensive study and licensing-support solution for professionals pursuing the Nevada Painting and Decorating Contractor license.
 
 ## Frequently Asked Questions
 
@@ -283,15 +167,6 @@ Yes. Application Service is included with the Nevada C-4 Ultimate Exam Prep Rent
 ## More on frequently Asked Questions
 
 Please allow up to 15 business days for Ultimate book package orders.
-
-## How does the Painting and Decorating Contractor (C-4) exam work?
-
-The Painting and Decorating Contractor (C-4) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Painting and Decorating Contractor (C-4) options
 

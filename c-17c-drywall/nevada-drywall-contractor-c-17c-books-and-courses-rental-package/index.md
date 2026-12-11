@@ -68,76 +68,6 @@ The **Construction Business and Law Manual for Nevada** is also included to supp
 
 **Please allow up to 15 business days for book & course rental package orders.**
 
-## Exam Details
-
-The Nevada C-17C Drywall Contractor trade examination is administered through PSI for candidates authorized to test through the Nevada State Contractors Board.
-
-- **Exam:** Nevada C-17C Drywall Contractor
-- **Testing Provider:** PSI
-- **Number of Questions:** 20
-- **Time Allowed:** 1 hour
-- **Minimum Passing Score:** 14 correct answers
-
-The examination is relatively short, but candidates still need a well-rounded understanding of drywall construction and the building-code requirements that affect gypsum wallboard systems. With 20 questions and one hour available, candidates can use the approved reference selectively while still relying on trade knowledge for practical questions.
-
-Preparation should include gypsum wallboard installation, sheathing, suspended gypsum ceilings, wall and ceiling assemblies, fastening, finishing, materials, fire-resistance concepts, framing relationships, and International Building Code navigation.
-
-Candidates should also practice determining whether a question is best answered from field knowledge or by consulting the International Building Code. This distinction can improve pacing and reduce unnecessary book searches.
-
-## Open Book Test
-
-The Nevada C-17C Drywall Contractor examination is an **open-book test** with designated approved reference material permitted in the examination room.
-
-The exam-room-approved reference included in this package is:
-
-- **International Building Code, 2018**
-
-The International Building Code is highlighted and tabbed to support organized reference navigation. Candidates should practice using the prepared book before exam day and become familiar with its index, chapter structure, terminology, highlighted material, and tab locations.
-
-The following included books are **not allowed into the C-17C examination room:**
-
-- **Carpentry and Building Construction, 2016**
-- **Gypsum Construction Handbook, 7th edition**
-
-The study-only references are still important because they support the technical knowledge candidates may need to answer practical drywall questions without a reference book available.
-
-Carpentry and Building Construction helps reinforce framing, wall construction, ceiling construction, layout, support, openings, and other building relationships that affect drywall work. The Gypsum Construction Handbook focuses more directly on gypsum products, board installation, finishing, fastening, wall systems, ceilings, and related drywall practices.
-
-The Construction Business and Law Manual for Nevada is included for contractor business and management preparation rather than as the C-17C trade exam reference.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the C-17C Drywall classification. Passing the trade examination is one part of the overall contractor licensing process.
-
-1. **Confirm the C-17C classification.** Determine that drywall contracting matches the work the business intends to perform.
-2. **Identify the qualifying individual.** Designate the person who will satisfy the applicable experience and examination requirements.
-3. **Document qualifying experience.** Prepare records describing relevant work involving gypsum wallboard, sheathing, drywall installation, coating, finishing, suspended gypsum ceilings, wall systems, and related responsibilities.
-4. **Prepare the Nevada contractor license application.** Gather the required business information, qualifier information, experience documentation, financial information, and supporting materials.
-5. **Submit the application.** The Nevada State Contractors Board reviews the applicant's qualifications as part of the licensing process.
-6. **Complete applicable background requirements.** Follow required disclosure, fingerprint, and background procedures.
-7. **Meet applicable financial responsibility requirements.** Provide the financial information required for the contractor license application.
-8. **Receive examination eligibility.** Candidates required to test may proceed with scheduling after authorization.
-9. **Schedule the C-17C examination through PSI.** Arrange the trade exam after eligibility has been established.
-10. **Prepare for the trade examination.** Review drywall installation, gypsum systems, wall and ceiling assemblies, fastening, finishing, materials, and International Building Code navigation.
-11. **Prepare for contractor management requirements.** Use the included Construction Business and Law Manual for Nevada to support business and law preparation.
-12. **Complete applicable examinations and remaining requirements.** Satisfy the trade, management, financial responsibility, bonding, background, and other licensing requirements that apply.
-
-## State Requirements
-
-The Nevada C-17C Drywall classification covers the **installation and coating of gypsum wallboard and sheathing**. The scope also includes the installation of suspended ceiling systems made of gypsum wallboard.
-
-This means candidates should prepare for more than basic board attachment. Drywall work can involve material selection, placement, fastening, joint treatment, coating, finishing, support conditions, wall systems, ceilings, sheathing, and applicable code requirements.
-
-Suspended gypsum wallboard ceilings are specifically included within the scope, so candidates should understand the general relationship between the support system, board installation, attachment methods, finishing, and the completed ceiling assembly.
-
-Fire-resistance concepts are also important because gypsum wallboard is commonly used in rated walls and ceilings. Candidates should be able to recognize when a question involves a fire-resistance-rated assembly and know when the International Building Code may need to be consulted.
-
-Framing knowledge supports C-17C preparation because drywall systems depend on the condition and arrangement of the underlying support. The included carpentry reference helps candidates review wall framing, ceiling framing, openings, layout, backing, and other construction relationships that affect drywall installation.
-
-The Gypsum Construction Handbook adds trade-specific preparation involving gypsum products, installation methods, finishing, fastening, wall systems, ceiling systems, and practical drywall construction.
-
-Passing the C-17C trade examination does not automatically issue a Nevada contractor license. Applicants must also complete the other applicable Nevada State Contractors Board licensing requirements.
-
 ## Reference Books
 
 - **Included Rental Book: International Building Code, 2018**
@@ -155,54 +85,6 @@ Highlighted and tabbed reference included to support Nevada contractor business,
 Highlighted and tabbed reference approved for use during the Nevada C-17C Drywall Contractor trade examination.
 
 The Carpentry and Building Construction, 2016 and Gypsum Construction Handbook, 7th edition are study references only and are not allowed into the C-17C trade examination.
-
-## Test Information and Study Materials
-
-A strong C-17C study plan should combine practical drywall knowledge with repeated use of the International Building Code and the included course materials.
-
-**Study gypsum wallboard installation.** Review board types, placement, fastening, support, edges, joints, wall applications, ceiling applications, and common installation methods.
-
-**Review sheathing.** The C-17C scope includes gypsum sheathing, so candidates should understand its role in wall systems and related construction.
-
-**Study finishing and coating.** Review joint treatment, tape, compound, finishing sequences, surface preparation, and common procedures used to complete gypsum wallboard surfaces.
-
-**Review framing relationships.** Use Carpentry and Building Construction to strengthen understanding of framing, wall layout, ceilings, openings, backing, and support conditions.
-
-**Study suspended gypsum ceilings.** Candidates should understand the relationship between support systems, board installation, fastening, finishing, and the completed suspended ceiling assembly.
-
-**Review fire-resistance concepts.** Gypsum wallboard is commonly used in fire-resistance-rated construction. Practice recognizing questions involving rated walls, rated ceilings, separations, or protected assemblies.
-
-**Practice International Building Code navigation.** Use the highlighted and tabbed IBC regularly during preparation so the organization of the book becomes familiar before exam day.
-
-**Use the index strategically.** Identify important technical words in a question and use them to locate the most relevant code provision efficiently.
-
-**Study materials and fastening.** Understand drywall materials, board products, attachment methods, fasteners, and support considerations.
-
-**Know when the code is needed.** Practical drywall questions may be answered directly from trade knowledge, while code-based questions should be confirmed with the approved IBC reference.
-
-**Practice timed questions.** Candidates have one hour for 20 questions. A steady pace can leave time for necessary code lookups without allowing one difficult question to consume too much of the exam period.
-
-**Use the study-only books thoroughly.** Because Carpentry and Building Construction and the Gypsum Construction Handbook cannot be used during the trade exam, candidates should study them well enough to retain and apply the concepts they cover.
-
-**Use the course consistently.** The package includes **6 months of course access**, allowing candidates to organize preparation, revisit weaker subjects, practice reference navigation, and build a steady study routine over time.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada C-17C Drywall Contractor candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation when applicable, and confidence-building study structure.
-
-The Books & Courses Rental Package combines highlighted and tabbed trade references, the exam-room-approved International Building Code, additional drywall and carpentry study materials, the Nevada business book, and **6 months of course access**.
-
-The highlighted and tabbed books help create a more organized study process. Candidates can connect practice questions with specific sections, become familiar with important topics, and build stronger reference-navigation habits before exam day.
-
-Trade-focused preparation supports drywall-specific subjects such as gypsum board installation, sheathing, wall systems, suspended ceilings, fastening, finishing, materials, and fire-resistance concepts.
-
-The study-only books provide additional technical depth that goes beyond the International Building Code. Carpentry and Building Construction reinforces structural and framing relationships, while the Gypsum Construction Handbook supports detailed gypsum and drywall preparation.
-
-The Construction Business and Law Manual for Nevada supports the broader contractor licensing process by helping candidates prepare for business and management requirements in addition to the C-17C trade examination.
-
-The course provides a structured way to organize review, revisit weaker topics, practice code navigation, and maintain a consistent preparation schedule throughout the six-month access period.
-
-By combining highlighted and tabbed rental books, technical drywall references, Nevada business-law preparation, and structured course access, Pass Your Nevada Contractor Exam helps candidates build an organized approach to the Nevada C-17C Drywall Contractor examination and licensing process.
 
 ## Frequently Asked Questions
 
@@ -269,15 +151,6 @@ No. Passing the trade examination is one part of the licensing process. Applican
 ### Who is this rental package best for?
 
 The package is designed for Nevada C-17C candidates who want highlighted and tabbed rental books, an exam-room-approved IBC, drywall and carpentry study references, the Nevada business book, and 6 months of course access in one organized preparation package.
-
-## How does the Drywall Contractor (C-17C) exam work?
-
-The Drywall Contractor (C-17C) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Drywall Contractor (C-17C) options
 

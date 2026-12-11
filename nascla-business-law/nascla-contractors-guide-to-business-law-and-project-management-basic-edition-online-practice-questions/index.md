@@ -57,15 +57,6 @@ The *NASCLA Contractors Guide to Business, Law and Project Management *is organi
 
 **Part 3** gives you valuable information for running the administrative function of your business. Financial management, tax basics and lien laws are covered. Effective management of these areas of business is vital and can cause you serious problems if you do not give them the proper attention.
 
-## How does the NASCLA Business, Law and Project Management exam work?
-
-The NASCLA Business, Law and Project Management items are national exams, references and short courses that sit beside the exam prep for the Nevada licenses on this site.
-
-- ICC and NASCLA exams are national exams; each candidate bulletin lists the references allowed and the code edition.
-- Nevada electrician ID cards use ICC national exams, and the Clark County special inspector modules are ICC exams too.
-- Nevada contractor trade exams are closed book except for the code references named in the PSI outline.
-- Books ship from the fulfillment center; online courses arrive by email after purchase.
-
 ## Other NASCLA Business, Law and Project Management options
 
 No other option is listed for this license yet.

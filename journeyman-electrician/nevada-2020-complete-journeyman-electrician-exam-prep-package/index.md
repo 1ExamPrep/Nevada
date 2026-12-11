@@ -74,17 +74,6 @@ Ray Holder's 2020 Journeyman Electrician Exam Prep is an excellent ONLINE study-
 
 The set includes the NEC 2020 Code and the tabs that go along with it.
 
-## How does the Journeyman Electrician (ICC G17) exam work?
-
-The Journeyman Electrician (ICC G17) card is part of the Electrical Qualifications ID card program run by Electrical Safety Professionals for Las Vegas, Clark County and Reno. You pass the ICC national exam, then apply to ESP with the score report.
-
-- The ICC G17 Journeyman Electrician exam has 80 questions in 4 hours and is open book with the NEC.
-- The ID card is valid for 3 years and renews with continuing education from an approved provider.
-- Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
-- Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
-- ICC electrician exams are open book with the NEC, and ICC offers them in more than one code edition, so match the edition to the exam you book.
-- Cards are valid for 3 years; one expired for more than a year means taking the exam again.
-
 ## Other Journeyman Electrician (ICC G17) options
 
 [**Online Exam Prep Course** Reno Nevada Journeyman Electrician (ICC - G17-N) Exam - Onli… $295](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-g17-n-exam-online-exam-prep/) · [**Online Exam Prep Course** Reno Nevada Journeyman Electrician (ICC - R17) Exam - Online… $295](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-r17-exam-online-exam-prep/) · [**Online Exam Prep Course** Reno Nevada Journeyman Electrician (ICC - T17-N) Exam - Onli… $295](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-t17-n-exam-online-exam-prep/) · [**Study Guide and Flash Cards** 2026 Nevada Journeyman Electrician Exam Prep and Study Guide… $109.95](https://passyournevadacontractorexam.com/journeyman-electrician/2026-nevada-journeyman-electrician-exam-prep-and-study-guide-plus-flash-card-combo-12-practice-exams-plus-2-full-final-exams/) · [**Study Guide** Nevada 2023 Journeyman Electrician Exam Prep and Study Guide… $59.95](https://passyournevadacontractorexam.com/journeyman-electrician/nevada-2023-journeyman-electrician-exam-prep-and-study-guide-12-practice-exams-plus-2-full-final-exams/) · [**Study Guide** Nevada 2026 Journeyman Electrician Exam Prep and Study Guide… $59.95](https://passyournevadacontractorexam.com/journeyman-electrician/nevada-2026-journeyman-electrician-exam-prep-and-study-guide-12-practice-exams-plus-2-full-final-exams/) · [**Book Package** Reno Nevada Journeyman Electrician (ICC - G17-N) Exam Book P… $225](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-g17-n-exam-book-package/) · [**Book Package** Reno Nevada Journeyman Electrician (ICC - T17-N) Exam Book P… $225](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-t17-n-exam-book-package/) [Compare every Journeyman Electrician (ICC G17) package →](https://passyournevadacontractorexam.com/journeyman-electrician/) [Choose a different license →](https://passyournevadacontractorexam.com/)

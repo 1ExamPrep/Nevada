@@ -49,33 +49,6 @@ The exam book package includes Asbestos: Engineering Management and Control, 198
 
 Together, these references support preparation across the four major A-23 examination categories: General, Respirators, Mini Enclosures/Glove Bag, and Methods and Means. Candidates can use the package to organize their preparation around the actual areas represented on the Nevada examination rather than studying asbestos topics without a clear exam-focused structure.
 
-## Exam Details
-
-The Nevada A-23 Asbestos Contractor trade examination is administered through PSI for candidates who have been approved to test through the Nevada State Contractors Board.
-
-- **Exam:** Nevada A-23 Asbestos Contractor
-- **Classification:** A-23 Removal of Asbestos
-- **Number of Questions:** 60
-- **Time Allowed:** 2 hours
-- **Minimum Passing Score:** 42 correct answers
-- **Passing Percentage:** 70%
-- **Testing Provider:** PSI
-
-The current examination content outline is divided into four subject areas:
-
-- **General:** 20 questions
-- **Respirators:** 10 questions
-- **Mini Enclosures/Glove Bag:** 5 questions
-- **Methods and Means:** 25 questions
-
-Methods and Means is the largest section of the examination, accounting for 25 of the 60 questions. Candidates should devote substantial preparation time to the actual processes used to control, contain, handle, remove, encapsulate, enclose, transport, and manage asbestos-containing materials.
-
-The General category contains 20 questions and represents another major portion of the exam. General preparation should include asbestos terminology, basic hazard recognition, asbestos-containing materials, exposure considerations, project organization, regulatory concepts, worker protection, and the overall principles associated with asbestos abatement work.
-
-Respirators accounts for 10 questions. Respiratory protection is especially important in asbestos work because airborne fibers can create serious health hazards. Candidates should understand the basic principles of respiratory protection, selection, use, limitations, fit, maintenance, and the relationship between respiratory protection and exposure-control programs.
-
-Mini Enclosures/Glove Bag contains five questions. Although it is the smallest of the four examination categories, candidates should understand how specialized containment and glove-bag methods are used, the purpose of these procedures, and the basic principles associated with maintaining controlled work areas.
-
 ## Closed Book Test
 
 The Nevada Asbestos Contractor (A-23) trade examination is a **closed-book test**. None of the technical references used to prepare the A-23 examination questions are permitted in the examination center.
@@ -89,40 +62,6 @@ A useful closed-book strategy is to organize preparation around the four examina
 Candidates should also become comfortable with asbestos-specific vocabulary. Closed-book questions can become more difficult when similar technical terms are confused. Review definitions, abatement procedures, enclosure and encapsulation concepts, containment terminology, respiratory-protection terms, worker-protection concepts, and common asbestos-control methods until the language becomes familiar.
 
 The testing center permits a silent, nonprinting, non-programmable calculator, although the A-23 examination is primarily focused on asbestos knowledge, procedures, and safe work practices rather than extensive mathematical calculation.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the A-23 Removal of Asbestos contractor classification. Applicants must complete the applicable contractor licensing process before a Nevada contractor license can be issued.
-
-1. **Identify the A-23 classification.** Apply for the Nevada contractor classification that covers removal and other regulated work involving asbestos-containing materials.
-2. **Designate a qualifying individual.** The contractor application must identify an individual who satisfies the experience and examination requirements for the requested classification.
-3. **Document qualifying experience.** The trade qualifier must provide acceptable evidence of experience associated with the classification.
-4. **Submit the contractor license application.** Provide the Nevada State Contractors Board with the required application information and supporting documentation.
-5. **Complete the background process.** Nevada contractor applicants are subject to the Board's applicable background requirements.
-6. **Demonstrate financial responsibility.** Complete the financial requirements associated with the contractor application and requested monetary limit.
-7. **Receive examination eligibility.** After the Board reviews and accepts the application qualifications, the candidate receives authorization to proceed with required examinations.
-8. **Schedule the A-23 examination.** Arrange the trade examination through PSI after receiving eligibility.
-9. **Prepare for the closed-book trade exam.** Study asbestos management, regulations, respiratory protection, mini enclosures, glove-bag procedures, and abatement methods using the listed references.
-10. **Complete the Contractor Management Survey requirement.** Nevada contractor licensing also requires the applicable Business and Law examination unless an approved waiver applies.
-11. **Complete final licensing requirements.** Satisfy the applicable bond, financial, and other Board requirements before the contractor license is issued.
-
-The Nevada licensing process evaluates both trade qualifications and the applicant's ability to meet the state's general contractor requirements. Candidates should prepare for the technical A-23 examination while also organizing their contractor application and Business and Law preparation.
-
-## State Requirements
-
-The Nevada A-23 classification is officially identified as Removal of Asbestos. The permitted scope includes the cleaning, handling, repair, removal, encapsulation, enclosure, hauling, and disposal of materials containing asbestos, along with other work involving asbestos-containing materials.
-
-For a standard Nevada contractor licensing pathway, the qualifying individual must establish the experience required for the requested classification. Qualifying experience is generally based on work as a journeyman, foreman, supervising employee, or contractor in the applicable trade.
-
-Nevada's standard contractor experience requirement is four years of qualifying experience within the 15 years immediately preceding the filing of the application. Experience documentation must support the qualifier's ability to perform and supervise work within the classification being requested.
-
-The contractor application also includes financial-responsibility requirements. The Nevada State Contractors Board uses financial information when establishing the monetary limit under which the contractor may operate. Applicants must provide the financial documentation applicable to the monetary limit requested.
-
-Nevada contractors are also subject to bonding requirements. The Nevada State Contractors Board determines the required contractor bond amount when the license is approved. The amount is based on factors considered by the Board and is communicated before issuance of the license.
-
-The A-23 contractor classification is specific to asbestos work. Contractors should remain within the scope and monetary limit of the license issued to the business. The A-23 classification addresses contractor licensing for asbestos removal and related work and does not replace other occupational, environmental, worker-training, project-notification, or asbestos-control obligations that apply to asbestos projects.
-
-Nevada contractor applicants are generally required to pass both a trade examination for the requested classification and the Contractor Management Survey examination. The CMS examination evaluates contractor Business and Law subjects including licensing, estimating and bidding, lien law, financial management, tax laws, labor laws, project management, contracts, risk management, environmental requirements, and safety.
 
 ## Reference Books
 
@@ -138,38 +77,6 @@ Nevada contractor applicants are generally required to pass both a trade examina
  The reference supports study of asbestos-abatement project organization, containment, procedures, work practices, building-related abatement methods, and management specifications. It is not allowed in the A-23 examination room.
 
 Because the examination is closed book, these references should be used as preparation tools rather than navigation tools. Candidates should focus on understanding the information well enough to recognize correct procedures and regulatory concepts without consulting the books during the test.
-
-## Test Information and Study Materials
-
-A strong Nevada A-23 exam-preparation plan should reflect the examination weighting. Candidates should not divide study time evenly across every subject because the content outline clearly places greater emphasis on Methods and Means and General knowledge.
-
-**Prioritize Methods and Means.** The section contains 25 questions, more than 40% of the examination. Study asbestos-abatement procedures, engineering controls, containment, removal techniques, encapsulation, enclosure, cleanup, handling, waste procedures, and project practices.
-
-**Build strong General knowledge.** The General category contains 20 questions. Review asbestos terminology, hazards, project planning, exposure concepts, materials, regulations, worker protection, and the fundamental principles that support safe asbestos work.
-
-**Study respirators as a separate subject.** Ten questions are dedicated to Respirators. Review respiratory-protection terminology, selection concepts, limitations, proper use, fit, maintenance, and program requirements. Do not treat respiratory protection as a minor subsection of general safety.
-
-**Review mini enclosures and glove-bag techniques.** Five questions focus specifically on these procedures. Understand their purpose, setup concepts, containment principles, work practices, and the precautions associated with specialized asbestos-removal methods.
-
-**Use closed-book recall practice.** After studying a topic, close the reference and summarize the concept without looking at the text. Practice answering questions from memory. This approach more closely matches the conditions candidates face during the A-23 examination.
-
-**Create topic-based review sessions.** Instead of reading one reference from beginning to end repeatedly, group information by examination category. For example, combine respiratory-protection information from OSHA materials with related concepts in the asbestos management references.
-
-**Practice under time limits.** Candidates have two hours to complete 60 questions, which averages approximately two minutes per question. Timed practice can help develop a steady pace and reduce the amount of time spent on individual questions.
-
-**Review terminology frequently.** Asbestos examinations can involve specialized language concerning containment, regulated areas, respirators, engineering controls, exposure, encapsulation, enclosure, glove bags, decontamination, and abatement. Frequent terminology review can improve recognition and recall.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada Asbestos Contractor candidates through organized study guidance, trade-focused review, practice-oriented preparation, and a study structure designed around the subjects tested on the A-23 examination.
-
-Because the Nevada A-23 examination is closed book, preparation needs to go beyond locating information inside a reference. Candidates need to understand asbestos concepts well enough to recall and apply them without bringing the books into the testing room. An organized study structure helps transform a large amount of technical and regulatory material into manageable exam categories.
-
-Trade-focused review helps candidates concentrate on the subjects represented in the examination outline: General knowledge, Respirators, Mini Enclosures/Glove Bag, and Methods and Means. This allows study time to be directed toward the areas carrying the greatest number of questions.
-
-Practice-oriented preparation can help reinforce asbestos terminology, regulatory principles, respiratory-protection concepts, containment procedures, and abatement methods. Repeated review and question practice also help candidates identify areas that need additional attention before exam day.
-
-The five references in this package provide a foundation for studying the material used to develop the Nevada A-23 examination. By combining those references with organized review, topic-based practice, and closed-book recall exercises, candidates can build a more structured approach to preparing for the Nevada Asbestos Contractor exam.
 
 ## Frequently Asked Questions
 
@@ -220,15 +127,6 @@ Nevada contractor applicants generally must also satisfy the Contractor Manageme
 ### How should I study for a closed-book asbestos exam?
 
 Study by examination category, emphasize Methods and Means and General knowledge, practice recalling information without the references, review asbestos terminology repeatedly, and complete timed practice sessions.
-
-## How does the Asbestos Contractor (A-23) exam work?
-
-The Asbestos Contractor (A-23) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- The Board sets a bond from $1,000 to $500,000 and a monetary limit on every license, based on your experience and financial statements.
 
 ## Other Asbestos Contractor (A-23) options
 

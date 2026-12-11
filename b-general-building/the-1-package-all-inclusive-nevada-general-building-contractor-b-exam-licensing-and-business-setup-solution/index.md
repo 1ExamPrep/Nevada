@@ -66,100 +66,6 @@ The **Construction Business and Law Manual for Nevada** is included for contract
 - **Contractor Compliance Guidance:** Assistance understanding compliance requirements necessary for Nevada contractors so the business is positioned for organized, long-term operation.
 - **Package Price:** $3,160 plus a refundable $850 book deposit, for a total initial payment of $4,010.
 
-## Exam Details
-
-The Nevada B General Building examination is administered through PSI for candidates who receive examination eligibility through the Nevada State Contractors Board.
-
-- **Exam:** Nevada B General Building Contractor
-- **Testing Provider:** PSI
-- **Number of Questions:** 80
-- **Time Allowed:** 3 hours
-- **Minimum Passing Score:** 56 correct answers
-
-The examination is divided into multiple trade and construction-management subject areas:
-
-- **Sitework:** 6 questions
-- **Concrete:** 12 questions
-- **Masonry:** 6 questions
-- **Metals:** 12 questions
-- **Carpentry:** 7 questions
-- **Thermal and Moisture Protection:** 9 questions
-- **Doors and Windows:** 4 questions
-- **Drywall and Finishes:** 4 questions
-- **Safety:** 5 questions
-- **Plan Reading and Estimating:** 12 questions
-- **Nevada One Call:** 3 questions
-
-Concrete, Metals, and Plan Reading and Estimating are the largest sections, with 12 questions each. Candidates should dedicate significant preparation time to these areas while maintaining broad knowledge across the remaining categories.
-
-**Concrete** preparation should include forming, reinforcement, placement, finishing, structural requirements, quality control, and post-tensioning fundamentals. **Masonry** should include brick, block, stone, mortar, reinforcement, installation methods, and structural masonry requirements.
-
-**Metals** should include structural steel, steel joists, joist girders, handling, erection, connections, and related construction practices. **Carpentry** preparation should include framing, structural wood components, layout, assemblies, and common construction methods.
-
-**Plan Reading and Estimating** requires candidates to interpret drawings, dimensions, details, quantities, specifications, and construction information while applying practical estimating and calculation skills.
-
-## Open Book Test
-
-The Nevada B General Building trade examination is an **open-book test** with specific approved technical references permitted in the examination room.
-
-The exam-room-approved technical references included with The 1 Package are:
-
-- **International Building Code, 2018**
-- **ACI 318-14: Building Code Requirements for Structural Concrete and Commentary**
-- **ACI 530/530.1-13: Building Code Requirements and Specification for Masonry Structures and Companion Commentaries**
-
-Candidates should practice with these books before test day. The International Building Code supports broad building-code preparation, while ACI 318 focuses on structural concrete and ACI 530/530.1 addresses structural masonry.
-
-Efficient navigation is important on an 80-question examination. Candidates should become familiar with indexes, chapter structures, tables, definitions, numbered sections, commentary organization, and cross-references before sitting for the exam.
-
-The following included technical references are study materials and are **not allowed into the Nevada B trade examination:**
-
-- **Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
-- **Technical Digest No. 9 – Handling and Erection of Steel Joists and Joist Girders**
-- **Pipe and Excavation Contracting**
-- **Gypsum Construction Handbook, 7th Edition**
-- **Suggested Marking Guidelines and The Nevada One Call Law**
-- **Training and Certification of Field Personnel for Unbonded Post-Tensioning - Level 1 Field Fundamentals**
-- **Modern Masonry - Brick, Block, Stone, 10th Edition**
-- **The Contractor's Guide to Quality Concrete Construction, 4th Edition**
-
-The books should be used before the examination to build technical knowledge that can be recalled without access to the reference during testing.
-
-## Licensing Steps
-
-The Nevada State Contractors Board regulates the B General Building classification. Applicants must satisfy the applicable qualification, examination, financial, background, and licensing requirements.
-
-1. **Confirm the B classification.** Make sure General Building matches the type of projects the business intends to perform.
-2. **Identify the qualifying individual.** Designate the person who will satisfy the applicable trade qualification requirements.
-3. **Document qualifying experience.** Prepare acceptable records showing General Building construction and supervisory experience.
-4. **Prepare the Nevada contractor application.** Gather the required business, qualifier, experience, financial, and supporting information.
-5. **Submit the application.** Provide the required materials for Nevada State Contractors Board review.
-6. **Complete applicable background requirements.** Follow the required fingerprint and background procedures.
-7. **Provide required financial information.** Nevada evaluates financial responsibility as part of contractor licensing.
-8. **Receive examination eligibility.** Qualified applicants may proceed with required testing after the applicable review.
-9. **Prepare for the B trade examination.** Review sitework, concrete, masonry, metals, carpentry, moisture protection, doors, windows, drywall, safety, plans, estimating, and Nevada One Call.
-10. **Prepare for Business and Law.** Use the Construction Business and Law Manual for Nevada for contractor management preparation.
-11. **Complete the applicable examinations.** Satisfy trade and contractor management requirements unless an approved waiver applies.
-12. **Complete final licensing requirements.** Address applicable bonding, financial responsibility, and remaining Board conditions.
-13. **Establish the business entity.** Business Formation for an LLC or corporation is included with The 1 Package.
-14. **Obtain the EIN.** EIN Filing with the IRS is included for the new contracting business.
-
-**Application Service is included** to support candidates with organizing the Nevada contractor licensing application while they prepare for the required examinations.
-
-## State Requirements
-
-A Nevada General Building contractor is generally associated with construction or remodeling projects that involve three or more unrelated building trades or crafts, with the General Building contractor serving as the prime contractor and building construction or remodeling being the primary purpose of the project.
-
-The B classification should not be treated as unlimited authority to perform every specialty trade. Plumbing, electrical, refrigeration and air-conditioning, and fire-protection work require the applicable specialty licensing authority.
-
-For the standard Nevada licensing pathway, the trade qualifying individual generally must demonstrate at least four years of qualifying experience as a journeyman, foreman, supervising employee, or contractor in the classification requested.
-
-The qualifying experience generally must have been obtained within the 15 years immediately preceding the application. Experience documentation should clearly show work relevant to General Building construction and supervision.
-
-Nevada contractor licensing also involves financial responsibility, background requirements, and contractor bonding. These obligations are separate from passing the trade examination.
-
-The 1 Package supports the broader licensing and business setup process by combining exam preparation with Application Service, Business Formation, EIN Filing, and Contractor Compliance Guidance.
-
 ## Reference Books
 
 - **International Building Code, 2018Included Book:** Highlighted and tabbed rental reference supporting broad building-code preparation. Approved for exam-room use.
@@ -187,36 +93,6 @@ Approved structural masonry reference for the examination.
 The remaining technical books listed in this package are study references and are not allowed into the Nevada B trade examination.
 
 **Please allow up to 15 business days for The 1 Package book orders.**
-
-## Test Information and Study Materials
-
-The 1 Package includes **1 year of course access**, giving candidates time to work through the broad Nevada B exam outline and revisit weaker areas as needed.
-
-**Prioritize Concrete, Metals, and Plan Reading and Estimating.** Each contains 12 questions and represents a major portion of the examination.
-
-**Review Thermal and Moisture Protection carefully.** The category contains nine questions and should include roofing, waterproofing, flashing, insulation, sealants, and weather protection.
-
-**Build broad trade knowledge.** The B examination covers multiple disciplines, so candidates should review masonry, carpentry, sitework, drywall, doors, windows, safety, and Nevada One Call rather than relying only on their strongest trade.
-
-**Practice reference navigation.** Work repeatedly with the IBC, ACI 318, and ACI 530/530.1 so exam-room lookups become more efficient.
-
-**Use the study-only books for knowledge building.** OSHA, steel joist, excavation, gypsum, post-tensioning, masonry, concrete-quality, and Nevada One Call materials should be reviewed before testing because they are not available in the trade examination room.
-
-## How Pass Your Nevada Contractor Exam Helps You Reach Your Goal
-
-Pass Your Nevada Contractor Exam supports Nevada General Building Contractor candidates through organized study guidance, broad trade-focused review, practice-oriented preparation, approved reference navigation, Nevada Business and Law preparation, licensing assistance, and business setup services.
-
-The highlighted and tabbed rental books create an organized study library covering building code, concrete, masonry, steel, excavation, gypsum, safety, post-tensioning, and related subjects. The Nevada One Call reference is also included even though it is not highlighted and tabbed.
-
-With **1 year of course access**, candidates can review major exam categories individually, revisit difficult subjects, and practice applying technical information rather than attempting to cover the entire B classification in a short period.
-
-Application Service supports organization of the Nevada contractor licensing application. Business Formation helps establish an LLC or corporation so the customer has a legally structured entity for the General Building contracting business.
-
-EIN Filing with the IRS is included to obtain the Employer Identification Number used to open business bank accounts, manage taxes properly, hire employees, and operate the contracting business professionally.
-
-Contractor Compliance Guidance helps customers understand important Nevada contractor responsibilities so the company can approach licensing and long-term operations with a more organized structure.
-
-By combining exam preparation, highlighted and tabbed rental books, 1 year of course access, Application Service, Business Formation, EIN Filing, Contractor Compliance Guidance, and Nevada Business and Law preparation, The 1 Package provides a comprehensive solution for professionals pursuing the Nevada B General Building Contractor license and establishing their contracting business.
 
 ## FAQ Section
 
@@ -285,15 +161,6 @@ The standard Nevada contractor licensing pathway generally requires at least fou
 ## More on fAQ Section
 
 Please allow up to 15 business days for The 1 Package book orders.
-
-## How does the General Building Contractor (B) exam work?
-
-The General Building Contractor (B) license comes from the Nevada State Contractors Board. You apply to the NSCB with your experience and financial statement, the Board sends an exam eligibility letter, and you book the CMS and the trade exam with PSI. Scores come right after the exam.
-
-- Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
-- The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
-- PSI charges $95 for one exam portion, or $140 for a trade exam taken with the CMS, and you get three attempts before the application is void.
-- Nevada accepts a passing NASCLA Commercial General Building exam in place of the B trade exam, and since March 2026 issues a B-7 Restricted License for jobs up to $7,000.
 
 ## Other General Building Contractor (B) options
 
