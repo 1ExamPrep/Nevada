@@ -1,7 +1,7 @@
 ---
 title: Nevada Contractor Exam Books by License Type & Cost Guide
 url: https://passyournevadacontractorexam.com/blog/contractor-exam-books-license-type-cost-nevada/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Nevada Contractor Exam
 description: Discover the cost and details of Nevada contractor exam books by license type. Find out how to get the right prep materials without overspending.
 ---
@@ -21,7 +21,7 @@ Preparing for Nevada contractor licensing exams means getting the right exam boo
 - The Construction Business and Law (CMS) manual is essential for all Nevada contractor licenses and has strict open book exam rules.
 - Beware of hidden costs like shipping, outdated editions, and partial study sets that may lead to needing additional purchases.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## Contractor Exam Books by License Type: What They Cost in Nevada
 

@@ -1,7 +1,7 @@
 ---
 title: Master Electrician (ICC G16) Jump Start Package (any state)
 url: https://passyournevadacontractorexam.com/master-electrician/2025-master-electrician-jump-start-package/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Nevada Contractor Exam
 description: Jump Start Package for the Nevada Master Electrician (ICC G16) exam: a starter set of books and online practice. $350. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $350 (was $390) Save 10% [Buy now, go to checkout](https://1examprep.com/cart/44
 - Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Jump Start Package include?
 
@@ -108,7 +108,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [City of Reno: electrical and plumbing journeyman cards](https://reno.gov/business-development/development-services/electrical-plumbing-journeyman-cards.php)
 - [ICC certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

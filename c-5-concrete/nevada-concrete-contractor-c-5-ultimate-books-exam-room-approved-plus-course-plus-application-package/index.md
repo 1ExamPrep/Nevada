@@ -1,7 +1,7 @@
 ---
 title: Concrete Contractor Ultimate Exam-Room Books, Course and
 url: https://passyournevadacontractorexam.com/c-5-concrete/nevada-concrete-contractor-c-5-ultimate-books-exam-room-approved-plus-course-plus-application-package/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your Nevada Contractor Exam
 description: Ultimate Exam-Room Books, Course and Application for the Nevada Concrete Contractor (C-5) exam: exam-room books, course and application help. $1,810.
 ---
@@ -27,7 +27,7 @@ $1,810 (was $2,210) Save 18% [Buy now, go to checkout](https://1examprep.com/car
 - Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
 - Books ship from our fulfillment center; online parts arrive by email. Buying does not grant exam eligibility.
 
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Ultimate Exam-Room Books, Course and Application include?
 
@@ -119,7 +119,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [NSCB: license bonds](https://nvcontractorsboard.com/bonds)
 - [NSCB: new license application](https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/New-License-Application.pdf)
 
-Licensing facts checked against these pages; last updated December 10, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
