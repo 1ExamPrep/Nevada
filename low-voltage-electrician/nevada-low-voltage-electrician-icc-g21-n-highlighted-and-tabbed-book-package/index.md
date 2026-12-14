@@ -1,7 +1,7 @@
 ---
 title: Low Voltage Electrician: Highlighted and Tabbed Books
 url: https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-highlighted-and-tabbed-book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
 description: Highlighted and Tabbed Books for the Nevada Low Voltage Electrician (ICC G21) exam: the reference books already highlighted and tabbed. $425. One-click.
 ---
@@ -27,18 +27,18 @@ $425 (was $625) Save 32% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
 - Highlighted and Tabbed Books: the reference books already highlighted and tabbed
 - Written for the Low Voltage Electrician (ICC G21) exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $425 to $720, chosen above before checkout
+- Options from $425 to $805, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $425 to $720 with the options above and is written for the Low Voltage Electrician (ICC G21) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $425 to $805 with the options above and is written for the Low Voltage Electrician (ICC G21) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Books + Online Course [+295]. Pick one above and the price updates.
+**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Books + Online Course [+295]; Highlighted & Tabbed Books + Online Course + Flash Cards / Cram Sheet Combo [+380]. Pick one above and the price updates.
 
 ## About this Low Voltage Electrician (ICC G21) package
 
@@ -124,7 +124,7 @@ Ugly’s Electrical References helps candidates review formulas, electrical symb
 
 ## Other Low Voltage Electrician (ICC G21) options
 
-[**Online Exam Prep Course** Nevada Low Voltage Electrician (ICC - G21-N) Exam - Online E… $295](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-online-exam-prep/) · [**Book Package** Nevada Low Voltage Electrician (ICC - G21-N) Exam Book Packa… $225](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-book-package/) · [**Live Virtual Training** Nevada Low Voltage Electrician (ICC - G21-N) Exam Prep - Liv… $495](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-prep-live-virtual-plus-self-study-training/) · [**Books and Courses Rental** Nevada Low Voltage Electrician (ICC - G21-N) Books & Courses… $720](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-books-and-courses-rental-package/) [Compare every Low Voltage Electrician (ICC G21) package →](https://passyournevadacontractorexam.com/low-voltage-electrician/) [Choose a different license →](https://passyournevadacontractorexam.com/)
+[**Online Exam Prep Course** Nevada Low Voltage Electrician (ICC - G21-N) Exam - Online E… $295](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-online-exam-prep/) · [**Book Package** Nevada Low Voltage Electrician (ICC - G21-N) Exam Book Packa… $225](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-book-package/) · [**Live Virtual Training** Nevada Low Voltage Electrician (ICC - G21-N) Exam Prep - Liv… $495](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-prep-live-virtual-plus-self-study-training/) · [**Books and Courses Rental** Nevada Low Voltage Electrician (ICC - G21-N) Books & Courses… $720](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-books-and-courses-rental-package/) · [**Flash Cards** Nevada Low Voltage Electrician (ICC - G21-N) Exam Study Flas… $85](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-study-flash-cards-plus-cram-sheet-combo/) [Compare every Low Voltage Electrician (ICC G21) package →](https://passyournevadacontractorexam.com/low-voltage-electrician/) [Choose a different license →](https://passyournevadacontractorexam.com/)
 
 ### More electrician id cards
 [Journeyman Electrician (ICC G17)](https://passyournevadacontractorexam.com/journeyman-electrician/) · [Master Electrician (ICC G16)](https://passyournevadacontractorexam.com/master-electrician/) · [Residential Electrician (ICC G18)](https://passyournevadacontractorexam.com/residential-electrician/) · [Nevada exam FAQ](https://passyournevadacontractorexam.com/faq/) · [Study tips](https://passyournevadacontractorexam.com/blog/)
@@ -133,7 +133,7 @@ Ugly’s Electrical References helps candidates review formulas, electrical symb
 
 ### How much is the Nevada Low Voltage Electrician (ICC - G21-N) Highlighted & Tabbed Book Package?
 
-$425 to $720 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$425 to $805 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -161,7 +161,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [City of Reno: electrical and plumbing journeyman cards](https://reno.gov/business-development/development-services/electrical-plumbing-journeyman-cards.php)
 - [ICC certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

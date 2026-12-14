@@ -1,16 +1,16 @@
 ---
 title: Nevada Drywall Contractor (C-17C) Exam Prep
 url: https://passyournevadacontractorexam.com/c-17c-drywall/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
-description: Drywall Contractor (C-17C) exam prep for Nevada: 12 options from $79.99 to $2,710, including book package, books allowed in the exam, books and courses.
+description: Drywall Contractor (C-17C) exam prep for Nevada: 13 options from $79.99 to $2,710, including book package, books allowed in the exam, books and courses.
 ---
 
 [All licenses](https://passyournevadacontractorexam.com/) /[Carpentry, drywall, paint and plaster](https://passyournevadacontractorexam.com/#finish) /Drywall Contractor (C-17C)
 
 # Drywall Contractor (C-17C) exam prep
 
-The Nevada Drywall Contractor (C-17C) license is an NSCB Class C specialty subclassification for interior and finish work. It takes four years of experience, the Business and Law (CMS) exam, the C-17C trade exam, a bond and a monetary limit. Here are 12 packages, from $79.99 to $2,710, each with one-click checkout.
+The Nevada Drywall Contractor (C-17C) license is an NSCB Class C specialty subclassification for interior and finish work. It takes four years of experience, the Business and Law (CMS) exam, the C-17C trade exam, a bond and a monetary limit. Here are 13 packages, from $79.99 to $2,710, each with one-click checkout.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $79.99 to $2,710
 
 Options
 
-12
+13
 
 Licensed by
 
@@ -36,12 +36,12 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 12 options for the Drywall Contractor (C-17C) exam, from $79.99 to $2,710.
+- 13 options for the Drywall Contractor (C-17C) exam, from $79.99 to $2,710.
 - Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
 - The CMS is open book with the Construction Business and Law Manual for Nevada; trade exams are closed book except for the code references their outline allows.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Drywall Contractor (C-17C) options: online courses and practice
 
@@ -65,7 +65,7 @@ $295 (was $395) Save 25%  to $595
 
 ## Drywall Contractor (C-17C) options: books for the exam room
 
-4 products of the 12 Drywall Contractor (C-17C) options, from $199.
+4 products of the 13 Drywall Contractor (C-17C) options, from $199.
 
 Book Package
 [Nevada Drywall Contractor (C-17C) Exam Book Package](https://passyournevadacontractorexam.com/c-17c-drywall/nevada-drywall-contractor-c-17c-exam-book-package/)
@@ -88,7 +88,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$695 (was $895) Save 22%  to $990
+$695 (was $895) Save 22%  to $1,075
 [Buy now](https://1examprep.com/cart/46371217735737:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/c-17c-drywall/nevada-drywall-contractor-c-17c-highlighted-and-tabbed-book-package/)
 
 Highlighted and Tabbed Exam-Room Books
@@ -101,7 +101,7 @@ $399 (was $599) Save 33%  to $694
 
 ## Drywall Contractor (C-17C) options: live training and rentals
 
-5 products of the 12 Drywall Contractor (C-17C) options, from $595.
+5 products of the 13 Drywall Contractor (C-17C) options, from $595.
 
 Live Virtual Training
 [Nevada Drywall Contractor (C-17C) Exam Prep - Live Virtual + Self Study Training](https://passyournevadacontractorexam.com/c-17c-drywall/nevada-drywall-contractor-c-17c-exam-prep-live-virtual-plus-self-study-training/)
@@ -145,7 +145,7 @@ $1,414 (was $1,814) Save 22%
 
 ## Drywall Contractor (C-17C) option: all-inclusive and licensing services
 
-1 product of the 12 Drywall Contractor (C-17C) options, from $2,710.
+1 product of the 13 Drywall Contractor (C-17C) options, from $2,710.
 
 The 1 Package (all-inclusive)
 [The 1 Package: All-Inclusive Nevada Drywall Contractor (C-17C) Exam, Licensing & Business Setup Solution](https://passyournevadacontractorexam.com/c-17c-drywall/the-1-package-all-inclusive-nevada-drywall-contractor-c-17c-exam-licensing-and-business-setup-solution/)
@@ -154,6 +154,18 @@ Exam prep, books, paperwork and business setup.
 
 $2,710 (was $3,210) Save 16%
 [Buy now](https://1examprep.com/cart/45859544006713:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/c-17c-drywall/the-1-package-all-inclusive-nevada-drywall-contractor-c-17c-exam-licensing-and-business-setup-solution/)
+
+## Drywall Contractor (C-17C) option: other options
+
+1 product of the 13 Drywall Contractor (C-17C) options, from $85.
+
+Flash Cards
+[Nevada Drywall Contractor (C-17C) Exam Study Flash Cards + Cram Sheet Combo](https://passyournevadacontractorexam.com/c-17c-drywall/nevada-drywall-contractor-c-17c-exam-study-flash-cards-plus-cram-sheet-combo/)
+
+Exam prep.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442179506233:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/c-17c-drywall/nevada-drywall-contractor-c-17c-exam-study-flash-cards-plus-cram-sheet-combo/)
 
 ## How do the Drywall Contractor (C-17C) options compare?
 
@@ -172,6 +184,7 @@ Option | What you get | Price
 [Ultimate Rental Package](https://passyournevadacontractorexam.com/c-17c-drywall/nevada-drywall-contractor-c-17c-ultimate-exam-prep-rental/) | tabbed rental books, course and live training | $1,710
 [Ultimate Exam-Room Books, Course and Application](https://passyournevadacontractorexam.com/c-17c-drywall/nevada-drywall-contractor-c-17c-ultimate-books-exam-room-approved-plus-course-plus-application-package/) | exam-room books, course and application help | $1,414
 [The 1 Package (all-inclusive)](https://passyournevadacontractorexam.com/c-17c-drywall/the-1-package-all-inclusive-nevada-drywall-contractor-c-17c-exam-licensing-and-business-setup-solution/) | exam prep, books, paperwork and business setup | $2,710
+[Flash Cards](https://passyournevadacontractorexam.com/c-17c-drywall/nevada-drywall-contractor-c-17c-exam-study-flash-cards-plus-cram-sheet-combo/) | exam prep | $85
 
 ## How does the Drywall Contractor (C-17C) exam work?
 
@@ -190,7 +203,7 @@ The Online Practice Questions at $79.99 is the lightest way into the Drywall Con
 
 ### How much does Drywall Contractor (C-17C) exam prep cost?
 
-Drywall Contractor (C-17C) exam prep runs from $79.99 to $2,710 across 12 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Book Package $425; Books Allowed in the Exam $199; Highlighted and Tabbed Books $695; Highlighted and Tabbed Exam-Room Books $399; and 6 more.
+Drywall Contractor (C-17C) exam prep runs from $79.99 to $2,710 across 13 options: Online Practice Questions $79.99; Online Exam Prep Course $295; Book Package $425; Books Allowed in the Exam $199; Highlighted and Tabbed Books $695; Highlighted and Tabbed Exam-Room Books $399; and 7 more.
 
 ### Is the Drywall Contractor (C-17C) exam open book?
 
@@ -255,7 +268,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [NSCB: license bonds](https://nvcontractorsboard.com/bonds)
 - [NSCB: new license application](https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/New-License-Application.pdf)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

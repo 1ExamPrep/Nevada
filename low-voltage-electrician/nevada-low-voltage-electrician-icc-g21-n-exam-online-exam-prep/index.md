@@ -1,7 +1,7 @@
 ---
 title: Low Voltage Electrician (ICC G21) Online Exam Prep Course
 url: https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-online-exam-prep/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
 description: Online Exam Prep Course for the Nevada Low Voltage Electrician (ICC G21) exam: an online course with practice exams. $295. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $295 (was $395) Save 25% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
 - Online access arrives by email after purchase. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Online Exam Prep Course include?
 
@@ -74,7 +74,7 @@ The compact electrical reference supports study of formulas, electrical symbols,
 
 ## Other Low Voltage Electrician (ICC G21) options
 
-[**Book Package** Nevada Low Voltage Electrician (ICC - G21-N) Exam Book Packa… $225](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-book-package/) · [**Highlighted and Tabbed Books** Nevada Low Voltage Electrician (ICC - G21-N) Highlighted & T… $425](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-highlighted-and-tabbed-book-package/) · [**Live Virtual Training** Nevada Low Voltage Electrician (ICC - G21-N) Exam Prep - Liv… $495](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-prep-live-virtual-plus-self-study-training/) · [**Books and Courses Rental** Nevada Low Voltage Electrician (ICC - G21-N) Books & Courses… $720](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-books-and-courses-rental-package/) [Compare every Low Voltage Electrician (ICC G21) package →](https://passyournevadacontractorexam.com/low-voltage-electrician/) [Choose a different license →](https://passyournevadacontractorexam.com/)
+[**Book Package** Nevada Low Voltage Electrician (ICC - G21-N) Exam Book Packa… $225](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-book-package/) · [**Highlighted and Tabbed Books** Nevada Low Voltage Electrician (ICC - G21-N) Highlighted & T… $425](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-highlighted-and-tabbed-book-package/) · [**Live Virtual Training** Nevada Low Voltage Electrician (ICC - G21-N) Exam Prep - Liv… $495](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-prep-live-virtual-plus-self-study-training/) · [**Books and Courses Rental** Nevada Low Voltage Electrician (ICC - G21-N) Books & Courses… $720](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-books-and-courses-rental-package/) · [**Flash Cards** Nevada Low Voltage Electrician (ICC - G21-N) Exam Study Flas… $85](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-study-flash-cards-plus-cram-sheet-combo/) [Compare every Low Voltage Electrician (ICC G21) package →](https://passyournevadacontractorexam.com/low-voltage-electrician/) [Choose a different license →](https://passyournevadacontractorexam.com/)
 
 ### More electrician id cards
 [Journeyman Electrician (ICC G17)](https://passyournevadacontractorexam.com/journeyman-electrician/) · [Master Electrician (ICC G16)](https://passyournevadacontractorexam.com/master-electrician/) · [Residential Electrician (ICC G18)](https://passyournevadacontractorexam.com/residential-electrician/) · [Nevada exam FAQ](https://passyournevadacontractorexam.com/faq/) · [Study tips](https://passyournevadacontractorexam.com/blog/)
@@ -111,7 +111,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [City of Reno: electrical and plumbing journeyman cards](https://reno.gov/business-development/development-services/electrical-plumbing-journeyman-cards.php)
 - [ICC certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

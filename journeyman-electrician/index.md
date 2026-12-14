@@ -1,16 +1,16 @@
 ---
 title: Nevada Journeyman Electrician (ICC G17) Exam Prep
 url: https://passyournevadacontractorexam.com/journeyman-electrician/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
-description: Journeyman Electrician (ICC G17) exam prep for Nevada: 38 options from $59.95 to $1,090, including book package, books and courses rental, complete package.
+description: Journeyman Electrician (ICC G17) exam prep for Nevada: 41 options from $59.95 to $1,090, including book package, books and courses rental, complete package.
 ---
 
 [All licenses](https://passyournevadacontractorexam.com/) /[Electrician ID cards](https://passyournevadacontractorexam.com/#electricians) /Journeyman Electrician (ICC G17)
 
 # Journeyman Electrician (ICC G17) exam prep
 
-A Nevada journeyman electrician needs an Electrical Qualifications ID card to work in Las Vegas, Clark County or Reno. The card comes from Electrical Safety Professionals after you pass the ICC G17 Journeyman Electrician exam. Here are 38 packages, from $59.95 to $1,090, each with one-click checkout.
+A Nevada journeyman electrician needs an Electrical Qualifications ID card to work in Las Vegas, Clark County or Reno. The card comes from Electrical Safety Professionals after you pass the ICC G17 Journeyman Electrician exam. Here are 41 packages, from $59.95 to $1,090, each with one-click checkout.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $59.95 to $1,090
 
 Options
 
-38
+41
 
 Licensed by
 
@@ -40,12 +40,12 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 38 options for the Journeyman Electrician (ICC G17) exam, from $59.95 to $1,090.
+- 41 options for the Journeyman Electrician (ICC G17) exam, from $59.95 to $1,090.
 - The ICC G17 Journeyman Electrician exam has 80 questions in 4 hours and is open book with the NEC.
 - The ID card is valid for 3 years and renews with continuing education from an approved provider.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Journeyman Electrician (ICC G17) options: online courses and practice
 
@@ -77,7 +77,7 @@ $295 (was $395) Save 25%  to $495
 
 ## Journeyman Electrician (ICC G17) options: study guides and electrician combos, part 1
 
-10 products of the 38 Journeyman Electrician (ICC G17) options, from $59.95.
+10 products of the 41 Journeyman Electrician (ICC G17) options, from $59.95.
 
 Study Guide and Flash Cards
 [2026 Nevada Journeyman Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams](https://passyournevadacontractorexam.com/journeyman-electrician/2026-nevada-journeyman-electrician-exam-prep-and-study-guide-plus-flash-card-combo-12-practice-exams-plus-2-full-final-exams/)
@@ -161,7 +161,7 @@ $350 (was $390) Save 10%
 
 ## Journeyman Electrician (ICC G17) options: study guides and electrician combos, part 1
 
-10 products of the 38 Journeyman Electrician (ICC G17) options, from $240.
+10 products of the 41 Journeyman Electrician (ICC G17) options, from $240.
 
 Ultimate Combo
 [2023 Nevada Journeyman Electrician Exam Prep Study Guides & Code Book Ultimate Combo](https://passyournevadacontractorexam.com/journeyman-electrician/2023-nevada-journeyman-electrician-exam-prep-study-guides-and-code-book-ultimate-combo/)
@@ -245,7 +245,7 @@ $360 (was $400) Save 10%
 
 ## Journeyman Electrician (ICC G17) options: study guides and electrician combos, part 2
 
-3 products of the 38 Journeyman Electrician (ICC G17) options, from $350.
+3 products of the 41 Journeyman Electrician (ICC G17) options, from $350.
 
 Complete Package (any state)
 [2020 Complete Journeyman Electrician Package](https://passyournevadacontractorexam.com/journeyman-electrician/2020-complete-journeyman-electrician-package/)
@@ -273,14 +273,14 @@ $350 (was $490) Save 29%
 
 ## Journeyman Electrician (ICC G17) options: books for the exam room
 
-6 products of the 38 Journeyman Electrician (ICC G17) options, from $225.
+6 products of the 41 Journeyman Electrician (ICC G17) options, from $225.
 
 Book Package
 [Reno Nevada Journeyman Electrician (ICC - G17-N) Exam Book Package](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-g17-n-exam-book-package/)
 
 The reference books, new and unmarked.
 
-$225 (was $325) Save 31%  to $425
+$225 (was $325) Save 31%  to $510
 [Buy now](https://1examprep.com/cart/46387562512441:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-g17-n-exam-book-package/)
 
 Book Package
@@ -288,7 +288,7 @@ Book Package
 
 The reference books, new and unmarked.
 
-$225 (was $325) Save 31%  to $425
+$225 (was $325) Save 31%  to $510
 [Buy now](https://1examprep.com/cart/46387588005945:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-t17-n-exam-book-package/)
 
 Book Package
@@ -296,7 +296,7 @@ Book Package
 
 The reference books, new and unmarked.
 
-$545 (was $645) Save 16%  to $795
+$545 (was $645) Save 16%  to $880
 [Buy now](https://1examprep.com/cart/46387565789241:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-r17-exam-book-package/)
 
 Highlighted and Tabbed Books
@@ -304,7 +304,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$425 (was $625) Save 32%  to $720
+$425 (was $625) Save 32%  to $805
 [Buy now](https://1examprep.com/cart/46387563593785:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-g17-n-highlighted-and-tabbed-book-package/)
 
 Highlighted and Tabbed Books
@@ -312,7 +312,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$425 (was $625) Save 32%  to $720
+$425 (was $625) Save 32%  to $805
 [Buy now](https://1examprep.com/cart/46387590725689:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-t17-n-highlighted-and-tabbed-book-package/)
 
 Highlighted and Tabbed Books
@@ -320,12 +320,12 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$795 (was $995) Save 20%  to $1,090
+$795 (was $995) Save 20%  to $1,175
 [Buy now](https://1examprep.com/cart/46387579650105:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-r17-highlighted-and-tabbed-book-package/)
 
 ## Journeyman Electrician (ICC G17) options: live training and rentals
 
-6 products of the 38 Journeyman Electrician (ICC G17) options, from $495.
+6 products of the 41 Journeyman Electrician (ICC G17) options, from $495.
 
 Live Virtual Training
 [Reno Nevada Journeyman Electrician (ICC - R17) Exam Prep - Live Virtual + Self Study Training](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-r17-exam-prep-live-virtual-plus-self-study-training/)
@@ -375,6 +375,34 @@ Rental books plus the online course.
 $1,090 (was $1,390) Save 22%  to $1,740
 [Buy now](https://1examprep.com/cart/46348979208249:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-r17-books-and-courses-rental-package/)
 
+## Journeyman Electrician (ICC G17) options: other options
+
+3 products of the 41 Journeyman Electrician (ICC G17) options, from $85.
+
+Flash Cards
+[Reno Nevada Journeyman Electrician (ICC - G17-N) Exam Study Flash Cards + Cram Sheet Combo](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-g17-n-exam-study-flash-cards-plus-cram-sheet-combo/)
+
+Exam prep.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442114134073:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-g17-n-exam-study-flash-cards-plus-cram-sheet-combo/)
+
+Flash Cards
+[Reno Nevada Journeyman Electrician (ICC - R17) Exam Study Flash Cards + Cram Sheet Combo](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-r17-exam-study-flash-cards-plus-cram-sheet-combo/)
+
+Exam prep.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442114363449:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-r17-exam-study-flash-cards-plus-cram-sheet-combo/)
+
+Flash Cards
+[Reno Nevada Journeyman Electrician (ICC - T17-N) Exam Study Flash Cards + Cram Sheet Combo](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-t17-n-exam-study-flash-cards-plus-cram-sheet-combo/)
+
+Exam prep.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442114560057:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-t17-n-exam-study-flash-cards-plus-cram-sheet-combo/)
+
 ## How do the Journeyman Electrician (ICC G17) options compare?
 
 Prices are the starting price for each option; some offer add-ons at checkout.
@@ -411,6 +439,9 @@ Option | Price
 [Books and Courses Rental](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-r17-books-and-courses-rental-package/) | $1,090
 [Exam Prep Package](https://passyournevadacontractorexam.com/journeyman-electrician/nevada-2020-journeyman-electrician-exam-prep-package/) 2020 | $240
 [Exam Prep Package](https://passyournevadacontractorexam.com/journeyman-electrician/nevada-2017-journeyman-electrician-exam-prep-package/) 2017 | $350
+[Flash Cards](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-g17-n-exam-study-flash-cards-plus-cram-sheet-combo/) | $85
+[Flash Cards](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-r17-exam-study-flash-cards-plus-cram-sheet-combo/) | $85
+[Flash Cards](https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-t17-n-exam-study-flash-cards-plus-cram-sheet-combo/) | $85
 [Jump Start Package](https://passyournevadacontractorexam.com/journeyman-electrician/2020-journeyman-electrician-jump-start-package/) 2020 (any state) | $350
 [Jump Start Package](https://passyournevadacontractorexam.com/journeyman-electrician/2023-journeyman-electrician-jump-start-package/) 2023 (any state) | $350
 [Jump Start Package](https://passyournevadacontractorexam.com/journeyman-electrician/2025-journeyman-electrician-jump-start-package/) 2025 (any state) | $350
@@ -438,7 +469,7 @@ The Study Guide at $59.95 is the lightest way into the Journeyman Electrician (I
 
 ### How much does Journeyman Electrician (ICC G17) exam prep cost?
 
-Journeyman Electrician (ICC G17) exam prep runs from $59.95 to $1,090 across 38 options: Online Exam Prep Course $295; Online Exam Prep Course $295; Online Exam Prep Course $295; Study Guide and Flash Cards $109.95; Study Guide $59.95; Study Guide $59.95; and 32 more.
+Journeyman Electrician (ICC G17) exam prep runs from $59.95 to $1,090 across 41 options: Online Exam Prep Course $295; Online Exam Prep Course $295; Online Exam Prep Course $295; Study Guide and Flash Cards $109.95; Study Guide $59.95; Study Guide $59.95; and 35 more.
 
 ### Is the Journeyman Electrician (ICC G17) exam open book?
 
@@ -501,7 +532,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [City of Reno: electrical and plumbing journeyman cards](https://reno.gov/business-development/development-services/electrical-plumbing-journeyman-cards.php)
 - [ICC certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

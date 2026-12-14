@@ -1,7 +1,7 @@
 ---
 title: Residential Wiring Contractor: Highlighted and Tabbed Books
 url: https://passyournevadacontractorexam.com/c-2f-residential-wiring/nevada-residential-wiring-contractor-c-2f-highlighted-and-tabbed-book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
 description: Highlighted and Tabbed Books for the Nevada Residential Wiring Contractor (C-2F) exam: the reference books already highlighted and tabbed. $545. One-click.
 ---
@@ -27,18 +27,18 @@ $545 (was $745) Save 27% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Highlighted and Tabbed Books include?
 
 - Highlighted and Tabbed Books: the reference books already highlighted and tabbed
 - Written for the Residential Wiring Contractor (C-2F) exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $545 to $840, chosen above before checkout
+- Options from $545 to $935, chosen above before checkout
 
-The Highlighted and Tabbed Books costs $545 to $840 with the options above and is written for the Residential Wiring Contractor (C-2F) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Highlighted and Tabbed Books costs $545 to $935 with the options above and is written for the Residential Wiring Contractor (C-2F) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Books + Online Course [+$295]. Pick one above and the price updates.
+**Options at checkout:** Highlighted & Tabbed Book Package; Highlighted & Tabbed Books + Online Course [+$295]; Highlighted & Tabbed Books + Online Course + Flash Cards / Cram Sheet Combo [+$390]. Pick one above and the price updates.
 
 ## About this Residential Wiring Contractor (C-2F) package
 
@@ -88,7 +88,7 @@ The highlighted and tabbed reference is the exam-room-approved book included wit
 
 ### How much is the Nevada Residential Wiring Contractor (C-2F) Highlighted & Tabbed Book Package?
 
-$545 to $840 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$545 to $935 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -117,7 +117,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [NSCB: license bonds](https://nvcontractorsboard.com/bonds)
 - [NSCB: new license application](https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/New-License-Application.pdf)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

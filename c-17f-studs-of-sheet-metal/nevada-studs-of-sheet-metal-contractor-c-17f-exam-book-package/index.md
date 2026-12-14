@@ -1,7 +1,7 @@
 ---
 title: Nevada Studs of Sheet Metal Contractor (C-17F) Book Package
 url: https://passyournevadacontractorexam.com/c-17f-studs-of-sheet-metal/nevada-studs-of-sheet-metal-contractor-c-17f-exam-book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
 description: Book Package for the Nevada Studs of Sheet Metal Contractor (C-17F) exam: the reference books, new and unmarked. $425. One-click checkout.
 ---
@@ -27,18 +27,18 @@ $425 (was $525) Save 19% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Book Package include?
 
 - Book Package: the reference books, new and unmarked
 - Written for the Studs of Sheet Metal Contractor (C-17F) exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $425 to $695, chosen above before checkout
+- Options from $425 to $780, chosen above before checkout
 
-The Book Package costs $425 to $695 with the options above and is written for the Studs of Sheet Metal Contractor (C-17F) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Book Package costs $425 to $780 with the options above and is written for the Studs of Sheet Metal Contractor (C-17F) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$270]. Pick one above and the price updates.
+**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$270]; Highlighted & Tabbed Book Package + Flash Cards / Cram Sheet Combo [+$355]. Pick one above and the price updates.
 
 ## About this Studs of Sheet Metal Contractor (C-17F) package
 
@@ -85,7 +85,7 @@ International Building Code, 2018 is the exam-room-approved reference included i
 
 ### How much is the Nevada Studs of Sheet Metal Contractor (C-17F) Exam Book Package?
 
-$425 to $695 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$425 to $780 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -114,7 +114,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [NSCB: license bonds](https://nvcontractorsboard.com/bonds)
 - [NSCB: new license application](https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/New-License-Application.pdf)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

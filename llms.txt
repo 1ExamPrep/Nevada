@@ -1,6 +1,6 @@
 # Pass Your Nevada Contractor Exam
 
-> Exam prep for 86 Nevada licenses: NSCB Class A general engineering, Class B general building (B, B-2, B-6, B-7) and Class C specialty classifications, the Nevada Business and Law (CMS) exam, ICC exams for the Las Vegas, Clark County and Reno Electrical Qualifications ID cards, journeyman plumber cards, NASCLA and code courses. 458 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
+> Exam prep for 86 Nevada licenses: NSCB Class A general engineering, Class B general building (B, B-2, B-6, B-7) and Class C specialty classifications, the Nevada Business and Law (CMS) exam, ICC exams for the Las Vegas, Clark County and Reno Electrical Qualifications ID cards, journeyman plumber cards, NASCLA and code courses. 472 products: online courses, reference book packages, highlighted books, rentals, combos and The 1 Package. Buy buttons go straight to checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 775-9400, email sales@1examprep.com.
 
 ## How the site is organised
 
@@ -18,16 +18,16 @@
 
 ## Electrician ID cards
 
-- [Journeyman Electrician (ICC G17)](https://passyournevadacontractorexam.com/journeyman-electrician/index.md): 38 options from $59.95
-- [Master Electrician (ICC G16)](https://passyournevadacontractorexam.com/master-electrician/index.md): 25 options from $59.95
-- [Residential Electrician (ICC G18)](https://passyournevadacontractorexam.com/residential-electrician/index.md): 15 options from $225
-- [Low Voltage Electrician (ICC G21)](https://passyournevadacontractorexam.com/low-voltage-electrician/index.md): 5 options from $225
+- [Journeyman Electrician (ICC G17)](https://passyournevadacontractorexam.com/journeyman-electrician/index.md): 41 options from $59.95
+- [Master Electrician (ICC G16)](https://passyournevadacontractorexam.com/master-electrician/index.md): 26 options from $59.95
+- [Residential Electrician (ICC G18)](https://passyournevadacontractorexam.com/residential-electrician/index.md): 18 options from $85
+- [Low Voltage Electrician (ICC G21)](https://passyournevadacontractorexam.com/low-voltage-electrician/index.md): 6 options from $85
 
 ## C-2 electrical contractors
 
 - [Electrical Contractor (C-2)](https://passyournevadacontractorexam.com/c-2-electrical/index.md): 7 options from $79.99
 - [Low Voltage Contractor (C-2D)](https://passyournevadacontractorexam.com/c-2d-low-voltage/index.md): 12 options from $79.99
-- [Residential Wiring Contractor (C-2F)](https://passyournevadacontractorexam.com/c-2f-residential-wiring/index.md): 12 options from $79.99
+- [Residential Wiring Contractor (C-2F)](https://passyournevadacontractorexam.com/c-2f-residential-wiring/index.md): 13 options from $79.99
 - [Photovoltaics Contractor (C-2G)](https://passyournevadacontractorexam.com/c-2g-photovoltaics/index.md): 11 options from $79.99
 - [Lines to Transmit Electricity Contractor (C-2E)](https://passyournevadacontractorexam.com/c-2e-lines-to-transmit-electricity/index.md): 2 options from $199
 
@@ -59,14 +59,14 @@
 - [Carpentry, Maintenance and Minor Repairs Contractor (C-3)](https://passyournevadacontractorexam.com/c-3-carpentry-maintenance-and-minor-repairs/index.md): 12 options from $79.99
 - [Carpentry and Repairs Contractor (C-3A)](https://passyournevadacontractorexam.com/c-3a-carpentry-and-repairs/index.md): 12 options from $79.99
 - [Finish Carpentry Contractor (C-3B)](https://passyournevadacontractorexam.com/c-3b-finish-carpentry/index.md): 8 options from $79.99
-- [Drywall Contractor (C-3E)](https://passyournevadacontractorexam.com/c-3e-drywall/index.md): 12 options from $79.99
+- [Drywall Contractor (C-3E)](https://passyournevadacontractorexam.com/c-3e-drywall/index.md): 13 options from $79.99
 - [Painting and Decorating Contractor (C-4)](https://passyournevadacontractorexam.com/c-4-painting-and-decorating/index.md): 8 options from $79.99
 - [Painting Contractor (C-4A)](https://passyournevadacontractorexam.com/c-4a-painting/index.md): 7 options from $79.99
-- [Drywall Contractor (C-4E)](https://passyournevadacontractorexam.com/c-4e-drywall/index.md): 12 options from $79.99
-- [Sheet Metal Studs Contractor (C-4F)](https://passyournevadacontractorexam.com/c-4f-sheet-metal-studs/index.md): 12 options from $79.99
+- [Drywall Contractor (C-4E)](https://passyournevadacontractorexam.com/c-4e-drywall/index.md): 13 options from $79.99
+- [Sheet Metal Studs Contractor (C-4F)](https://passyournevadacontractorexam.com/c-4f-sheet-metal-studs/index.md): 13 options from $79.99
 - [Lathing and Plastering Contractor (C-17)](https://passyournevadacontractorexam.com/c-17-lathing-and-plastering/index.md): 9 options from $79.99
-- [Drywall Contractor (C-17C)](https://passyournevadacontractorexam.com/c-17c-drywall/index.md): 12 options from $79.99
-- [Studs of Sheet Metal Contractor (C-17F)](https://passyournevadacontractorexam.com/c-17f-studs-of-sheet-metal/index.md): 12 options from $79.99
+- [Drywall Contractor (C-17C)](https://passyournevadacontractorexam.com/c-17c-drywall/index.md): 13 options from $79.99
+- [Studs of Sheet Metal Contractor (C-17F)](https://passyournevadacontractorexam.com/c-17f-studs-of-sheet-metal/index.md): 13 options from $79.99
 - [Tiling Contractor (C-20)](https://passyournevadacontractorexam.com/c-20-tiling/index.md): 2 options from $345
 
 ## Concrete, masonry, roofing and steel

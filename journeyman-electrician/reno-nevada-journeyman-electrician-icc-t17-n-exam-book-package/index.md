@@ -1,7 +1,7 @@
 ---
 title: Nevada Journeyman Electrician (ICC G17) Book Package
 url: https://passyournevadacontractorexam.com/journeyman-electrician/reno-nevada-journeyman-electrician-icc-t17-n-exam-book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
 description: Book Package for the Nevada Journeyman Electrician (ICC G17) exam: the reference books, new and unmarked. $225. One-click checkout.
 ---
@@ -27,18 +27,18 @@ $225 (was $325) Save 31% [Buy now, go to checkout](https://1examprep.com/cart/46
 - The ICC G17 Journeyman Electrician exam has 80 questions in 4 hours and is open book with the NEC.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Book Package include?
 
 - Book Package: the reference books, new and unmarked
 - Written for the Journeyman Electrician (ICC G17) exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $225 to $425, chosen above before checkout
+- Options from $225 to $510, chosen above before checkout
 
-The Book Package costs $225 to $425 with the options above and is written for the Journeyman Electrician (ICC G17) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Book Package costs $225 to $510 with the options above and is written for the Journeyman Electrician (ICC G17) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$200]. Pick one above and the price updates.
+**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$200]; Highlighted & Tabbed Book Package + Flash Cards / Cram Sheet Combo [+$285]. Pick one above and the price updates.
 
 ## About this Journeyman Electrician (ICC G17) package
 
@@ -70,7 +70,7 @@ A practical electrical reference used for formulas, conversion tables, electrica
 
 ### How much is the Reno Nevada Journeyman Electrician (ICC - T17-N) Exam Book Package?
 
-$225 to $425 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$225 to $510 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -98,7 +98,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [City of Reno: electrical and plumbing journeyman cards](https://reno.gov/business-development/development-services/electrical-plumbing-journeyman-cards.php)
 - [ICC certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

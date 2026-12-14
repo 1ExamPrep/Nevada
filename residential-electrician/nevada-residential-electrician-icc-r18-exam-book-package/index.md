@@ -1,7 +1,7 @@
 ---
 title: Nevada Residential Electrician (ICC G18) Book Package
 url: https://passyournevadacontractorexam.com/residential-electrician/nevada-residential-electrician-icc-r18-exam-book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
 description: Book Package for the Nevada Residential Electrician (ICC G18) exam: the reference books, new and unmarked. $545. One-click checkout.
 ---
@@ -27,18 +27,18 @@ $545 (was $645) Save 16% [Buy now, go to checkout](https://1examprep.com/cart/46
 - In Reno, the G17 and G18 exams need no pre-approval: you book them through ICC and send the score report to ESP.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Book Package include?
 
 - Book Package: the reference books, new and unmarked
 - Written for the Residential Electrician (ICC G18) exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $545 to $795, chosen above before checkout
+- Options from $545 to $880, chosen above before checkout
 
-The Book Package costs $545 to $795 with the options above and is written for the Residential Electrician (ICC G18) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Book Package costs $545 to $880 with the options above and is written for the Residential Electrician (ICC G18) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$250]. Pick one above and the price updates.
+**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$250]; Highlighted & Tabbed Book Package + Flash Cards / Cram Sheet Combo [+$335]. Pick one above and the price updates.
 
 ## About this Residential Electrician (ICC G18) package
 
@@ -123,7 +123,7 @@ The National Electrical Code Handbook, 2023 supports study of NEC requirements u
 
 ### How much is the Nevada Residential Electrician (ICC - R18) Exam Book Package?
 
-$545 to $795 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$545 to $880 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -151,7 +151,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [City of Reno: electrical and plumbing journeyman cards](https://reno.gov/business-development/development-services/electrical-plumbing-journeyman-cards.php)
 - [ICC certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

@@ -1,16 +1,16 @@
 ---
 title: Nevada Low Voltage Electrician (ICC G21) Exam Prep
 url: https://passyournevadacontractorexam.com/low-voltage-electrician/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
-description: Low Voltage Electrician (ICC G21) exam prep for Nevada: 5 options from $225 to $720, including book package, books and courses rental, highlighted and tabbed.
+description: Low Voltage Electrician (ICC G21) exam prep for Nevada: 6 options from $85 to $720, including book package, books and courses rental, flash cards. One-click.
 ---
 
 [All licenses](https://passyournevadacontractorexam.com/) /[Electrician ID cards](https://passyournevadacontractorexam.com/#electricians) /Low Voltage Electrician (ICC G21)
 
 # Low Voltage Electrician (ICC G21) exam prep
 
-The low voltage electrician card is issued by Electrical Safety Professionals after the ICC G21 Low-Voltage Electrician exam, for electricians who work on low voltage systems. Here are 5 packages, from $225 to $720, each with one-click checkout. Compare what each one includes, see how the process works and find the answers to the questions people ask most.
+The low voltage electrician card is issued by Electrical Safety Professionals after the ICC G21 Low-Voltage Electrician exam, for electricians who work on low voltage systems. Here are 6 packages, from $85 to $720, each with one-click checkout. Compare what each one includes, see how the process works and find the answers to the questions people ask most.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -18,11 +18,11 @@ Quick facts
 
 Price range
 
-$225 to $720
+$85 to $720
 
 Options
 
-5
+6
 
 Licensed by
 
@@ -36,14 +36,14 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 5 options for the Low Voltage Electrician (ICC G21) exam, from $225 to $720.
+- 6 options for the Low Voltage Electrician (ICC G21) exam, from $85 to $720.
 - Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
 - Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
-## 5 Low Voltage Electrician (ICC G21) packages
+## 6 Low Voltage Electrician (ICC G21) packages
 
 Buy now adds the item to your cart and opens secure checkout at 1 Exam Prep. Details shows the full description first.
 
@@ -60,7 +60,7 @@ Book Package
 
 The reference books, new and unmarked.
 
-$225 (was $325) Save 31%  to $425
+$225 (was $325) Save 31%  to $510
 [Buy now](https://1examprep.com/cart/46378712399929:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-book-package/)
 
 Highlighted and Tabbed Books
@@ -68,7 +68,7 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$425 (was $625) Save 32%  to $720
+$425 (was $625) Save 32%  to $805
 [Buy now](https://1examprep.com/cart/46378721607737:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-highlighted-and-tabbed-book-package/)
 
 Live Virtual Training
@@ -87,6 +87,14 @@ Rental books plus the online course.
 $720 (was $1,020) Save 29%  to $1,370
 [Buy now](https://1examprep.com/cart/46309786419257:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-books-and-courses-rental-package/)
 
+Flash Cards
+[Nevada Low Voltage Electrician (ICC - G21-N) Exam Study Flash Cards + Cram Sheet Combo](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-study-flash-cards-plus-cram-sheet-combo/)
+
+Exam prep.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442109055033:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-study-flash-cards-plus-cram-sheet-combo/)
+
 ## How do the Low Voltage Electrician (ICC G21) options compare?
 
 Prices are the starting price for each option; some offer add-ons at checkout.
@@ -97,6 +105,7 @@ Option | What you get | Price
 [Highlighted and Tabbed Books](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-highlighted-and-tabbed-book-package/) | the reference books already highlighted and tabbed | $425
 [Live Virtual Training](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-prep-live-virtual-plus-self-study-training/) | live virtual classes plus self-study | $495
 [Books and Courses Rental](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-books-and-courses-rental-package/) | rental books plus the online course | $720
+[Flash Cards](https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-study-flash-cards-plus-cram-sheet-combo/) | exam prep | $85
 
 ## How does the Low Voltage Electrician (ICC G21) exam work?
 
@@ -109,13 +118,13 @@ The Low Voltage Electrician (ICC G21) card is part of the Electrical Qualificati
 
 ### Which Low Voltage Electrician (ICC G21) option should I choose?
 
-The Book Package at $225 is the lightest way into the Low Voltage Electrician (ICC G21) exam: the reference books, new and unmarked. Highlighted and Tabbed Books at $425 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $495 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $720 is the most complete option: rental books plus the online course.
+The Flash Cards at $85 is the lightest way into the Low Voltage Electrician (ICC G21) exam: exam prep. Highlighted and Tabbed Books at $425 are the biggest time saver on an open-book test, because the references arrive ready for the exam room. The Online Exam Prep Course at $295 adds timed practice you can run on a phone between jobs. Live Virtual Training at $495 suits people who learn better with an instructor and a fixed schedule. The Books and Courses Rental at $720 is the most complete option: rental books plus the online course.
 
 ## Low Voltage Electrician (ICC G21) exam questions
 
 ### How much does Low Voltage Electrician (ICC G21) exam prep cost?
 
-Low Voltage Electrician (ICC G21) exam prep runs from $225 to $720 across 5 options: Online Exam Prep Course $295; Book Package $225; Highlighted and Tabbed Books $425; Live Virtual Training $495; Books and Courses Rental $720.
+Low Voltage Electrician (ICC G21) exam prep runs from $85 to $720 across 6 options: Online Exam Prep Course $295; Book Package $225; Highlighted and Tabbed Books $425; Live Virtual Training $495; Books and Courses Rental $720; Flash Cards $85.
 
 ### Is the Low Voltage Electrician (ICC G21) exam open book?
 
@@ -174,7 +183,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [City of Reno: electrical and plumbing journeyman cards](https://reno.gov/business-development/development-services/electrical-plumbing-journeyman-cards.php)
 - [ICC certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

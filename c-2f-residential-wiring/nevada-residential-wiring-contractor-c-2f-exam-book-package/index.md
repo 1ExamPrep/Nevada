@@ -1,7 +1,7 @@
 ---
 title: Nevada Residential Wiring Contractor (C-2F) Book Package
 url: https://passyournevadacontractorexam.com/c-2f-residential-wiring/nevada-residential-wiring-contractor-c-2f-exam-book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
 description: Book Package for the Nevada Residential Wiring Contractor (C-2F) exam: the reference books, new and unmarked. $325. One-click checkout.
 ---
@@ -27,18 +27,18 @@ $325 (was $425) Save 24% [Buy now, go to checkout](https://1examprep.com/cart/46
 - Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Book Package include?
 
 - Book Package: the reference books, new and unmarked
 - Written for the Residential Wiring Contractor (C-2F) exam
 - Books ship from our fulfillment center, 1 Exam Prep
-- Options from $325 to $545, chosen above before checkout
+- Options from $325 to $640, chosen above before checkout
 
-The Book Package costs $325 to $545 with the options above and is written for the Residential Wiring Contractor (C-2F) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
+The Book Package costs $325 to $640 with the options above and is written for the Residential Wiring Contractor (C-2F) exam. Books ship from our fulfillment center, 1 Exam Prep, and Buy now takes you straight to checkout.
 
-**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$220]. Pick one above and the price updates.
+**Options at checkout:** Book Package; Highlighted & Tabbed Book Package [+$220]; Highlighted & Tabbed Book Package + Flash Cards / Cram Sheet Combo [+$315]. Pick one above and the price updates.
 
 ## About this Residential Wiring Contractor (C-2F) package
 
@@ -85,7 +85,7 @@ NFPA 70 - National Electrical Code, 2017 edition is the exam-room-approved refer
 
 ### How much is the Nevada Residential Wiring Contractor (C-2F) Exam Book Package?
 
-$325 to $545 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
+$325 to $640 depending on the option you pick. The price at checkout is the one that applies, and it is shown before you pay.
 
 ### What is included?
 
@@ -114,7 +114,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [NSCB: license bonds](https://nvcontractorsboard.com/bonds)
 - [NSCB: new license application](https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/New-License-Application.pdf)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

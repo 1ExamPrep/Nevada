@@ -1,16 +1,16 @@
 ---
 title: Nevada Master Electrician (ICC G16) Exam Prep
 url: https://passyournevadacontractorexam.com/master-electrician/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
-description: Master Electrician (ICC G16) exam prep for Nevada: 25 options from $59.95 to $720, including book package, books and courses rental, complete package.
+description: Master Electrician (ICC G16) exam prep for Nevada: 26 options from $59.95 to $720, including book package, books and courses rental, complete package.
 ---
 
 [All licenses](https://passyournevadacontractorexam.com/) /[Electrician ID cards](https://passyournevadacontractorexam.com/#electricians) /Master Electrician (ICC G16)
 
 # Master Electrician (ICC G16) exam prep
 
-A Nevada master electrician card is issued by Electrical Safety Professionals after the ICC G16 Master Electrician exam. It sits above the journeyman card and is often the qualified person behind a C-2 contractor. Here are 25 packages, from $59.95 to $720, each with one-click checkout.
+A Nevada master electrician card is issued by Electrical Safety Professionals after the ICC G16 Master Electrician exam. It sits above the journeyman card and is often the qualified person behind a C-2 contractor. Here are 26 packages, from $59.95 to $720, each with one-click checkout.
 See the packages
 PackagesCompareHow the exam worksFAQSources
 
@@ -22,7 +22,7 @@ $59.95 to $720
 
 Options
 
-25
+26
 
 Licensed by
 
@@ -36,12 +36,12 @@ Not sure which one? Call [(877) 775-9400](tel:+18777759400)
 
 ## Key takeaways
 
-- 25 options for the Master Electrician (ICC G16) exam, from $59.95 to $720.
+- 26 options for the Master Electrician (ICC G16) exam, from $59.95 to $720.
 - Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
 - Electrical Safety Professionals (ESP) issues the cards, after you pass an ICC national exam: G17 journeyman, G16 master, G18 residential or G21 low voltage.
 - Buy now goes straight to secure checkout; books ship from 1 Exam Prep and online courses arrive by email.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Master Electrician (ICC G16) option: online courses and practice
 
@@ -57,7 +57,7 @@ $295 (was $395) Save 25%  to $495
 
 ## Master Electrician (ICC G16) options: study guides and electrician combos, part 1
 
-10 products of the 25 Master Electrician (ICC G16) options, from $59.95.
+10 products of the 26 Master Electrician (ICC G16) options, from $59.95.
 
 Study Guide and Flash Cards
 [2026 Nevada Master Electrician Exam Prep and Study Guide + Flash Card Combo: 12 Practice Exams +2 Full Final Exams](https://passyournevadacontractorexam.com/master-electrician/2026-nevada-master-electrician-exam-prep-and-study-guide-plus-flash-card-combo-12-practice-exams-plus-2-full-final-exams/)
@@ -141,7 +141,7 @@ $349.95 (was $395) Save 11%  to $399.95
 
 ## Master Electrician (ICC G16) options: study guides and electrician combos, part 1
 
-10 products of the 25 Master Electrician (ICC G16) options, from $240.
+10 products of the 26 Master Electrician (ICC G16) options, from $240.
 
 Complete Package
 [Nevada 2020 Complete Master Electrician Book Package](https://passyournevadacontractorexam.com/master-electrician/nevada-2020-complete-master-electrician-book-package/)
@@ -225,14 +225,14 @@ $350 (was $390) Save 10%
 
 ## Master Electrician (ICC G16) options: books for the exam room
 
-2 products of the 25 Master Electrician (ICC G16) options, from $225.
+2 products of the 26 Master Electrician (ICC G16) options, from $225.
 
 Book Package
 [Reno Nevada Master Electrician (ICC - T16-N) Exam Book Package](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-exam-book-package/)
 
 The reference books, new and unmarked.
 
-$225 (was $325) Save 31%  to $425
+$225 (was $325) Save 31%  to $510
 [Buy now](https://1examprep.com/cart/46387601702969:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-exam-book-package/)
 
 Highlighted and Tabbed Books
@@ -240,12 +240,12 @@ Highlighted and Tabbed Books
 
 The reference books already highlighted and tabbed.
 
-$425 (was $625) Save 32%  to $720
+$425 (was $625) Save 32%  to $805
 [Buy now](https://1examprep.com/cart/46387604488249:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-highlighted-and-tabbed-book-package/)
 
 ## Master Electrician (ICC G16) options: live training and rentals
 
-2 products of the 25 Master Electrician (ICC G16) options, from $595.
+2 products of the 26 Master Electrician (ICC G16) options, from $595.
 
 Live Virtual Training
 [Reno Nevada Master Electrician (ICC - T16-N) Contractor Exam Prep - Live Virtual + Self Study Training](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-contractor-exam-prep-live-virtual-plus-self-study-training/)
@@ -262,6 +262,18 @@ Rental books plus the online course.
 
 $720 (was $1,020) Save 29%  to $1,370
 [Buy now](https://1examprep.com/cart/46348950011961:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-books-and-courses-rental-package/)
+
+## Master Electrician (ICC G16) option: other options
+
+1 product of the 26 Master Electrician (ICC G16) options, from $85.
+
+Flash Cards
+[Reno Nevada Master Electrician (ICC - T16-N) Exam Study Flash Cards + Cram Sheet Combo](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-exam-study-flash-cards-plus-cram-sheet-combo/)
+
+Exam prep.
+
+$85 (was $135) Save 37%
+[Buy now](https://1examprep.com/cart/51442115018809:1?attributes%5BSite%5D=passyournevadacontractorexam.com&ref=passyournevadacontractorexam.com) · [Details](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-exam-study-flash-cards-plus-cram-sheet-combo/)
 
 ## How do the Master Electrician (ICC G16) options compare?
 
@@ -290,6 +302,7 @@ Option | Price
 [Books and Courses Rental](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-books-and-courses-rental-package/) | $720
 [Exam Prep Package](https://passyournevadacontractorexam.com/master-electrician/nevada-2020-master-electrician-exam-prep-package/) 2020 | $240
 [Exam Prep Package](https://passyournevadacontractorexam.com/master-electrician/nevada-2017-master-electrician-exam-prep-package/) 2017 | $350
+[Flash Cards](https://passyournevadacontractorexam.com/master-electrician/reno-nevada-master-electrician-icc-t16-n-exam-study-flash-cards-plus-cram-sheet-combo/) | $85
 [Jump Start Package](https://passyournevadacontractorexam.com/master-electrician/2020-master-electrician-jump-start-package/) 2020 (any state) | $350
 [Jump Start Package](https://passyournevadacontractorexam.com/master-electrician/2023-master-electrician-jump-start-package/) 2023 (any state) | $350
 [Jump Start Package](https://passyournevadacontractorexam.com/master-electrician/2025-master-electrician-jump-start-package/) 2025 (any state) | $350
@@ -311,7 +324,7 @@ The Study Guide at $59.95 is the lightest way into the Master Electrician (ICC G
 
 ### How much does Master Electrician (ICC G16) exam prep cost?
 
-Master Electrician (ICC G16) exam prep runs from $59.95 to $720 across 25 options: Online Exam Prep Course $295; Study Guide and Flash Cards $109.95; Study Guide $59.95; Study Guide $59.95; Book Package $225; Highlighted and Tabbed Books $425; and 19 more.
+Master Electrician (ICC G16) exam prep runs from $59.95 to $720 across 26 options: Online Exam Prep Course $295; Study Guide and Flash Cards $109.95; Study Guide $59.95; Study Guide $59.95; Book Package $225; Highlighted and Tabbed Books $425; and 20 more.
 
 ### Is the Master Electrician (ICC G16) exam open book?
 
@@ -370,7 +383,7 @@ Printed and rental books ship from our fulfillment center, 1 Exam Prep. Online c
 - [City of Reno: electrical and plumbing journeyman cards](https://reno.gov/business-development/development-services/electrical-plumbing-journeyman-cards.php)
 - [ICC certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

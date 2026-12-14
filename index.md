@@ -1,7 +1,7 @@
 ---
 title: Nevada Contractor Exam Prep for Every NSCB License
 url: https://passyournevadacontractorexam.com/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your Nevada Contractor Exam
 description: Nevada exam prep for 86 licenses: NSCB A, B and C classifications, the Business and Law (CMS) exam and electrician ID card exams. Books, courses and The 1.
 ---
@@ -14,13 +14,13 @@ Exam prep for 86 Nevada licenses: NSCB general building, engineering and special
 
 ## Key takeaways
 
-- 458 products across 86 licenses, from $15 to $4,360.
+- 472 products across 86 licenses, from $15 to $4,360.
 - Every Nevada contractor takes the open-book Business and Law (CMS) exam plus a trade exam, both at PSI.
 - PSI charges $95 for one exam or $140 for a trade exam with the CMS; you get three attempts.
 - Electricians in Las Vegas, Clark County and Reno need an ID card from ESP after an ICC exam.
 - Every Buy now button goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
 
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 ## Class B general building contractors
 
@@ -36,10 +36,10 @@ NSCB Class B licenses for building work: B General Building, B-2 Residential and
 
 Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site. The cards come from Electrical Safety Professionals after an ICC national exam: journeyman, master, residential and low voltage.
 
-- [**Journeyman Electrician (ICC G17)** 38 options from $59.95](https://passyournevadacontractorexam.com/journeyman-electrician/)
-- [**Master Electrician (ICC G16)** 25 options from $59.95](https://passyournevadacontractorexam.com/master-electrician/)
-- [**Residential Electrician (ICC G18)** 15 options from $225](https://passyournevadacontractorexam.com/residential-electrician/)
-- [**Low Voltage Electrician (ICC G21)** 5 options from $225](https://passyournevadacontractorexam.com/low-voltage-electrician/)
+- [**Journeyman Electrician (ICC G17)** 41 options from $59.95](https://passyournevadacontractorexam.com/journeyman-electrician/)
+- [**Master Electrician (ICC G16)** 26 options from $59.95](https://passyournevadacontractorexam.com/master-electrician/)
+- [**Residential Electrician (ICC G18)** 18 options from $85](https://passyournevadacontractorexam.com/residential-electrician/)
+- [**Low Voltage Electrician (ICC G21)** 6 options from $85](https://passyournevadacontractorexam.com/low-voltage-electrician/)
 
 ## C-2 electrical contractors
 
@@ -47,7 +47,7 @@ NSCB electrical contractor licenses: C-2 Electrical, C-2D Low Voltage, C-2E Line
 
 - [**Electrical Contractor (C-2)** 7 options from $79.99](https://passyournevadacontractorexam.com/c-2-electrical/)
 - [**Low Voltage Contractor (C-2D)** 12 options from $79.99](https://passyournevadacontractorexam.com/c-2d-low-voltage/)
-- [**Residential Wiring Contractor (C-2F)** 12 options from $79.99](https://passyournevadacontractorexam.com/c-2f-residential-wiring/)
+- [**Residential Wiring Contractor (C-2F)** 13 options from $79.99](https://passyournevadacontractorexam.com/c-2f-residential-wiring/)
 - [**Photovoltaics Contractor (C-2G)** 11 options from $79.99](https://passyournevadacontractorexam.com/c-2g-photovoltaics/)
 - [**Lines to Transmit Electricity Contractor (C-2E)** 2 options from $199](https://passyournevadacontractorexam.com/c-2e-lines-to-transmit-electricity/)
 
@@ -83,14 +83,14 @@ Interior and finish trades: C-3 carpentry, C-4 painting and decorating, C-17 lat
 - [**Carpentry, Maintenance and Minor Repairs Contractor (C-3)** 12 options from $79.99](https://passyournevadacontractorexam.com/c-3-carpentry-maintenance-and-minor-repairs/)
 - [**Carpentry and Repairs Contractor (C-3A)** 12 options from $79.99](https://passyournevadacontractorexam.com/c-3a-carpentry-and-repairs/)
 - [**Finish Carpentry Contractor (C-3B)** 8 options from $79.99](https://passyournevadacontractorexam.com/c-3b-finish-carpentry/)
-- [**Drywall Contractor (C-3E)** 12 options from $79.99](https://passyournevadacontractorexam.com/c-3e-drywall/)
+- [**Drywall Contractor (C-3E)** 13 options from $79.99](https://passyournevadacontractorexam.com/c-3e-drywall/)
 - [**Painting and Decorating Contractor (C-4)** 8 options from $79.99](https://passyournevadacontractorexam.com/c-4-painting-and-decorating/)
 - [**Painting Contractor (C-4A)** 7 options from $79.99](https://passyournevadacontractorexam.com/c-4a-painting/)
-- [**Drywall Contractor (C-4E)** 12 options from $79.99](https://passyournevadacontractorexam.com/c-4e-drywall/)
-- [**Sheet Metal Studs Contractor (C-4F)** 12 options from $79.99](https://passyournevadacontractorexam.com/c-4f-sheet-metal-studs/)
+- [**Drywall Contractor (C-4E)** 13 options from $79.99](https://passyournevadacontractorexam.com/c-4e-drywall/)
+- [**Sheet Metal Studs Contractor (C-4F)** 13 options from $79.99](https://passyournevadacontractorexam.com/c-4f-sheet-metal-studs/)
 - [**Lathing and Plastering Contractor (C-17)** 9 options from $79.99](https://passyournevadacontractorexam.com/c-17-lathing-and-plastering/)
-- [**Drywall Contractor (C-17C)** 12 options from $79.99](https://passyournevadacontractorexam.com/c-17c-drywall/)
-- [**Studs of Sheet Metal Contractor (C-17F)** 12 options from $79.99](https://passyournevadacontractorexam.com/c-17f-studs-of-sheet-metal/)
+- [**Drywall Contractor (C-17C)** 13 options from $79.99](https://passyournevadacontractorexam.com/c-17c-drywall/)
+- [**Studs of Sheet Metal Contractor (C-17F)** 13 options from $79.99](https://passyournevadacontractorexam.com/c-17f-studs-of-sheet-metal/)
 - [**Tiling Contractor (C-20)** 2 options from $345](https://passyournevadacontractorexam.com/c-20-tiling/)
 
 ## Concrete, masonry, roofing and steel
@@ -284,7 +284,7 @@ Books ship from our fulfillment center, 1 Exam Prep; online courses and practice
 - [PSI: Nevada contractor exams](https://test-takers.psiexams.com/nvcon)
 - [ICC: Nevada electrician exam and ID card program](https://support.iccsafe.org/?p=1415)
 
-Licensing facts checked against these pages; last updated December 11, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 14, 2026. Rules change, so confirm with the board before you apply.
 
 ## Your exam date is not moving. *Start today.*
 
