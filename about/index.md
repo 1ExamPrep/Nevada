@@ -75,7 +75,7 @@ Email sales@1examprep.com or call (877) 775-9400 with the page address. Correcti
 - [CareerOneStop license finder, U.S. Department of Labor](https://www.careeronestop.org/Toolkit/Training/find-licenses.aspx)
 - [1 Exam Prep company website](https://1examprep.com)
 
-Last updated December 14, 2026
+Last updated December 15, 2026
 
 ---
 
