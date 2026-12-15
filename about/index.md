@@ -1,7 +1,7 @@
 ---
 title: About Pass Your Nevada Contractor Exam
 url: https://passyournevadacontractorexam.com/about/
-updated: 2026-12-14
+updated: 2026-12-15
 site: Pass Your Nevada Contractor Exam
 description: Who runs Pass Your Nevada Contractor Exam, how the license facts are checked, who ships the orders and how to reach the team. A 1 Exam Prep website.
 ---

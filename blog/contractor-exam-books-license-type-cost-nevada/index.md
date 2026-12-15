@@ -1,7 +1,7 @@
 ---
 title: Nevada Contractor Exam Books by License Type & Cost Guide
 url: https://passyournevadacontractorexam.com/blog/contractor-exam-books-license-type-cost-nevada/
-updated: 2026-12-14
+updated: 2026-12-15
 site: Pass Your Nevada Contractor Exam
 description: Discover the cost and details of Nevada contractor exam books by license type. Find out how to get the right prep materials without overspending.
 ---
@@ -21,7 +21,7 @@ Preparing for Nevada contractor licensing exams means getting the right exam boo
 - The Construction Business and Law (CMS) manual is essential for all Nevada contractor licenses and has strict open book exam rules.
 - Beware of hidden costs like shipping, outdated editions, and partial study sets that may lead to needing additional purchases.
 
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 ## Contractor Exam Books by License Type: What They Cost in Nevada
 
@@ -223,6 +223,14 @@ Exam prep for 86 Nevada contractor, electrician and plumbing licenses.
 ## Keep reading
 
 [
+What Does It Cost to Prepare for Nevada Engineer
+
+December 15, 2026 13 min read
+
+## What Does It Cost to Prepare for Nevada Engineering and Specialty Contractor Exams?
+
+Passing the Nevada engineering and specialty contractor exams is an important step for anyone looking to work legally and confidently in the state’s construction industry. Preparing well means understanding the costs, the types of study materials needed, and the process involved from application to
+](https://passyournevadacontractorexam.com/blog/cost-prepare-nevada-engineering-specialty-exams/) · [
 Cost to Pass Nevada Electrician Licensing and ID
 
 December 10, 2026 11 min read
@@ -238,15 +246,7 @@ December 7, 2026 10 min read
 ## Electrician ID Card Exam Cost Nevada: Fees, Prep, and What to Expect
 
 Securing an Electrician ID Card in Nevada requires understanding the costs, the exam process, and the preparation needed. The exam fees range from $150 to $350, varying by the electrician type, Journeyman, Master, or Residential, and by whether candidates need to retake the test. The basic exam fee
-](https://passyournevadacontractorexam.com/blog/electrician-id-card-exam-cost-nevada/) · [
-Recommended Study Materials for Nevada Business
-
-December 2, 2026 12 min read
-
-## Recommended Study Materials for Nevada Business and Law (CMS) Exam: What to Buy and What It Costs
-
-Getting ready to ace the Nevada Business and Law (CMS) exam? The first and most important study material you’ll want to grab is the official Construction Business and Law Manual for Nevada. This book is your best friend come test day because it’s the only authorized reference you can bring with you.
-](https://passyournevadacontractorexam.com/blog/nevada-business-law-cms-exam-study-materials/)
+](https://passyournevadacontractorexam.com/blog/electrician-id-card-exam-cost-nevada/)
 
 ---
 

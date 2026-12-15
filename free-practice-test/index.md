@@ -1,7 +1,7 @@
 ---
 title: Free Contractor Practice Test (14 Questions)
 url: https://passyournevadacontractorexam.com/free-practice-test/
-updated: 2026-12-14
+updated: 2026-12-15
 site: Pass Your Nevada Contractor Exam
 description: Free 14-question contractor exam practice test with answers: payroll taxes, I-9 rules, OSHA fall and trench limits, markup and margin, concrete math, liens.
 ---
