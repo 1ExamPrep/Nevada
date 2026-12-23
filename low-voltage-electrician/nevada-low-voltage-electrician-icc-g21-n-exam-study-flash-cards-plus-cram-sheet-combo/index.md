@@ -1,7 +1,7 @@
 ---
 title: Nevada Low Voltage Electrician (ICC G21) Flash Cards
 url: https://passyournevadacontractorexam.com/low-voltage-electrician/nevada-low-voltage-electrician-icc-g21-n-exam-study-flash-cards-plus-cram-sheet-combo/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your Nevada Contractor Exam
 description: Flash Cards for the Nevada Low Voltage Electrician (ICC G21) exam: exam prep. $85. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $85 (was $135) Save 37% [Buy now, go to checkout](https://1examprep.com/cart/514
 - Nevada has no state electrician license; Las Vegas, Clark County and Reno require an Electrical Qualifications ID card on every job site.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -225,7 +225,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [City of Reno: electrical and plumbing journeyman cards](https://reno.gov/business-development/development-services/electrical-plumbing-journeyman-cards.php)
 - [ICC certification exams](https://www.iccsafe.org/professional-development/certification/)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

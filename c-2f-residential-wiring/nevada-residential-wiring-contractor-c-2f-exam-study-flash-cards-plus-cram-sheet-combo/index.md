@@ -1,7 +1,7 @@
 ---
 title: Nevada Residential Wiring Contractor (C-2F) Flash Cards
 url: https://passyournevadacontractorexam.com/c-2f-residential-wiring/nevada-residential-wiring-contractor-c-2f-exam-study-flash-cards-plus-cram-sheet-combo/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your Nevada Contractor Exam
 description: Flash Cards for the Nevada Residential Wiring Contractor (C-2F) exam: exam prep. $95. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $95 (was $145) Save 34% [Buy now, go to checkout](https://1examprep.com/cart/514
 - Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -228,7 +228,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [NSCB: license bonds](https://nvcontractorsboard.com/bonds)
 - [NSCB: new license application](https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/New-License-Application.pdf)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 

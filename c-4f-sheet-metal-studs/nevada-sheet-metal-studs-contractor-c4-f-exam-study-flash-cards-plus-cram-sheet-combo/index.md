@@ -1,7 +1,7 @@
 ---
 title: Nevada Sheet Metal Studs Contractor (C-4F) Flash Cards
 url: https://passyournevadacontractorexam.com/c-4f-sheet-metal-studs/nevada-sheet-metal-studs-contractor-c4-f-exam-study-flash-cards-plus-cram-sheet-combo/
-updated: 2026-12-15
+updated: 2026-12-23
 site: Pass Your Nevada Contractor Exam
 description: Flash Cards for the Nevada Sheet Metal Studs Contractor (C-4F) exam: exam prep. $85. One-click checkout.
 ---
@@ -27,7 +27,7 @@ $85 (was $135) Save 37% [Buy now, go to checkout](https://1examprep.com/cart/514
 - Every Nevada contractor license needs the Business and Law (CMS) exam plus a trade exam for the classification, both given by PSI.
 - Books ship from our fulfillment center, 1 Exam Prep. Buying does not grant exam eligibility.
 
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 ## What does the Flash Cards include?
 
@@ -228,7 +228,7 @@ Online courses and practice exams arrive by email after purchase. Books ship fro
 - [NSCB: license bonds](https://nvcontractorsboard.com/bonds)
 - [NSCB: new license application](https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/New-License-Application.pdf)
 
-Licensing facts checked against these pages; last updated December 15, 2026. Rules change, so confirm with the board before you apply.
+Licensing facts checked against these pages; last updated December 23, 2026. Rules change, so confirm with the board before you apply.
 
 ---
 
